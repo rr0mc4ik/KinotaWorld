@@ -1,0 +1,21 @@
+filename = 'miehex-neoforge-1.21.1-1.0.7+1.21.1.jar'
+name = 'MieHex'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '1.0.7+1.21.1'
+
+[download]
+hash = 'd2e1101f7bee2f76f35d43890c9abc1ebb1c191df7aebbc619b6615c9163e30419805161f1c91b099c8e7b147b3c48b3f2ed8055b47c36c79a8a46c6a895e2bc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/pzEVNdoK/versions/4SvOQHFQ/miehex-neoforge-1.21.1-1.0.7%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'pzEVNdoK'
+version = '4SvOQHFQ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nTW3yKrm'
+type = 'REQUIRED'

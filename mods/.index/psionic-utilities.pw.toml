@@ -1,0 +1,25 @@
+filename = 'psionicutilities-1.21-1.4.jar'
+name = 'Psionic Utilities'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21-1.4'
+
+[download]
+hash = 'a8a076fb7c17812dd87aa97bf288673e0f99ceec'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8358809
+project-id = 611991
+
+[[x-prismlauncher-dependencies]]
+addonId = '476728'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '241665'
+type = 'REQUIRED'

@@ -1,0 +1,18 @@
+filename = 'thaumaturge-tinkerer-2.7-1.21.1.jar'
+name = 'Thaumaturge Tinkerer: Port of Thaumic Tinkerer'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'thaumaturge-tinkerer-2.7-1.21.1.jar'
+
+[download]
+hash = '950fe775ae0c7ae3574cb2a1000f803faa6908a2'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9722509
+project-id = 1774168

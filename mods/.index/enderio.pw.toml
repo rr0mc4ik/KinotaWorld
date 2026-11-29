@@ -1,0 +1,37 @@
+filename = 'enderio-8.2.14-beta.jar'
+name = 'Ender IO'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'v8.2.14-beta'
+
+[download]
+hash = '2ef1e3f86b11e1acde7262ec64202f2b26b87f67e2785a28d627eb966b3f4f13df6fb2694057d3accefe7b8e922b6b177b79d72e791ccf2edf59f095786cc5bd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/49ZofO4f/versions/dwJgjnxp/enderio-8.2.14-beta.jar'
+
+[update.modrinth]
+mod-id = '49ZofO4f'
+version = 'dwJgjnxp'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'b1ZV3DIJ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Ce6I4WUE'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'XxWD5pD3'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'gu7yAYhd'
+type = 'OPTIONAL'

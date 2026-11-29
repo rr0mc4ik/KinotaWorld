@@ -1,0 +1,29 @@
+filename = 'hexParse-neoforge-1.21.1-1.12.1.1.pre68.jar'
+name = 'HexParse'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '1.21.1-1.12.1.1.pre68'
+
+[download]
+hash = 'a2e2d29f403c98b0203f8b51d397a51cb53e6a36b53e52cffd10b5eb6531388ecab143d16b0726d41bc28830d7743e1b3fd54bff6103f981a7a14cc1a4ae574a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/WjFyIzFj/versions/sLacCPPK/hexParse-neoforge-1.21.1-1.12.1.1.pre68.jar'
+
+[update.modrinth]
+mod-id = 'WjFyIzFj'
+version = 'sLacCPPK'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nTW3yKrm'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Jmt7p37B'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'aBVJ6Q36'
+type = 'OPTIONAL'

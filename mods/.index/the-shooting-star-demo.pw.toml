@@ -1,0 +1,21 @@
+filename = 'the-shooting-star-demo-1.6.1-neoforge.jar'
+name = 'The Shooting Star [Demo]'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.20.1', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.6.1 [NeoForge]'
+
+[download]
+hash = '01be58d274b8a4da53f86d34eb9a23cbe59be7a5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9857895
+project-id = 1719195
+
+[[x-prismlauncher-dependencies]]
+addonId = '1753907'
+type = 'REQUIRED'
