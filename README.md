@@ -1,0 +1,2 @@
+# KinotaWorld
+Simple minecraft server
