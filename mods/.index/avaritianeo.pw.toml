@@ -1,0 +1,18 @@
+filename = 'AvaritiaNeo-1.21-1.3.1.jar'
+name = 'AvaritiaNeo'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3.1'
+
+[download]
+hash = '8609943c8cfc0c6f3245bd67716fa0c613f725c8ed71d197e37667d8e3952f1d7e35f6f573707757ae21287c65a6566d40134142ee7b3e33b03264cfb59d7740'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/j5gjLUvf/versions/FHnVxTl7/AvaritiaNeo-1.21-1.3.1.jar'
+
+[update.modrinth]
+mod-id = 'j5gjLUvf'
+version = 'FHnVxTl7'
