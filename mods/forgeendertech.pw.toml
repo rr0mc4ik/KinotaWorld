@@ -1,0 +1,12 @@
+name = "ForgeEndertech"
+filename = "ForgeEndertech-1.21.1-12.1.6.0-NeoForge-build.1480.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "dc04f726c750c276541768578242c3d8ecc358bb"
+url = "https://edge.forgecdn.net/files/9859/677/ForgeEndertech-1.21.1-12.1.6.0-NeoForge-build.1480.jar"
+
+[update.curseforge]
+file-id = 9859677
+project-id = 244844

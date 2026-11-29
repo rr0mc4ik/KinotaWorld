@@ -1,0 +1,5407 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/adpother/Biomes/ae2$spatial_storage.cfg"
+hash = "52076a905cac89c6e4bb62975e570396cc078642a1feb664931fb2f5dddaa88e"
+
+[[files]]
+file = "config/adpother/Biomes/ars_nouveau$archwood_forest.cfg"
+hash = "e83bac814ba188cc5cf64781a6c4a06f03fd6901efc942d29cddb73ab6dd7fd7"
+
+[[files]]
+file = "config/adpother/Biomes/ars_nouveau$jar.cfg"
+hash = "80c5d1d3e139c4f28117f2e35acb8124ae515eaca9c7920b61e07773fe78e43f"
+
+[[files]]
+file = "config/adpother/Biomes/dimdoors$black_void.cfg"
+hash = "89ebc41a9eb11c8eb432dad8233c8d1ee98dee71a70d615094f0f41807b977c4"
+
+[[files]]
+file = "config/adpother/Biomes/dimdoors$dangerous_black_void.cfg"
+hash = "65255c38214fa4d07b33d2b30ada87d75ce62b681bf0c9f721d44dd431b8b81d"
+
+[[files]]
+file = "config/adpother/Biomes/dimdoors$limbo.cfg"
+hash = "100281775c1dc8a76692380c0371fa14a00f225a4bec9f06e83ce88dc0bd1dff"
+
+[[files]]
+file = "config/adpother/Biomes/dimdoors$white_void.cfg"
+hash = "0ae6a4b5eab9ff8cd7490a7b0a9a83d1902495a683ce8b1ba22f5cdd2aac5967"
+
+[[files]]
+file = "config/adpother/Biomes/mahoutsukai$marble.cfg"
+hash = "43a723d8fb84767969628b1cc40454e90d0c048a69776a3f2246aef4127f6380"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$badlands.cfg"
+hash = "e05c06fd9ea3eebc4d4c8797667468b7e070b49661996f93b2e24157d3b16ec7"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$bamboo_jungle.cfg"
+hash = "8c428deb506dd4f10efd3a9c5226df935608da82abcdbc388580d1ab0902e1a1"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$basalt_deltas.cfg"
+hash = "bf32e85d410482a23e6edff14a544d0b61873616939deff20d01a5e5fcfefaa2"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$beach.cfg"
+hash = "976ef3c8850c1bc8b3e6893ad7c9eb870ed4e5e125378c26326f1199f6e08fce"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$birch_forest.cfg"
+hash = "d1adac2ecd305454eafc8977e6a1692b07ee596f3a49bdf7f3d0806e04671355"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$cherry_grove.cfg"
+hash = "7190e583d771a66a8c3c89913cd716049ad917587dc3f6af9f282104529edc9d"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$cold_ocean.cfg"
+hash = "067572e4e28abe120ab5ba1a30a49274d2b000772003d0ed4ea6f4a5dfef933d"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$crimson_forest.cfg"
+hash = "7e41d2625706071cc6dd58f05b06333aa5d470e282f190436d7467575c133779"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$dark_forest.cfg"
+hash = "a8f62057236c170b38207a789003484709785b7992fc5e60865f7afeaad9cccc"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$deep_cold_ocean.cfg"
+hash = "8fc3ad4073cc78573c1918e4c7608b4c4238f670a4892f08ecb4948bc352bead"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$deep_dark.cfg"
+hash = "2c80d0922211396e3fcd71b6b5355216065d0c0417c2a03791b566679dbe286c"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$deep_frozen_ocean.cfg"
+hash = "3d243342f3a71176eb65edb08a5efbb4270ee1ea3eabb5b891eb6c9d65a59f29"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$deep_lukewarm_ocean.cfg"
+hash = "757d9ed8efb6c9aa5c1b127b53781efd0a13f9764bf7f5359c537d06b1fb076b"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$deep_ocean.cfg"
+hash = "a98263d399b2c9cce788b391d468e231249a8c90e6b568580ebc6689a4e8f2cd"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$desert.cfg"
+hash = "18e07d7bfbc12b76445f2eb865fdd81201e5dfca56ba176e199b9fbef8a1a4d7"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$dripstone_caves.cfg"
+hash = "a8b70289a9ee2a66516dd096aa9df94b1f94d110b50c9f9a864003b77055f7dd"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$end_barrens.cfg"
+hash = "eb11c7299bddec1dde95a0652ca324488c1c3c659b8f92dab8d861483af88387"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$end_highlands.cfg"
+hash = "58b191935cd2f8cd5e7a975d8d7777b51d40237bf94216e0b25b0e0322822639"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$end_midlands.cfg"
+hash = "fa1bea036f5020fbea1c5a265f5573c580591800747ad763c5d2deecdd0b1da5"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$eroded_badlands.cfg"
+hash = "49c55493ce1caa16ce346e4face27ecd0b9568f58a1ab48ae21e6812b05aff7e"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$flower_forest.cfg"
+hash = "40b870bce4239a4213181e5187231a666ddf8015df5f3e562fba2267640e4db7"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$forest.cfg"
+hash = "b37133e6bab5f42336421a0f5708beaf8ea2d8a55b1cfd9e7e259d30961b1991"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$frozen_ocean.cfg"
+hash = "dcb584d6af821ab65dabf7d8b5c55dbaa1d1762311edcdeeeede17484ebb2792"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$frozen_peaks.cfg"
+hash = "06195c57861e51878ac28c6a6d6d37b1f2df931d486e9333f10dba6a98c29283"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$frozen_river.cfg"
+hash = "105cd55f8d89bba6faa615c43771b60f11b6f2abee4483c4c3dea423c8c6780e"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$grove.cfg"
+hash = "d0ef62fb71e125eaa0b4787e85ea6423ddd1f04e7b6cd0d2356d35ff505652d1"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$ice_spikes.cfg"
+hash = "3cbd29b5e3914287f00b09d96bc651fb98aba211d0aac1e6b2d42e7591a7932b"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$jagged_peaks.cfg"
+hash = "5f7507d8931be3de685b74a77831b4738c1c6776a87d4a508fcb72bd4ebb383c"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$jungle.cfg"
+hash = "650784f7403e60ade1b091a946396edf3ddd8c8cc90c03fb36782a44a6116bb2"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$lukewarm_ocean.cfg"
+hash = "372b79860f96ae41c0ae28d2bc296abcf0767a191a8afa91bb4a0203b19b38e5"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$lush_caves.cfg"
+hash = "561196da6f4a2d277a37e93575ec49fa24493240b95e43b263005858acde8159"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$mangrove_swamp.cfg"
+hash = "309249e3bf776b0d138d6d10b5011ba01d08d6deb2d127548af7b57bfb18f030"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$meadow.cfg"
+hash = "6e1ec8b4af831305f654d94572f876d114684c8d22705b1fdd2ed974c3af0ff2"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$mushroom_fields.cfg"
+hash = "95004dc6a569f1dacdb2303937fa61a287aef0636b262e4453019f60a31c8625"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$nether_wastes.cfg"
+hash = "5dc37f3b8e1842e38ce2f25a211bfd4532ff85b2d9a2c58ac0728d0562c69230"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$ocean.cfg"
+hash = "02b2fa1ae807fb02bb82bcb97487fd0623eb01e6d8e8310ef837454e109a6225"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$old_growth_birch_forest.cfg"
+hash = "12d13550f75741af660494f94a843cc21a8e9c66352858935d8f74dbdd1d115f"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$old_growth_pine_taiga.cfg"
+hash = "91891b55b8680824b48db21ff49e3cc7f3bb2fe2918c8fd301218c19be84876b"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$old_growth_spruce_taiga.cfg"
+hash = "a4997de264ae8a5237ce2a8b54f7ea236a6cfe51041e9b3d9a5e1298bbb94845"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$plains.cfg"
+hash = "8aa043251ff153d02b76f1292387e82bbd427caebf387695d59685aebc71ba0d"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$river.cfg"
+hash = "8983ea3a1ca7447964240d064b5ddd5808fae86a71e1a8b4a528b45e99b0206c"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$savanna.cfg"
+hash = "db3af84cdbd65f4237cb3a2b4a7642ccd5e2c0bb3e08e2ee84c6667b167e92df"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$savanna_plateau.cfg"
+hash = "7ec71d89f66984c002d90cd9f91824bf3fca657005094cdf1f3dfe75db64f891"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$small_end_islands.cfg"
+hash = "63860fcc7e66ad0f60aab88cefc0e460f9b12d10f354ae6bc82e263efd983e9f"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$snowy_beach.cfg"
+hash = "11e52be08ce7aa597cd2df8181a2dc3e41a12cfec325ed76e2024f79c2835ea2"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$snowy_plains.cfg"
+hash = "0ebb585c1dd7db901efbf5916ded15a2e2c1bbf87ae3b0baacff9718076e4fdf"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$snowy_slopes.cfg"
+hash = "a139bb8f598b2d61081fd2578e379c7918c75406285baf164d6a7df9ed60eca8"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$snowy_taiga.cfg"
+hash = "b8f8bb07e328a5ba01e942a1efa331440ddd1281b8a037e17d312e204e5ecd69"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$soul_sand_valley.cfg"
+hash = "41958971991e7dad828bacd5c4c07be650013d99d91f8ec205b861d9c9ab85e5"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$sparse_jungle.cfg"
+hash = "f7583538687c6e0bf9b841f8ff63a02667f53f0664c5cf16fe9695fae11a26ce"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$stony_peaks.cfg"
+hash = "0b6f0a5ae89a87322216ef5ca9105fd22a9727a7dd0fe86cc27a82e8bd0a768f"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$stony_shore.cfg"
+hash = "1f7e09b5402d90ab0235088cc9f3f918ec881404435d8a6544c811f3991da4ab"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$sunflower_plains.cfg"
+hash = "60b06ac78ce8677e085691b5c32cbb1e32fea68fb682fc7087ccd522c491b5cc"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$swamp.cfg"
+hash = "aa7c6cd979faba725b2a113f04cb4ac8ccb7334fb6dead59193537ad7911146d"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$taiga.cfg"
+hash = "fd2c8fec64327a53e0c9011b3a080cd73ad08d83843af0dc65fdace1ba8b646a"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$the_end.cfg"
+hash = "a054d7e4647029588651eac5e6fea7bbf4cddda7cbb4a21028f9ce81c59df5e4"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$the_void.cfg"
+hash = "3e65f6adf681d1d6e10364633a8bff313221c8576494ba8c084a9ad76736e474"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$warm_ocean.cfg"
+hash = "d4ab605d21df0422673bed18968d4ac8ddd65a0e0fe763b1072751c4b60465b8"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$warped_forest.cfg"
+hash = "7a06e849e2b5881765da39f9240a447894d43e53fca059c5a188566b3a689cdc"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$windswept_forest.cfg"
+hash = "a0252270cac797fd4e340d506c8c2066ba8e003d1896400e977ced601bc1da82"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$windswept_gravelly_hills.cfg"
+hash = "41a42d0bb6643cb6b2268e8211a9ba63a2df9cfcbcd00f85c3da9ac3c6144740"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$windswept_hills.cfg"
+hash = "6477fcfe6acc1028fd23b4294d3b167d950a2049ea77c9f9f92e862a58cc19ee"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$windswept_savanna.cfg"
+hash = "9ca1355391468a3c07651f813c9ac9d57fd62ec1673a967423839d9e5f91d81c"
+
+[[files]]
+file = "config/adpother/Biomes/minecraft$wooded_badlands.cfg"
+hash = "11bdc96eb7e5fc62419e824658409e6811ddb76da1fc4ebbdb36376503fc4ada"
+
+[[files]]
+file = "config/adpother/Biomes/shooting_star_demo$black.cfg"
+hash = "7e1930898286c550d871da528964ee05f889867d63f50125a3e2b305cf847f4e"
+
+[[files]]
+file = "config/adpother/Biomes/shooting_star_demo$gravitia_space.cfg"
+hash = "240e6d94b7cb112e9d00dec70d66064e49c5c71afcc6eb20e06db6c9089a48b7"
+
+[[files]]
+file = "config/adpother/Biomes/shooting_star_demo$void.cfg"
+hash = "723952a53c02ee94ae39c8a139b03d69a1d42ce13cd60ea335e49feb055e8b48"
+
+[[files]]
+file = "config/adpother/Biomes/spectrum$black_langast.cfg"
+hash = "b316e3a1d86aaa02244e164bd3dd61bbdf9012641f20a5d371f4923b6a9a93a9"
+
+[[files]]
+file = "config/adpother/Biomes/spectrum$crystal_gardens.cfg"
+hash = "bdb5ac382167cf420ed81b26655c660499124afe94f98d769a5f75b50d992005"
+
+[[files]]
+file = "config/adpother/Biomes/spectrum$deep_barrens.cfg"
+hash = "a821011d3a9e3572ba4a35fc8209feb2787425b0c87da1feb7136f8cf12f7c03"
+
+[[files]]
+file = "config/adpother/Biomes/spectrum$deep_dripstone_caves.cfg"
+hash = "d2c033a071ff7f80d0ffb7a4a5c3acd07c08b7ff038d7bf2d02b06a833c68e2f"
+
+[[files]]
+file = "config/adpother/Biomes/spectrum$dragonrot_swamp.cfg"
+hash = "f54823a0570bde482bd9e91567fd27c65b7695ac549bd4c5edc404ac2a863446"
+
+[[files]]
+file = "config/adpother/Biomes/spectrum$howling_spires.cfg"
+hash = "e7715c24ec25678738d4d1f0b9e4d9fb5d3d59f586fa2580d8ca88ee4f49884b"
+
+[[files]]
+file = "config/adpother/Biomes/spectrum$noxshroom_forest.cfg"
+hash = "666abc510f8bdc5047be83c8185c9157b6f0ce5532764b69ad0a0db7cfb83829"
+
+[[files]]
+file = "config/adpother/Biomes/spectrum$razor_edge.cfg"
+hash = "b97c1130e63ba5d3695cfe611dd9b44924d641d68cbc5c94dcd40f4598b9c8a5"
+
+[[files]]
+file = "config/adpother/Biomes/spectrum$the_conservatory.cfg"
+hash = "298795b3dcfcd9f3e2410bbe228fb8f69d6b3304d216807848c4e62655ca477a"
+
+[[files]]
+file = "config/adpother/Biomes/thaumaturge$eerie.cfg"
+hash = "13de688f33898ab23af060231d5197b3b82d7202f914d7e4dfc0a55702c6713f"
+
+[[files]]
+file = "config/adpother/Biomes/thaumaturge$eldritch.cfg"
+hash = "01cd193d665a9b0396de20f385e2a7f76471467729035126ea4806b5e4a79f5a"
+
+[[files]]
+file = "config/adpother/Biomes/thaumaturge$magical_forest.cfg"
+hash = "73da9787e886b66bf1264a1e7bc2c152ce23f07de96a4c6c058055068082709b"
+
+[[files]]
+file = "config/adpother/Biomes/thaumaturge$magical_forest_caves.cfg"
+hash = "d15aa27a9758233a3354953c29a13c466f483e06127b0a7dd6ce0c9e44ea85b2"
+
+[[files]]
+file = "config/adpother/Biomes/thaumaturge$tainted_lands.cfg"
+hash = "2ec64bff837d3b53a2c79f64031eff278bddfd32d8c885689046ba169c3af547"
+
+[[files]]
+file = "config/adpother/Blocks/filter_frame.cfg"
+hash = "5dba2a8e9604cf19229987078ef83c1c43490c120887d3399a7b0d45ee708a3d"
+
+[[files]]
+file = "config/adpother/Bounds.cfg"
+hash = "ebafb582e59abcaf1d55d2e5c62c225a61a4c784b57c118f87e24579bbe8ce30"
+
+[[files]]
+file = "config/adpother/Breakables/burnt$burnt_blocks.cfg"
+hash = "dc18a7f7434b55e01bdca74c499ce20ff3e8bda2a8d61cde0ebad30ca5340173"
+
+[[files]]
+file = "config/adpother/Breakables/charcoal_block.cfg"
+hash = "8adbf1872229975d3e93f536ec0651723c444b77979161e1f1e3858dbfd037aa"
+
+[[files]]
+file = "config/adpother/Breakables/coal_block.cfg"
+hash = "d73933b30e3657253bb674006268a37873823f36ad50c6d8a7cb7f1ded9e013a"
+
+[[files]]
+file = "config/adpother/Breakables/coal_ore.cfg"
+hash = "b59177b7bd0f141aa7176f16acd73fb1c71cb389c031d619fe47e0f3b61c9426"
+
+[[files]]
+file = "config/adpother/Breakables/coke_block.cfg"
+hash = "5d0fc92d6971a73e3dce3479c707f5d84826f6e0b7dca133a8f7dc46a91f64f7"
+
+[[files]]
+file = "config/adpother/Breakables/sulfur_block.cfg"
+hash = "cfd60a4da2c525c994e5a644eeafec5ee69fd06a107593cc2f8d3cd75cd98a08"
+
+[[files]]
+file = "config/adpother/Breakables/sulfur_ore.cfg"
+hash = "9ad0fe40186cc9c275e11823576182b05dad67e8646a9378fa030bc01450d35b"
+
+[[files]]
+file = "config/adpother/Emitters/ad_astra$coal_generator.cfg"
+hash = "6bd5d479a65b182b2016bcef17660173cbec5ee413277d144674c8c1bad1aad4"
+
+[[files]]
+file = "config/adpother/Emitters/ad_astra$tier_1_rocket.cfg"
+hash = "42a36a95274bb6c582931d23359a8d70376227900ed389836ce7fffdfae51ac5"
+
+[[files]]
+file = "config/adpother/Emitters/ad_astra$tier_1_rover.cfg"
+hash = "c4e58608c780ac94825801bc2120c9377f7b2adf7d383f99ab60526bee352b4a"
+
+[[files]]
+file = "config/adpother/Emitters/ad_astra$tier_2_rocket.cfg"
+hash = "c30fa3ed0d1619230d71d25a8d346ad32230d5739e1c2407ca96746b35a87974"
+
+[[files]]
+file = "config/adpother/Emitters/ad_astra$tier_3_rocket.cfg"
+hash = "922d546b2d49e78cab8f2b51e9bcfa393b3ff7f40874f6edad1bf4110a8bcfa1"
+
+[[files]]
+file = "config/adpother/Emitters/ad_astra$tier_4_rocket.cfg"
+hash = "2ad8abf6cb6ae15e6066029ff22740077c1b6ebbde8f6e8ebe042b7dbf8fb312"
+
+[[files]]
+file = "config/adpother/Emitters/ad_extendra$tier_10_rocket.cfg"
+hash = "a2b0ae45873e37dfbc5da2cdaaea496683a85462e853ad5cf494f861f968a723"
+
+[[files]]
+file = "config/adpother/Emitters/ad_extendra$tier_11_rocket.cfg"
+hash = "f9de3a5566906cb75142465b64a601ced882233a671e2c73c4353a96bf3e4597"
+
+[[files]]
+file = "config/adpother/Emitters/ad_extendra$tier_5_rocket.cfg"
+hash = "93c15c53858f8c378b30b754d487a12504fef696e54d187883a9d58e1edc7df3"
+
+[[files]]
+file = "config/adpother/Emitters/ad_extendra$tier_6_rocket.cfg"
+hash = "4d10af2014d071e1c086c1eae96f2a5ff4a0e3448b73a605a415ca40d5f7bcd7"
+
+[[files]]
+file = "config/adpother/Emitters/ad_extendra$tier_7_rocket.cfg"
+hash = "06e465db691a41c7ff4063caf23e5e282f8820a15f848bceaf8c258198e48ad9"
+
+[[files]]
+file = "config/adpother/Emitters/ad_extendra$tier_8_rocket.cfg"
+hash = "01fe80fb5e8a80f114ad4b6b3db91bc0daba1570327c0288be6731957cc17f27"
+
+[[files]]
+file = "config/adpother/Emitters/ad_extendra$tier_9_rocket.cfg"
+hash = "dfafba55ffe1eb1a68d907d32d7b5d0a822b29e55f5de9a8dccaa47d2ee08c83"
+
+[[files]]
+file = "config/adpother/Emitters/bakery$brick_stove.cfg"
+hash = "e83d1fabf188d17922845636ce2df601220fcc606fc20b284aae900cd79cadc6"
+
+[[files]]
+file = "config/adpother/Emitters/bakery$cobblestone_stove.cfg"
+hash = "ed86ebc20cab5f39c511b195216e295a0336cbc3ded3b1b52ddb098f28c85663"
+
+[[files]]
+file = "config/adpother/Emitters/bakery$deepslate_stove.cfg"
+hash = "56992d70a5018576fdf2ba8f781a44ff2dc3881d03ddf94069f1701ea14a3a6c"
+
+[[files]]
+file = "config/adpother/Emitters/bakery$end_stove.cfg"
+hash = "b15df36b6e0249543170119a5231cb1ccb348896246110b37e83a9a8a58dd622"
+
+[[files]]
+file = "config/adpother/Emitters/bakery$granite_stove.cfg"
+hash = "4f3dfe2ef5f68cc06dac59de15f72ea5e80126ca58065c0f61c761be19f92b03"
+
+[[files]]
+file = "config/adpother/Emitters/bakery$mud_stove.cfg"
+hash = "d9b5e8bc03d66092bd13c3783aa853a98393963da2de70dcd9f774f0258cb0e6"
+
+[[files]]
+file = "config/adpother/Emitters/bakery$quartz_stove.cfg"
+hash = "607381de9e0238cdefd89b5c7d655747fb4c128ca24f6811c5bdd5a7c5a5cda2"
+
+[[files]]
+file = "config/adpother/Emitters/bakery$red_nether_bricks_stove.cfg"
+hash = "3d9eccbb3a5a81d0ea26f6015ddaa7cccf9dddd53fb8460ac5aabc3df86311cb"
+
+[[files]]
+file = "config/adpother/Emitters/bakery$sandstone_stove.cfg"
+hash = "ed1ee981aebab595cf0378c39c9a39e8f41bee02aa5d1f78581845203d32a541"
+
+[[files]]
+file = "config/adpother/Emitters/bakery$stone_bricks_stove.cfg"
+hash = "084a6ec03843c0fbbaa2a2817904e413e2fa774adb9c3723629b478b5fd331fc"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$amethyst_forge.cfg"
+hash = "82be53f78ed8a76e9d9de5e653007fe2ada3c27775cc4a0c72a299d24302850a"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$amethyst_furnace.cfg"
+hash = "c94549ec5b1095daa00e02001b372c8dc0c84061d45dab7aabead4d70ee57c31"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$cobblestone_generator.cfg"
+hash = "455c3a14507990948e512920b7341fd8b4fde56f5bbd99aee6e98da344809e3a"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$copper_forge.cfg"
+hash = "83cc79891ebae8455dc671cecc50f69453172d901c1a80631268d1efd977b437"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$copper_furnace.cfg"
+hash = "69e8095dc038e483c618a2d08644f77b73407534bc6e6f3623ca4342618cd8ca"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$diamond_forge.cfg"
+hash = "3141c9fd480c39e361f7e46090d95d0c5eb46f84431341171da748a743874814"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$diamond_furnace.cfg"
+hash = "d23fedda64132ca72abd619c1684d947da294cb9297c17fafa8a0c56b3a79b60"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$extreme_forge.cfg"
+hash = "a6ae21e6a04df035c6ed3c23ce3571e0671933120198b34a3f7f335bfae758cf"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$extreme_furnace.cfg"
+hash = "0d340f13b97d0a5039abbf9b5ab8d0cdea7cdb5ae308894b42622dde6e398200"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$gold_forge.cfg"
+hash = "73eeca36f4829b0431d41604a59c33c047d3537ccd3f09a7f381c62df4a83c7c"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$gold_furnace.cfg"
+hash = "c06c530a88425f6879bfe4f7371486d2b62222c696fef666091f286a03fbf8a5"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$iron_forge.cfg"
+hash = "9ddb0e2990951740f88c17f684429c7da29eaf305aa81a613375211dd66f4b15"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$iron_furnace.cfg"
+hash = "3348b1f2f24579d24383296658216bf8c694acb6e263935af0406044861c6117"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$netherhot_forge.cfg"
+hash = "55b839e0734f81c0870199219291bdb11fad7686e722a5abe53d36939162612e"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$netherhot_furnace.cfg"
+hash = "18cab7f7f23a389ddfa67ded7ad0c433110827cd04333510c9301fbba1b6da9d"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$platinum_forge.cfg"
+hash = "9976e00dbd4fc6dafef855c172affdd1363fa56f316ef2ea9863dd645142e535"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$platinum_furnace.cfg"
+hash = "7a91392424115f8f27388af1c04a49eae0aa8a63f9dafd2ace27b204802983f2"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$steel_forge.cfg"
+hash = "cc29937c32677a0ff1b4b3692b065711038035d4193ef684435c38a3e66df52a"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$steel_furnace.cfg"
+hash = "abd8e86a3cdde8d0068c084b9eac782d094a962a3ced89bd0e261ce4f1ee98c8"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$ultimate_forge.cfg"
+hash = "1b0fa1f5f2b0166deecab0f5b3671e8be2715405f93286ab8c773e693fcb63b5"
+
+[[files]]
+file = "config/adpother/Emitters/betterfurnacesreforged$ultimate_furnace.cfg"
+hash = "b0d66714255432cec1b24b74939ec0de16cb1852cc506d040528d8ac48dcfdfa"
+
+[[files]]
+file = "config/adpother/Emitters/betterminecarts$diesel_locomotive.cfg"
+hash = "d8bde8a9961969a17a02348f94ed568b27e24a88df035db94979c67fb7727452"
+
+[[files]]
+file = "config/adpother/Emitters/betterminecarts$steam_locomotive.cfg"
+hash = "5966ea720d585817d39e4c0e134bf3a08a98a4a1c614426ddae3db9339f1b67b"
+
+[[files]]
+file = "config/adpother/Emitters/betternether$basalt_furnace.cfg"
+hash = "1da67ec591cda7de56f6d1dda565f13432870de9c047e8a1dc53c9fef13c8426"
+
+[[files]]
+file = "config/adpother/Emitters/betternether$blackstone_furnace.cfg"
+hash = "c5d62547ef8d7548c1722ff71f14f8ca6795f430e3dcfcc49d5bfbce5c84336d"
+
+[[files]]
+file = "config/adpother/Emitters/betternether$netherrack_furnace.cfg"
+hash = "ab2441874c388f345779bdf2a8d26902d20653f08067c6b6e2a9e8eec0caed5f"
+
+[[files]]
+file = "config/adpother/Emitters/beyond_earth$coal_generator.cfg"
+hash = "ce384c58b9bbed4596a914f7e349161a6ca0d25426ac0f798b4308a26a42df22"
+
+[[files]]
+file = "config/adpother/Emitters/beyond_earth$rocket_t1.cfg"
+hash = "66df0f9d87c56a39c26516046778c1fdb8090bf56211be82b058dc9b66d30563"
+
+[[files]]
+file = "config/adpother/Emitters/beyond_earth$rocket_t2.cfg"
+hash = "b7c3e4e50c10eabd01e4f3720198726152b52f7ce6b36ff171e8c61603cede89"
+
+[[files]]
+file = "config/adpother/Emitters/beyond_earth$rocket_t3.cfg"
+hash = "c788cf33ce260b46dd68f0949c81a0db0b4c29757b15f24a38ad9261cd896475"
+
+[[files]]
+file = "config/adpother/Emitters/beyond_earth$rocket_t4.cfg"
+hash = "7eb05d0244248f2287e1d8e85af8b6f98b57652b18c0e738dea5384766c25482"
+
+[[files]]
+file = "config/adpother/Emitters/beyond_earth$rover.cfg"
+hash = "4811612c1adb2289d4adc002b2c418e8f3cca9484093f9c4bdce6e9c2d62e2c7"
+
+[[files]]
+file = "config/adpother/Emitters/beyond_earth$tiny_rocket.cfg"
+hash = "16ec100b5719b295a9f62f216b7e86fb758dfcfe3ab4d2ab203c88ed0f249654"
+
+[[files]]
+file = "config/adpother/Emitters/brickfurnace$brick_blast_furnace.cfg"
+hash = "c60a2c9e6afc9c0f7a2e0c894959b5d7e368c1188688198f15834a361990234c"
+
+[[files]]
+file = "config/adpother/Emitters/brickfurnace$brick_furnace.cfg"
+hash = "a5716703124c61b735b3893cd671826602673da7106bcff16c2f6e90cc1468ab"
+
+[[files]]
+file = "config/adpother/Emitters/brickfurnace$brick_smoker.cfg"
+hash = "a4fa827d6030067ba252053564ce76d161792dead2dcabe3661fd77b0d041a34"
+
+[[files]]
+file = "config/adpother/Emitters/burningfurnace$generator.cfg"
+hash = "6b9595d4d89c0ffc08cc32629b361ff2cbfb94e45bc45667c4c4b4b9ff0ddf5b"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_bamboo.cfg"
+hash = "9b70ac8abc6dda5f63178a3a14a998626e1f4c7bb0ea7abaf7cd5b75e9859afc"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_doors.cfg"
+hash = "db089f914a9d5453bf950ca8a09349f91293909fa40301ee192f62e6af0d5995"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_fence_gates.cfg"
+hash = "38a680a527b379773abc04b161dd5700d7de7123e2b15b3246ac6a276b79e4c7"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_fences.cfg"
+hash = "0f4e6b573a7f025ad8f065ad71d885a096f31a2a7e6dc70ef3d64012e198f5fa"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_grass.cfg"
+hash = "3b1db2411748c3e048f3565b311bdef6ba64f5d003a37ae4965b3486ad1f85bf"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_leaves.cfg"
+hash = "6032f510f6e5933220e0288f99e86612afb83979ccd3f72b96d3f607db996aea"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_logs.cfg"
+hash = "f739cd874ef9d4c3b355351c0402e760aac34e68a3061cfde30565d50f25dfbd"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_planks.cfg"
+hash = "14ee1b99854db44dd33c6618cb09238960efd19334f25bcb901745187db40492"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_slabs.cfg"
+hash = "9d1c556e30f801ea635c887bc960e904174c33f5f2fc163c2e02fecbf7a7c983"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_stairs.cfg"
+hash = "62d6c0fdbee5245e3c2ba8edef08c811dee07d868b5bb115954977d208610ccc"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_stripped_logs.cfg"
+hash = "a4c4ca7171778a6f7f3562fe6300a0d35cc392bbf290876b15b15af04ef82d47"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_stripped_wood.cfg"
+hash = "833a2d02921841d570ada6cfec128e6a2f3862080a645747165be20e4b947ed1"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$burning_wood.cfg"
+hash = "9717a95e431e65d7f137556c56ce57cc64c8158772cd57425e9d22d1525efa8c"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$smoldering_carpet.cfg"
+hash = "10148612955615602703fc5ea76294106ed6f6ba4e074f4a95ca9cbf946fbc01"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$smoldering_hay.cfg"
+hash = "4a2ed61f30037eff0b38e73f16b378311322a082d7435188c70dfce6e48f0f0b"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$smoldering_wool.cfg"
+hash = "3a4eb2cd6bacff31d5610f7df2d30f5f54057e46da34d4320f492984598f56e8"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$stairs_fire.cfg"
+hash = "631ad62e95624104f4ddeac36b2b67ca4ae44ab8a068c4efcb14dfd67767adaf"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$tall_grass_fire.cfg"
+hash = "2ac4ccf44c1f3fa78f4589c27dd8b48e8ddcb8122c96d381423ba3c330075025"
+
+[[files]]
+file = "config/adpother/Emitters/burnt$wood_fire.cfg"
+hash = "19257314ca570aa8a508ee33d5f8b2fd3ffc0a36d6a9a62b5c8d122dc9c5d3ae"
+
+[[files]]
+file = "config/adpother/Emitters/byg$boric_campfire.cfg"
+hash = "76be5036e57937ca1b45e1d6186fd23ac2618bc415c3d823197211dcb35f9950"
+
+[[files]]
+file = "config/adpother/Emitters/byg$boric_campfire_signal.cfg"
+hash = "3f24a297cad66bfb1fa62c0de332bff6aa75199d66aa3562e0a5ed6b8d92851f"
+
+[[files]]
+file = "config/adpother/Emitters/byg$cryptic_campfire.cfg"
+hash = "dfab8eed570ef2f5bd1f98bb0678a1cb20454cb1d4ca0e46706d123ff526c290"
+
+[[files]]
+file = "config/adpother/Emitters/byg$cryptic_campfire_signal.cfg"
+hash = "96305f4f02751e16a014b4dd7bccff37d857f152aef5cf52bfc2fc487ac05d17"
+
+[[files]]
+file = "config/adpother/Emitters/c$smokers.cfg"
+hash = "4a5355ec8b55f84e7ee287fc958c21f3f8c9a6decdef02a60b0ed9d763eb131d"
+
+[[files]]
+file = "config/adpother/Emitters/car$blastfurnace.cfg"
+hash = "4c69ba325be0d8399704b86a0db9050a00a88e93f6234342bf3da484514739e9"
+
+[[files]]
+file = "config/adpother/Emitters/car$car.cfg"
+hash = "5107d59368b294d6fb2cf734d557e0447004cd2b99dd3104a418496dd348c932"
+
+[[files]]
+file = "config/adpother/Emitters/car$generator.cfg"
+hash = "19604464a7188e7f6afe58c37ae652a27976857037da76efde2d8ccf3edfe7ff"
+
+[[files]]
+file = "config/adpother/Emitters/caupona$brick_kitchen_stove.cfg"
+hash = "88e471168243db5e991780ef84f0bf9a2aa794bbba534a7d55cb825905ad7fdf"
+
+[[files]]
+file = "config/adpother/Emitters/caupona$mud_kitchen_stove.cfg"
+hash = "d605c5ae5815493e59f39378bbe737a6443dc31c6dfbf9e4ebc3b8caee87dd0a"
+
+[[files]]
+file = "config/adpother/Emitters/caupona$opus_incertum_kitchen_stove.cfg"
+hash = "6b6cd38b8e8c72816bb6f6a7b16c05fcb54c6e4c840e1284b99359d524fc74f7"
+
+[[files]]
+file = "config/adpother/Emitters/caupona$opus_latericium_kitchen_stove.cfg"
+hash = "01dfee561bc1b562adaa95dd9a0c1e971a928ca0e66d355cafdc754a09b439af"
+
+[[files]]
+file = "config/adpother/Emitters/caupona$stone_brick_kitchen_stove.cfg"
+hash = "3c1fc05386b7cd2bccd65ca2634742021d0b3b7cfb2ea705f560112fb148a7ce"
+
+[[files]]
+file = "config/adpother/Emitters/cfm$bath.cfg"
+hash = "f42995c16555712628b195be3dd5b6c6cdf586ff00e4c2a8171edbea1848e3c3"
+
+[[files]]
+file = "config/adpother/Emitters/cfm$couch.cfg"
+hash = "1456d383db105124ce78f6738f09d2e6f89ad0befe0298c858ca5e60bf90690e"
+
+[[files]]
+file = "config/adpother/Emitters/cfm$sofacopter.cfg"
+hash = "1593c44f974eeb5696a88617a972314cdce98475aa42fd09f579f31ef60664e4"
+
+[[files]]
+file = "config/adpother/Emitters/charcoal_pit$active_pile.cfg"
+hash = "23aab9adabe4e8a9c1a607ca417ca1d315c833822998fd95b97038430b5e81d9"
+
+[[files]]
+file = "config/adpother/Emitters/charcoal_pit$blast_furnace.cfg"
+hash = "28362e43fd0d884594dbb2eba66416744933473479edcd7baca2ddfb92435f86"
+
+[[files]]
+file = "config/adpother/Emitters/charcoal_pit$bloomeryy.cfg"
+hash = "cec4df4722860ea212facf203b209fc81b5bf1693404c2faf314a310302d1efb"
+
+[[files]]
+file = "config/adpother/Emitters/charcoal_pit$distillery.cfg"
+hash = "6d02f417cb12cc07b6777d83dcce27e53c8672a6e1598e1d6e21e7e41a5ce2ca"
+
+[[files]]
+file = "config/adpother/Emitters/charcoal_pit$pottery_kiln.cfg"
+hash = "d1419fb6259751e0e3cb0f53ee6c1668c83b7365aab08f44432ebd88b31c8f85"
+
+[[files]]
+file = "config/adpother/Emitters/charcoal_pit$steam_press.cfg"
+hash = "005a07e195a3753602d7ae5c54a23179c2c21416b358a3e27cdbbf78db008111"
+
+[[files]]
+file = "config/adpother/Emitters/clayworks$kiln.cfg"
+hash = "dc5d488e715816a9b896eb1044929f1b788ed80a1b7d3b9d3129e299aa8647e6"
+
+[[files]]
+file = "config/adpother/Emitters/cold_sweat$boiler.cfg"
+hash = "fdb76ce904ae9deae5ec24ed9264da69e2c042f233f825d46b54e16c2b9ee1d7"
+
+[[files]]
+file = "config/adpother/Emitters/cold_sweat$hearth.cfg"
+hash = "890ebb79dcf7e2f92d6fd20890d45caafd99c42ce7500568f1480f04802db48d"
+
+[[files]]
+file = "config/adpother/Emitters/cookingforblockheads$oven.cfg"
+hash = "48c00f96aa9c71eed79c34dbd39cc7800a25311962bf117453a8d93b49c4ca2c"
+
+[[files]]
+file = "config/adpother/Emitters/corpse$corpse.cfg"
+hash = "4ade81286447ac32ea98087f7abe6118bf07fba0356d00d471649a9e76e7375e"
+
+[[files]]
+file = "config/adpother/Emitters/create$blaze_burner.cfg"
+hash = "270b4b294fc69bb7ed1c65b176fe4f3dc8d25680787fc3459738e3dab60e5ce9"
+
+[[files]]
+file = "config/adpother/Emitters/create$boiler.cfg"
+hash = "3bf1820a189c6a01b01f7dffdd6840aff66df697b7611b34a8d68aa70064f5f2"
+
+[[files]]
+file = "config/adpother/Emitters/create$crushing_wheel_controller.cfg"
+hash = "94c9d58bacfcbd700c42c0b4c960fb830c3fd5b77a97ff6ff12e52b12d2645f9"
+
+[[files]]
+file = "config/adpother/Emitters/create$millstone.cfg"
+hash = "601d7bde038442152e9da1dca9724cd90ea03200c1a99d23ca156ef7c3ee747e"
+
+[[files]]
+file = "config/adpother/Emitters/createaddition$crude_burner.cfg"
+hash = "5dd529abf7944a6cda3985c12e6a3ecd09651a412dbac62623a73f8afb0c76f0"
+
+[[files]]
+file = "config/adpother/Emitters/createaddition$furnace_burner.cfg"
+hash = "fc9ae9c0e12e0c291d9e572d0164e517fcb6af737c7f8eb79799962eea1743f9"
+
+[[files]]
+file = "config/adpother/Emitters/createaddition$liquid_blaze_burner.cfg"
+hash = "c41c9f57f2a3c12bdc23adbe379d5ed6716effd55a57782cf6da6422090b31c1"
+
+[[files]]
+file = "config/adpother/Emitters/createaeronautics$adjustable_burner.cfg"
+hash = "5438c56d551719b346d0e0f9f969728bf186aa39e7ad6ed5ea9a9173fd908fa6"
+
+[[files]]
+file = "config/adpother/Emitters/createaeronautics$portable_engine.cfg"
+hash = "91695031a23f4a977cb7aafb335ca23d44cb6da8503644cb030962016f35448a"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$ap_autocannon.cfg"
+hash = "5bd3abe4a425b2dad9aaafa3e0b5c42f61634c368735c6efc89be25fd089fff9"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$ap_shell.cfg"
+hash = "ab54751b8c3dec038001a82a317e745e1c56b2bfb63434ab63d41a60a7c9994d"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$ap_shot.cfg"
+hash = "24f505844aa9b2536a0440c9219a832710b0a886b4e6ced678f4bbf700f37c8e"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$bag_of_grapeshot.cfg"
+hash = "1cb8d6bd7152523a9779a9ee2c1e82be4cf3bfae1a4cc187746e9eaac9536643"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$drop_mortar_shell.cfg"
+hash = "087ef4047e6a03aeadc7ad2be26e49d46ff1fad0fcfcc720d9cd4eee8b38c673"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$fluid_shell.cfg"
+hash = "9cab673b336dd11d423a1932b90aa46317d40cd134a9f8b9fd24f4a13835b95e"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$he_shell.cfg"
+hash = "95b0a319f1fdd2e42fb14b694195e8b496293dd9bb92c00b8e9d30fdbf9be201"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$machine_gun_bullet.cfg"
+hash = "e59843e00491310b091d6f3e094187cae63540048da1b094ae1539a44a43df28"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$shot.cfg"
+hash = "e0f513e9dd2e39f1af1cd37c84bfc91ebb06788c6222bc382284fc98b067adae"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$shrapnel_shell.cfg"
+hash = "e76ab705e67999cd39a61e50af8cd32b5dcf436a071501c130586cda0f6278e9"
+
+[[files]]
+file = "config/adpother/Emitters/createbigcannons$smoke_shell.cfg"
+hash = "4d5e9627023063dae22469f63de73c0414fa93c1d38de63736465dcd8e742809"
+
+[[files]]
+file = "config/adpother/Emitters/createbionics$anole.cfg"
+hash = "8859f097195eb9a832e7dba2a79ac175f5916df865257e1aa8b35effce252afe"
+
+[[files]]
+file = "config/adpother/Emitters/createbionics$matchbox.cfg"
+hash = "0e06fff32550607124de39a5ff198ed100e396b974f6128ed9c3b236135914b6"
+
+[[files]]
+file = "config/adpother/Emitters/createbionics$oxhauler.cfg"
+hash = "67b3324c1e7cbccec1d938679ae7f89b1803e016dfcbcce64f9f623e1fe1db48"
+
+[[files]]
+file = "config/adpother/Emitters/createbionics$replete.cfg"
+hash = "9bb5bd9e8f05f4a65c8c58edfcf41823543dec1a997a41308657b943cb30ade2"
+
+[[files]]
+file = "config/adpother/Emitters/createbionics$seeker.cfg"
+hash = "9e6f1508c1ba31308441bdd89919cd2096edbe88f7c63b16480e5f8087b0c6e3"
+
+[[files]]
+file = "config/adpother/Emitters/createdieselgenerators$burner.cfg"
+hash = "3a1809c27d7a9633dc0cf10789f5367ee72e80aa17146b6670e2e4c9271cf252"
+
+[[files]]
+file = "config/adpother/Emitters/createdieselgenerators$diesel_engine.cfg"
+hash = "e534fa04c10da233ba684473f0a0cb9e3c7bc95ee2929cf28196efd8ebbc6acd"
+
+[[files]]
+file = "config/adpother/Emitters/createdieselgenerators$huge_diesel_engine.cfg"
+hash = "48116fcfcdd95d0382f167bd2c3060c0ecbc811974a664f861bc6c3c572567be"
+
+[[files]]
+file = "config/adpother/Emitters/createdieselgenerators$large_diesel_engine.cfg"
+hash = "1d67eebc1a2080f6b46613c5dbd3f6de16110b5ab05d27113b6582f583499609"
+
+[[files]]
+file = "config/adpother/Emitters/createlowheated$basic_burner.cfg"
+hash = "90814676d1101f642d4682bd545049abf08020fbb06c37bf9dbf90ab9b650012"
+
+[[files]]
+file = "config/adpother/Emitters/createpetrochem$flarestack.cfg"
+hash = "ea5d7db52cd93702412213e5b5b74a8b68bdedccfa05c67362d85d5a6229b53b"
+
+[[files]]
+file = "config/adpother/Emitters/createpetrochem$medium_engine.cfg"
+hash = "f7141927e0726f885f26a36d5c228736e7c5dd147e09d35b4910640d8db006e8"
+
+[[files]]
+file = "config/adpother/Emitters/createpetrochem$small_engine.cfg"
+hash = "edb03c95031eb8308d0cc30bdebc0e124e6076394dd00ce5ce1336dec1f22b6b"
+
+[[files]]
+file = "config/adpother/Emitters/createpetrochem$turbine.cfg"
+hash = "1d7eaf77f2d5725af60fd96a10e2c836f672a0623a48c78d328c1504a46b803e"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$blast_furnace.cfg"
+hash = "5e9d25d6751a9f0c5ab8fbd379097569b7791d38a60bed26e7ddcbe2233f9b3a"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$brick_smokestack.cfg"
+hash = "6e9dc6d040138359b6282dc411a121879ef91eb4fbdae937704385584ba4f4ab"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$coke_oven.cfg"
+hash = "68540c2dcc612cb545bdac0e876435cd4d5e79dd67cf542649b76710b684a075"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$concreate_smokestack.cfg"
+hash = "e7f6cb0c7d8fa3617e99b6ff4e123cac827f31e03a973307c510257977cfa7f5"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$exhaust.cfg"
+hash = "189511cc7134c41d2108e0b2f3d6e596c3dd0323bc700b4ae58f59bbe594617a"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$flarestack.cfg"
+hash = "0bec62529440c26d859b342da7515ca1954d9d833192a7ebd0a9175c25232c3f"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$large_engine.cfg"
+hash = "4cfa4ec4d55854d720e9954d9771b95931537a13920e5b0864e0674bbae8ef2f"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$metal_smokestack.cfg"
+hash = "b8b99b408064fa4789acaafe7c514272eb2763d7e0b37039f533eaa8100a0499"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$radial_engine.cfg"
+hash = "60d61e2d765192d904d3ee7b4748898075a8ab0fcc1b812ce31725562b967adf"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$regular_engine.cfg"
+hash = "699b4b514254fec414e528394fa0901034c33e16a54f709f1dec37cb6ee20f64"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$simple_large_engine.cfg"
+hash = "158e3a723861112982b7a6c45f144d20e34473b6b5753ec936cfac3bed96166a"
+
+[[files]]
+file = "config/adpother/Emitters/createtfmg$turbine_engine.cfg"
+hash = "de565d2a435fbe41c5e09a1b3dc925a176085426fb449d874c07d6ad988fffbe"
+
+[[files]]
+file = "config/adpother/Emitters/crossroads$firebox.cfg"
+hash = "afd5f6f8399c21a9680e5ccb81d8b984aadcf24bdfb97bd846d9b8343c079bef"
+
+[[files]]
+file = "config/adpother/Emitters/crossroads$millstone.cfg"
+hash = "5ccccf3abd1818ec5154d267badc9e26256861cfacffeabb298ad0be93933973"
+
+[[files]]
+file = "config/adpother/Emitters/crossroads$stamp_mill.cfg"
+hash = "f69b46f087da89b4572da400c81dc86efa486f282af6e1ed146cb87452159096"
+
+[[files]]
+file = "config/adpother/Emitters/divinerpg$coalstone_furnace.cfg"
+hash = "743c98c52083c920e0ede506c1f4d9567e109da0f67360ddf7c97747913d3b52"
+
+[[files]]
+file = "config/adpother/Emitters/divinerpg$demon_furnace.cfg"
+hash = "0b8d993335b89f7a4c28a252740501c447ddcafd5319e32cf99e9af3de697005"
+
+[[files]]
+file = "config/adpother/Emitters/divinerpg$greenlight_furnace.cfg"
+hash = "4d023d90e7d4d318c5c80ba49e2311a984332a047613984cfb89888137024516"
+
+[[files]]
+file = "config/adpother/Emitters/divinerpg$molten_furnace.cfg"
+hash = "c61fab73457033d4113a78ce26ba8612f81b1865b9bf09c7375c0ceaabce4223"
+
+[[files]]
+file = "config/adpother/Emitters/divinerpg$moonlight_furnace.cfg"
+hash = "5ee0e7a15e558140e424ebbba7f14c5a9434164c7190f3d0f0bbecc642c0ce9c"
+
+[[files]]
+file = "config/adpother/Emitters/divinerpg$oceanfire_furnace.cfg"
+hash = "2b192ad08e66645eecbd1bfb044e72c1cb5d17d8fae20523f966744a9d9f420e"
+
+[[files]]
+file = "config/adpother/Emitters/divinerpg$whitefire_furnace.cfg"
+hash = "467f55fce5d27d80649307fc34bf7c3d3f7bf72e30a55b620b78ce158c019b70"
+
+[[files]]
+file = "config/adpother/Emitters/draconicevolution$generator.cfg"
+hash = "a40543a9208735bd8c00c1590371c4e085ddb5d20127f6330a733bb7ee6279a6"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$coalgenerator.cfg"
+hash = "2f32d4bf07f2c9ef911e714d657c98baed1e528090230255b4223e0e3857d5a1"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$combustionchamber.cfg"
+hash = "4d2d5d451e4aa8a8816313ac21ed1b58c6c68e620e44edda0a8d527779cdf899"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$mineralcrusher.cfg"
+hash = "09d653ff6a1d4b8756b367b82ecb7bb9e199344dbd4604e18f5e763e68d9faec"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$mineralcrusherdouble.cfg"
+hash = "398fa98645827977806b92f82e6c4204ceaa6f7a7d13e748a92bc60310f3a76d"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$mineralcrushertriple.cfg"
+hash = "d4a8e2b13a76959dd183381aad52e59c830bd17c0c07cc4c596f78c70f775161"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$mineralgrinder.cfg"
+hash = "084d1cd8e0aab5b337efdf9b8e4f31fcc3ca10eef1c68a6041d75e737d244bac"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$mineralgrinderdouble.cfg"
+hash = "43e2d6b45483c8a510b2df16d0c9584283c38bfd04bc53684b1db8cf1eb5d497"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$mineralgrindertriple.cfg"
+hash = "9326e9bfebc78ff3d904960fe3389872b3f869d6bdfc5aec089743db260fdcf1"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$wiremill.cfg"
+hash = "2cc833a3cdefaad93d10fbd301b58c7891eb94eb019f0bbac4932cf9f81a3665"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$wiremilldouble.cfg"
+hash = "78f3feddbdfbb9a4ca60c313dd9dc28846f6010c32989e07b7cb7eae5c2b8989"
+
+[[files]]
+file = "config/adpother/Emitters/electrodynamics$wiremilltriple.cfg"
+hash = "f9258d5aee7fd97640b3d04238915ff3e4188c52d2f4bf0b55807a5b1d4d2158"
+
+[[files]]
+file = "config/adpother/Emitters/enderio$primitive_alloy_smelter.cfg"
+hash = "7886548cc4ae15636af61607ddd9a8b5b9615b767c93e3ae812940fbe8097778"
+
+[[files]]
+file = "config/adpother/Emitters/enderio$sag_mill.cfg"
+hash = "d6a616ea3e88f54c820577044988be3e3b0dc2a35f64e9ef9f433e0be1fdc4f3"
+
+[[files]]
+file = "config/adpother/Emitters/enderio$stirling_generator.cfg"
+hash = "bc7bcd304aaa72696aa6030a9a7aa92a629f7093cab11cde602291892faf7a34"
+
+[[files]]
+file = "config/adpother/Emitters/extractinator$extractinator.cfg"
+hash = "c81ddfbb353a8b06afc23b8a8ae6c8a26d663065bc38003a6953934994b852bc"
+
+[[files]]
+file = "config/adpother/Emitters/farmersdelight$stove.cfg"
+hash = "85d7dc4b3eed7e053c752ac000b4dc71b3817b25a3995c115ba7a77049c53397"
+
+[[files]]
+file = "config/adpother/Emitters/futurepack$industrial_furnace.cfg"
+hash = "d9c47f21e2c0e06e1fbbd0b8a00ae9ad3b6fcdc1663f78452069d83aa15fd6e2"
+
+[[files]]
+file = "config/adpother/Emitters/futurepack$part_press.cfg"
+hash = "69b025f704dab15c530e66310ffd1f3899358a7e918899d8fcbba142eba29d5b"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$copper_generator.cfg"
+hash = "44d330dd8abf1d58c737f2b2149baafb629198e7b89b7a59f6f7838974e7c394"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$copper_generator_8x.cfg"
+hash = "199522410b279184daf03f877673632068b5c32c7d691dc31f4ed58189295ecb"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$culinary_generator.cfg"
+hash = "833b4b9a86478f5324dd98b36521424adebddb91c835f5be01c57ae8a3693ce0"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$culinary_generator_64x.cfg"
+hash = "6cea49752c14f130d1443d9aed7f028d6eea22359abb333aab11a525453fbb09"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$culinary_generator_8x.cfg"
+hash = "c5a08d6cfd66632c0a741831e3a7feee95f6e37b85b70004a37c281feee5bd84"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$diamond_generator.cfg"
+hash = "b996cbc29aa3bec3e74f61ac99fd95d3e03d841fa700df19277c040928d712e3"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$diamond_generator_8x.cfg"
+hash = "f37ad71f38376874aba287acfebba8fa8dc78a8489ffe71a814f5167e3ac16b0"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$emerald_generator.cfg"
+hash = "0b1a4f2e1b1a217a4130c9df351fb6b1efebfea965e8661589111e640b612248"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$emerald_generator_8x.cfg"
+hash = "cd0802cd83a2c6038ddc7b70b3d22af0246141e814642ee003cc252c555c80b5"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$enchantment_generator.cfg"
+hash = "054eb8385d4554b73c8d6ee85d731a05678beb6e0c819d5823eb8d3eb10b5cf2"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$enchantment_generator_64x.cfg"
+hash = "2309c5b9ea6454bb2460bad30790bc5f446d2b25a0884fd19ce6fd1c89dcc623"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$enchantment_generator_8x.cfg"
+hash = "b5f9772f54792c660c7e41b066c3aaf4b7d11e4d83f8f100113ba8ffb578c654"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$ender_generator.cfg"
+hash = "5e2f4a311a1245c8a26875cc7391e7d7e0fb2c4cc4b8505431394bd5dc19d247"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$ender_generator_64x.cfg"
+hash = "d0d58e119a76c41e2200bfa87070052c3fd6ee7d7efd5a58956262b9ffaafdfd"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$ender_generator_8x.cfg"
+hash = "d9a76b3ee1c827a5c227eaab0566eb6c987306161c633f39ae763a34c420abb6"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$gold_generator.cfg"
+hash = "301480eb7acba420b45e42580ef925dd72a6c05c97830a5b15616e87fa9cc69f"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$gold_generator_8x.cfg"
+hash = "1a06341a94a15f29ac2f99b3f21741dca781852eef59fdf99327eec007a55b80"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$halitosis_generator.cfg"
+hash = "7556aeb5d7bb39ca1775d02c53b892778fe68ccd2be2e4708cccd04bc5c99066"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$halitosis_generator_64x.cfg"
+hash = "5d1c85054f845e802d1355a8914f7b0d040754e5815ba1839d5e40c245b660e6"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$halitosis_generator_8x.cfg"
+hash = "e99f9ec94066556fe21ff64abe6cb1e3d63acd98eb9270ac75ca5dc7a2571ec8"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$honey_generator.cfg"
+hash = "9e9f75826ba113397465e24944c5ad31b87de1ca1706e80c1b3e5f9a6e3de3ca"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$honey_generator_64x.cfg"
+hash = "f577a577f7c386245427b13fd12d0d7967ecf0c7fa5302bd255c92a9ca173a59"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$honey_generator_8x.cfg"
+hash = "214491bf2ea26f4410957cee21ae9c85cbcf5645c33f8e08f177efa7b71dd060"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$iron_generator.cfg"
+hash = "433342a58436b7c63823bde4c3a1efa86c8aa15d281f7a219c81d9a4e8b6dcda"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$iron_generator_8x.cfg"
+hash = "87bfc7079cbac6b55ca65a1ea1690cdf2fc5dda3002b8712e112f9def3b69d2a"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$magmatic_generator.cfg"
+hash = "d455d4b6dca2190bff342332914026d2adcc727e725cdd3d795459f3de625db1"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$magmatic_generator_64x.cfg"
+hash = "ecaabcde747d4072a290a185b1223808e81e822acc1a923575538fd978ce631a"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$magmatic_generator_8x.cfg"
+hash = "91af702e125dcb534fd1f35e9a4a72f6a0f8523772ed317932c73dd2f2bac85d"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$netherite_generator.cfg"
+hash = "42ed504532f9eb7322aef92497a678b22deda7e29083dd9653830fb6f96c645c"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$netherite_generator_64x.cfg"
+hash = "b86572591f09234071346c265b776adc3d5839411ed973c1ff2505c04523468e"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$netherite_generator_8x.cfg"
+hash = "806dcba12ab970f3dfaec67ae43cd15feddd8d0ccea6c07fe28cfcc487f0cdcd"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$netherstar_generator.cfg"
+hash = "9b7903bf1d525d7261346d47260b7a05a1c628bea4fc3d979f72fa59fa7160db"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$netherstar_generator_64x.cfg"
+hash = "e2bbb3ba4c504ad611d2e2cf616fe45e7ca169f7bdba8129d3f7107b5ca2dc3b"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$netherstar_generator_8x.cfg"
+hash = "7613cbc289f9e598135866ef440aae0143b334e38e0fef88e6f0af6e317f92f3"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$obsidian_generator.cfg"
+hash = "a3d850c93b632cd0eeb1afcc436ac2dc988638381a707bb640bb2a0734073f86"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$obsidian_generator_64x.cfg"
+hash = "fb636d097e1d2fc176c6cab20c3a563a21d3adf7ae76145d036bb3703e5d2b1e"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$obsidian_generator_8x.cfg"
+hash = "6c1fc093afda71f868c153ae7bf56c71611be69c414f806686a9f0d83b1b7b51"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$potion_generator.cfg"
+hash = "0c6da0d6c29bfa7134312ed39a8ef510a248b86b98d5a5985e19ce74f2c7323d"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$potion_generator_64x.cfg"
+hash = "1a892f0f7857fb5c788caf654b7fb66702c78a5fec8b2e199637f3f2788175e5"
+
+[[files]]
+file = "config/adpother/Emitters/generatorgalore$potion_generator_8x.cfg"
+hash = "f126022a65cda1edc7f48163aaa41a808e001605729e973e59153c0d8b0ac307"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$bronze_large_boiler.cfg"
+hash = "6330e09a42ea7939591b93c8e2d350c9dc3f4844126ea9c1c34a567d59bcd2a0"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$coke_oven.cfg"
+hash = "32ea52aee11f67107eca58270cae99db0208e94c0770c1c8e32d28f491174bdf"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$ev_large_miner.cfg"
+hash = "af77784e2069263ce0fa1c52fe509b6496d8b0e01c83bd42811dc0be4eb06ea5"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$ev_macerator.cfg"
+hash = "4ed8e7448de48b7982bfe7bb747e745503a6ad1ea1886f90fc7cbed27d947fdd"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$ev_rock_crusher.cfg"
+hash = "a70737072b59b835585cc2788f998cdd444cf9c3a71fe5643a1ae4006e8dd389"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$extreme_combustion_engine.cfg"
+hash = "a4877565f4f0c64a652bb7e309df63d43526ed057065017e4c3091229689979f"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$gas_large_turbine.cfg"
+hash = "b98f2a19d893a62b07dee55ac05ea1299d771d7850c822ccead38d7a220d3e1f"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$hp_steam_liquid_boiler.cfg"
+hash = "46643507c02c39d40349f5fe7a84699402a26a57aafb6e3f99bf4c289df01a68"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$hp_steam_macerator.cfg"
+hash = "da19bbb33b7ad29a5b4e026c3cb442e77c8908a546d72ca4036f488e540d957e"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$hp_steam_rock_crusher.cfg"
+hash = "e38a3e8145720412975f9a9105bddf827142ce2169eb619b6aae23da833b0848"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$hp_steam_solid_boiler.cfg"
+hash = "3f98679bd1cbe185717f0f00be05dd4c99cecc81e2d32f8452674c50b7066427"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$hv_combustion.cfg"
+hash = "42effb6c443adb613941e7938d78b25d69c34158db5f993f166ed3be66c3557b"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$hv_gas_turbine.cfg"
+hash = "0764bce368078d6e66f416e2d85c28fecfdf3a3b39532c5b024dca0a79731f51"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$hv_macerator.cfg"
+hash = "2c94440d057b6be7b0c3964b3a9d988326c5fbd977c120f1626ad8d575598c1d"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$hv_miner.cfg"
+hash = "f30d5902b465a62acfab6b4a62ef93aab8bc75dad75f5ed3b4c9093d1181fd15"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$hv_rock_crusher.cfg"
+hash = "fc447456e7fb8764fe435705089d77e41f288f96140ecac2658708ccb675cfa3"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$iv_large_miner.cfg"
+hash = "990b3e632b7dcbdf73922b34c38ac214faadd8b972079bb3d8e991f7efc9face"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$iv_macerator.cfg"
+hash = "d7d6713e0fdf9c108987a21fc6cf72c7c1ffaa21b975bcf473cfe5e326c79834"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$iv_rock_crusher.cfg"
+hash = "446f09a8cac121012e86d914b58f5bd69f7296236414b4c149caddb894854936"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$large_combustion_engine.cfg"
+hash = "ebe9da33fa39e619d4e87172e85673acf7ac9129f605e04a933bbf02d10aadee"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$large_maceration_tower.cfg"
+hash = "b948aafba7ff1daadaa52687f2bf0ecc4e4c802dd25160238599bf3e6494d79b"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$lp_steam_liquid_boiler.cfg"
+hash = "030bfcaa6357456516fa95afb140336042643f52791985a5eca56c4df7209ca9"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$lp_steam_macerator.cfg"
+hash = "2e67ff1c58e4ab01022b38eae2382ffa4781c21d9279d3c2fd8de3dedab79e61"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$lp_steam_rock_crusher.cfg"
+hash = "2dd0463d8682b3da908904291675b00536a130b7fa13d94828f936b357f7a360"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$lp_steam_solid_boiler.cfg"
+hash = "6d94cf19618ffd2cac7c6190d05fd9d743b756a57a6eec4d760f5c5186ed1494"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$luv_large_miner.cfg"
+hash = "a3d162bb9fa752fd479f86dbbb1c210b20ff812bf2517a758c7d367b87a3f65a"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$luv_macerator.cfg"
+hash = "77026a464868ab7caa8c75ce303303e1f0d4d62b800bb8c23444cbad4dd1e524"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$luv_rock_crusher.cfg"
+hash = "94438f5b712743f38313ffd9f9f8ac465a6eaec7a1d0de36f5679ed64f7e019c"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$lv_combustion.cfg"
+hash = "01299578291dd0f1e84609e7d2019c1e0a269737d4546b8f400b3eb47952e618"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$lv_gas_turbine.cfg"
+hash = "b9b27cff751bfc5d401acc4d0346eca48868fbb05104926b40e0bf105edc0187"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$lv_macerator.cfg"
+hash = "1bc85269ff7141f51285d06cc8267cc3c82c84a4b258a5168b30d84cffb819ca"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$lv_miner.cfg"
+hash = "d600aa7e7a31651ee065c16068a6f2c444212e300907e305ea77b9764067aae7"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$lv_rock_crusher.cfg"
+hash = "0107cd49c4fea83f9d7957ff268ae34e3f7868545aec84c9d7f4b44a474df9ca"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$mv_combustion.cfg"
+hash = "78b52e6d7698f48b455b90971e8685092ffbd58ed3ec0a446191d90638aeebd0"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$mv_gas_turbine.cfg"
+hash = "1a01855006d33726bcce1f3afff9c27f24fdc0af6469e40177ddabd1be6414b6"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$mv_macerator.cfg"
+hash = "ec80a9f3682fc3a79d4b2097e693b5f660ca4d0a06190408d2c27bcebc73a301"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$mv_miner.cfg"
+hash = "323813a2966ebcf60403a0e502ae55ca157ccd98482249cf1d55a031b21b8ceb"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$mv_rock_crusher.cfg"
+hash = "7fd2c04b854ce35a4a824327f8a53c2bb096a548c5705113bbe8dcbce6437d08"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$primitive_blast_furnace.cfg"
+hash = "d28c92dd925730d254def8e3bc307250012bb776e27c1979f997e5cb8b9fd75d"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$steam_grinder.cfg"
+hash = "a1861d00296f5a4f1fc9ff4b70b38c7439cee1985d205ab6b3c81d56fd770005"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$steam_miner.cfg"
+hash = "5efa147604b509afe845e296b4468e6454ffb54e45748d2000f1c77b4da2b77b"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$steel_large_boiler.cfg"
+hash = "a33d74ada25bdd78888818712c7145306e706dd1d1a1831969d56c2271acc4f4"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$titanium_large_boiler.cfg"
+hash = "acd54237926ca892e6cec69b57091ea8961f9dcc99e676b7e0bab3ad9e1b0a09"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$tungstensteel_large_boiler.cfg"
+hash = "aa6b5446a996d56e4cf3104780631a2c4643ab911b977f417c7190dab1eac755"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$uv_macerator.cfg"
+hash = "49c08121c00ecd0d1c9b676f22946a7ae1a8457845fb6ce31fc79eedafaa06ec"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$uv_rock_crusher.cfg"
+hash = "e34ee75561604762711baaf70e71cfc40dec0b0298afae03242d3e5974f7afb2"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$zpm_macerator.cfg"
+hash = "530888b2850e6b5b5d22f5f55468e8b021f73a6f013df9af20a1c051c2c3adb9"
+
+[[files]]
+file = "config/adpother/Emitters/gtceu$zpm_rock_crusher.cfg"
+hash = "8845135ebc954b8a31d95959df7b80473710f5fe7943ec5f5b4f1a1a2544087c"
+
+[[files]]
+file = "config/adpother/Emitters/handcrafted$oven.cfg"
+hash = "3a99a7c611781a2380d25de90be375c05bea1a2ed9f08168fefcbb963b587d90"
+
+[[files]]
+file = "config/adpother/Emitters/hardcore_torches$hardcore_campfire.cfg"
+hash = "72191cd9da2a3b9345a2c375b17d86bcae57e3c13dd530345fe63b5c1cded912"
+
+[[files]]
+file = "config/adpother/Emitters/hardcore_torches$stove.cfg"
+hash = "03281171a2c7a3a66d2e8b3a9d95b3a52491d16c8af1da47b5a682e95926476f"
+
+[[files]]
+file = "config/adpother/Emitters/hbm$burner_press.cfg"
+hash = "dc94f5eeee173a42972a1e624123a3fdf984a53169bf52fe0a0ce0cee4bd3e76"
+
+[[files]]
+file = "config/adpother/Emitters/hbm$shredder.cfg"
+hash = "03783263b74a109fb49a467992b71c5d9eb9b6caa40198fe08105ff013c97ee1"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$alloy_smelter.cfg"
+hash = "99c81c00a0157a1307cee2e07a768a796297de2861209c63830ce00eb237ed83"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$colossal_furnace.cfg"
+hash = "c52855c8af4c7244da42b749db9f534e6d8762057fcda068be7c10339a7a1b8c"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$colossal_macerator.cfg"
+hash = "53a7bf8129f5cad105a61c87fab6328ad3a912a8e489e00d2591c8b76dfeb577"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$fuel_boiler.cfg"
+hash = "2e6cf7a21691bcb00199e3ee4b7cbcf58ae5e3fde7913cfd54251b512c9ca56c"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$generator.cfg"
+hash = "54472deb7330b224d36d4e6c0c6964cea392ab02c1f2d605d90b37d1388e0c32"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$iron_furnace.cfg"
+hash = "0759defa4dc2e0aeef8af2f8cdf622305da6414d3e7ab99d6fd107b76b4ea62e"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$liquid_generator.cfg"
+hash = "831c1e36e66be413e493d5b1a019f516dbf9ac8ad3a37e703da3234d64196dea"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$macerator.cfg"
+hash = "f1fe0b08243cf8bc265889702baad0c475ed20bdc7fc0e669bcb5cd86ece42a6"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$rotary_macerator.cfg"
+hash = "b59d6c2561aa7991077ea73093f9a098519a2d985c6d31f839589edf916612e2"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$slag_generator.cfg"
+hash = "270a13b3263ed84a587cba768ce80e3c4d466fe20eb5d3e967b3f23c6383a220"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$stone_canner.cfg"
+hash = "7d559e48d22e57a64887a5ecaa4375465f188c272cfefb9f90f7c48e2110441e"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$stone_macerator.cfg"
+hash = "c9a1b4ed6d44f0feacb83cc1508114d0f757a46ce9d3b088b5c83c0c8b556078"
+
+[[files]]
+file = "config/adpother/Emitters/ic2$wood_gassifier.cfg"
+hash = "226485c7499679c5923325ce73d724010a6c563c459c8667edf7b53fa42be7a6"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_aircraft$airship.cfg"
+hash = "a1f048242ea4aedd09fa6469bd37b92ac787718c51d18e6c4f9d9b3a1a60b592"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_aircraft$biplane.cfg"
+hash = "70b1bfb789817cb2144341ba25219566089e853d2d2934d8e599b3e8e0a25974"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_aircraft$cargo_airship.cfg"
+hash = "139d56423b2640a724e9baab46729878de28bf59bc4bae1380f84e9f87dc5c56"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_aircraft$gyrodyne.cfg"
+hash = "d72afe7710ab06b47a90c9a7ac80cf3166d0a2cbb7f5665356fe978e822b4ec3"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_aircraft$quadrocopter.cfg"
+hash = "090838e5519b62f5ebfb056b0f04eec991b244d9caa02ce9f8da323a43f195b2"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_aircraft$warship.cfg"
+hash = "955f7675b4cdcb858aea7446b87265744b743fd919e7a037d44bd1cdad757901"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_weathering$charred_fence.cfg"
+hash = "3fcd5a69086adeb09658121e0e5d07bab8241b31141eb7fc8e67b36b507f8c9c"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_weathering$charred_fence_gate.cfg"
+hash = "b4fb38b14fd918811e9fa1968335749e219b9baf69faf352a8c384a7aff72ab3"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_weathering$charred_log.cfg"
+hash = "338365a8e69f4b1dd300fedfaf9f76736c38c35a7cd603b650a47a5eed7cfd14"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_weathering$charred_planks.cfg"
+hash = "3e79234d031931ad410188059888423e6eb8cf50ac3f47e996ed74a633b833f2"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_weathering$charred_slab.cfg"
+hash = "da7dd2972984cbcb3b1abbfb449328a277d6156558c832d01972639b016ee09c"
+
+[[files]]
+file = "config/adpother/Emitters/immersive_weathering$charred_stairs.cfg"
+hash = "1fd71b6305847f5079675d6cf3f546bc7981c9ca25e765e8b46e106bda2e56ea"
+
+[[files]]
+file = "config/adpother/Emitters/immersiveengineering$advanced_blast_furnace.cfg"
+hash = "d9c7f58e17247ef9b1e34025880378e52385bbe0de3bffe2ff2353b15c2826ab"
+
+[[files]]
+file = "config/adpother/Emitters/immersiveengineering$alloy_smelter.cfg"
+hash = "4a61517040a42d900179a5a01909c5ebe0a687b423ae9a673c854562e94a1b21"
+
+[[files]]
+file = "config/adpother/Emitters/immersiveengineering$blast_furnace.cfg"
+hash = "9b10611b594124c339d50420e741ddd2239fdc39f163f0d079e6d39ce8446c23"
+
+[[files]]
+file = "config/adpother/Emitters/immersiveengineering$bucket_wheel.cfg"
+hash = "158c89290684b814e82050b85c3d94ac6dd9811fd8cbbcd1bdf19c4d3e50bc79"
+
+[[files]]
+file = "config/adpother/Emitters/immersiveengineering$coke_oven.cfg"
+hash = "51d1b712e3395e25ae0440a1af3e1ba51aac38bc8c6294aa54441fc8b1e0a335"
+
+[[files]]
+file = "config/adpother/Emitters/immersiveengineering$crusher.cfg"
+hash = "ad3a26e5cb41e000e2a3d7e1ccbea13b2a1fa0dd769fc95c1f0cd98992809f47"
+
+[[files]]
+file = "config/adpother/Emitters/immersiveengineering$diesel_generator.cfg"
+hash = "acc58d0ae0129f92ab7eed0bee9040de03de18a607c409102338417cc036e707"
+
+[[files]]
+file = "config/adpother/Emitters/immersivepetroleum$portable_generator.cfg"
+hash = "17c6ef655364f9c71b1994ab87cd33c179d66a9afc9c7e59a4535330d51bb429"
+
+[[files]]
+file = "config/adpother/Emitters/immersivepetroleum$speedboat.cfg"
+hash = "04aa3e87a19574ae1e517ddabf2bb262e604eb6d151977d43c5d41670f5b2bda"
+
+[[files]]
+file = "config/adpother/Emitters/immersiverailroading$diesel_locomotive.cfg"
+hash = "84d1c7e79bd2edaeb9f9b9ae3cdc392b73eeb6d9afe7a50a67e5f92c4a7fbe18"
+
+[[files]]
+file = "config/adpother/Emitters/immersiverailroading$steam_locomotive.cfg"
+hash = "5d48135c8555296ba347f4294a7d796e708e1fc4faff5a3fcd9d245be9e96c68"
+
+[[files]]
+file = "config/adpother/Emitters/immersivetechnology$boiler_liquid.cfg"
+hash = "5e940f429d7a25b7ee0e1d97df75c76f5d04a48862d5fe9562a46ba0dbba742d"
+
+[[files]]
+file = "config/adpother/Emitters/immersivetechnology$boiler_solid.cfg"
+hash = "8a2dce295d9c63e703101c29c7b9acddcb697bbe97db34d50b461dd2fb23e628"
+
+[[files]]
+file = "config/adpother/Emitters/immersivetechnology$gas_turbine.cfg"
+hash = "33139ca2af321f35982e5d9be665333c2657df5237da172710ac02316c5db362"
+
+[[files]]
+file = "config/adpother/Emitters/industrialforegoing$biofuel_generator.cfg"
+hash = "3c3036cf2672578d9437035f20b971e02d0c9c50a2c11b2f77049668f81bb8d3"
+
+[[files]]
+file = "config/adpother/Emitters/industrialforegoing$pitiful_generator.cfg"
+hash = "481c2d37c258d8b0b23cbc670eecbc1aca4fed7dd08702232afb63273bc83813"
+
+[[files]]
+file = "config/adpother/Emitters/ironfurnaces$copper_furnace.cfg"
+hash = "8483f8d2eb1713f758e8617f6cf76791cd0d370dd03ba9700e78dacab350a559"
+
+[[files]]
+file = "config/adpother/Emitters/ironfurnaces$crystal_furnace.cfg"
+hash = "6800ad195f88dea57d689ae1742408795bef9622309d7698b567ebd7aeccc535"
+
+[[files]]
+file = "config/adpother/Emitters/ironfurnaces$diamond_furnace.cfg"
+hash = "338cfea0b9a5731836258edb880f805a1f8b53f5858898f604c360191504d833"
+
+[[files]]
+file = "config/adpother/Emitters/ironfurnaces$emerald_furnace.cfg"
+hash = "5336e62edbe3025b081af33a2880fda353d1ce31686fc637217dbddb80758341"
+
+[[files]]
+file = "config/adpother/Emitters/ironfurnaces$gold_furnace.cfg"
+hash = "f09ca3ba61d7fc54087fe9801320c537af7dd8a47259494c3a2e0a60e59d7ec0"
+
+[[files]]
+file = "config/adpother/Emitters/ironfurnaces$iron_furnace.cfg"
+hash = "0f5a07897532e3a2f1b109cafeb9440dd2d24d4dd077966e619f536ad97684be"
+
+[[files]]
+file = "config/adpother/Emitters/ironfurnaces$million_furnace.cfg"
+hash = "9b6901c5c12741410fce14c9b9cef10d7af9e473ddd43475e0d0067328585702"
+
+[[files]]
+file = "config/adpother/Emitters/ironfurnaces$netherite_furnace.cfg"
+hash = "ac58e7ea95fe63143d8efce065a14d38346e5ba7d400958aa0d5dd74d8d48c33"
+
+[[files]]
+file = "config/adpother/Emitters/ironfurnaces$obsidian_furnace.cfg"
+hash = "b879354fada7f3656d5164932bb4dc9b34ffb4297fcc95114d83f462fee0fea1"
+
+[[files]]
+file = "config/adpother/Emitters/ironfurnaces$silver_furnace.cfg"
+hash = "c56964be2a8b4e2f5437491f0cedab878bb5cd420706f95cd1122ea7b8a535df"
+
+[[files]]
+file = "config/adpother/Emitters/jumbofurnace$jumbo_furnace.cfg"
+hash = "011a53911aecd9f81d552bdab7a915d1eb376fd5d8fb690f2d554c1ad9fffae5"
+
+[[files]]
+file = "config/adpother/Emitters/legendarysurvivaloverhaul$heater.cfg"
+hash = "f3a7efce31ae55856489f3eaf173f37c13831103a98479295febc6454b191a8f"
+
+[[files]]
+file = "config/adpother/Emitters/littlelogistics$steam_locomotive.cfg"
+hash = "d14369f6e66a2cf93b1e278e37765b997371a14eae8146e5208ea3ed89cedbd1"
+
+[[files]]
+file = "config/adpother/Emitters/littlelogistics$tug.cfg"
+hash = "785ae35f18260ed1359adc19e255dc348211533a5d386d30e731e2d2182feab0"
+
+[[files]]
+file = "config/adpother/Emitters/meadow$cooking_cauldron.cfg"
+hash = "2f6ead388b3587b001b95cae10100e4193c4f294f25a5d1221cf9754db4879bd"
+
+[[files]]
+file = "config/adpother/Emitters/meadow$fondue.cfg"
+hash = "a367b688e4c6ac7e5c4b4b978da2ba6d42a138d0ad9995d3519ad49ab187bf68"
+
+[[files]]
+file = "config/adpother/Emitters/meadow$stove_tiles_lid.cfg"
+hash = "a9b9dfea401850fdb780a1c6d917172578397847240efab261b706479924c272"
+
+[[files]]
+file = "config/adpother/Emitters/meadow$stove_tiles_wood.cfg"
+hash = "5002920a98c2085120085952ffb6f7580cc7eecb9807623742c8180d624b1310"
+
+[[files]]
+file = "config/adpother/Emitters/mekanism$advanced_crushing_factory.cfg"
+hash = "abe7c6a311f7412763470d0dddc4231cc9b43a1a61ea91fd810e2f1dbc90e4fb"
+
+[[files]]
+file = "config/adpother/Emitters/mekanism$basic_crushing_factory.cfg"
+hash = "b4bf3d6ce73aeccf45e3495c72cab491e1b82f3a63e5d63d1dd70786d25d0345"
+
+[[files]]
+file = "config/adpother/Emitters/mekanism$crusher.cfg"
+hash = "ad64e7eb07535feef897d18d6349bd9cf9eb9d866e357390d295912f3733a810"
+
+[[files]]
+file = "config/adpother/Emitters/mekanism$elite_crushing_factory.cfg"
+hash = "a264a5fa44c1905671a25169f93b8eec3adc131a9c2e70fd370d05ef8f51c700"
+
+[[files]]
+file = "config/adpother/Emitters/mekanism$fuelwood_heater.cfg"
+hash = "2452445cccee688e3684b4f96e1dc8214702b4a341eda01d9634086eb9e7fb0c"
+
+[[files]]
+file = "config/adpother/Emitters/mekanism$ultimate_crushing_factory.cfg"
+hash = "d6cbca9bee51339f909de10cff8aa14ae872a571c8008b695a82157a4c255468"
+
+[[files]]
+file = "config/adpother/Emitters/mekanismgenerators$bio_generator.cfg"
+hash = "ee5e9a01be42714296862816ece86b2ed84eca992609d66a04de18aff717844b"
+
+[[files]]
+file = "config/adpother/Emitters/mekanismgenerators$gas_burning_generator.cfg"
+hash = "9c6d68812424ac9f50c9b75304db402f412f567ff469828b00de1a8fe4eb8f4b"
+
+[[files]]
+file = "config/adpother/Emitters/mekanismgenerators$heat_generator.cfg"
+hash = "b0f4502c21119ca6c7d3e5a50cb136e958e86107a286848199f77cc714f0ccc0"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$blast_furnace.cfg"
+hash = "2bfd3e1b47cf8b492722f9e2f5b9ed361c9da064402c2f8dd14a527c01ff1d40"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$campfire.cfg"
+hash = "70b80e1bc6210983221cbbb5cda1948890b250961c6fc20a9f24dd0ce0f2b452"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$campfire_signal.cfg"
+hash = "52a45534721cb16094f11562283dfca3ae825fd45aefadc020a686383a4002f8"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$fire.cfg"
+hash = "36399b38e1c04cd259a13a888459cd30b03841281d54884b1ec75f2f176cac57"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$firework_rocket.cfg"
+hash = "9e1d8138a423629b8d040715097787540f4db0662bedf50f994f92634b3b08bc"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$furnace.cfg"
+hash = "54f281e065f832ef5436f0bf3008d6d1662b35949a2359be7c1bec2aeeab6ca6"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$furnace_minecart.cfg"
+hash = "4d89f773f5be4378f6808df1cc9f2ea94e2ae11a1adae119c496d4a4e77f1981"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$lava.cfg"
+hash = "6c28d115c519966b901dc551d4e30e6657ac27eaab3f7cb9d53ced8482af74aa"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$smoker.cfg"
+hash = "b538dd739b58d05e14b3d2c09afa214ba3adfc8d24bfa5d04714af1b443e0856"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$soul_campfire.cfg"
+hash = "bfb5010ae1e83866dd53f42c91a9a43c286e4f94fa8f43bbe0399ca7dc5e5c4f"
+
+[[files]]
+file = "config/adpother/Emitters/minecraft$soul_campfire_signal.cfg"
+hash = "c11bb55b710a9317e6f07dbcb523cbd80c0826b3d5662a3e06f4e1c3978e6619"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$basic_reprocessor.cfg"
+hash = "bd53f3e5a715f49a3da17ff644d061b66762f189bc1b4e04c781d6bb105b65f6"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$imperium_furnace.cfg"
+hash = "e774ab62353bc260766f80c21c6b87bc0684e6b2d2dad9e2bf403d1d0824f7da"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$imperium_reprocessor.cfg"
+hash = "2fc1d5eaecd3c51cb544db00ba815dceaeb29f77e26f6f2cb0ad62721b67b26f"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$inferium_furnace.cfg"
+hash = "f9ce1406edc4b047a668b57ef7a69df3adfd7ee158304da36b94ea7afdea56af"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$inferium_reprocessor.cfg"
+hash = "d69e0ff888fe8f294331302cd1fcb954ee29d484284ff4a73364c558bb071be2"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$prudentium_furnace.cfg"
+hash = "27d67b4f481b20752c84214c5c7c6fe1980b232e1ced2b42ac7fbda6721517ec"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$prudentium_reprocessor.cfg"
+hash = "a802964743f15d905985f3ef0cf25ba80f914f2bff969dfac2b740499f2bae4d"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$supremium_furnace.cfg"
+hash = "64fa9cb166748f5d589ee7ade6804cf4d2f557e04d1ccd3decf7039bed57a9af"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$supremium_reprocessor.cfg"
+hash = "247fadcd724d16379733561303af6ca19c2dadf9e21a52d74fc248c4b78af70b"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$tertium_furnace.cfg"
+hash = "97ed99ad2898dd84247ca416380ac1dea58ba0c0007737fac23e10c1035387eb"
+
+[[files]]
+file = "config/adpother/Emitters/mysticalagriculture$tertium_reprocessor.cfg"
+hash = "afa3682d746fd3a643a210d2fdd73f43c361e0aabad116f2614b9dd16a30b856"
+
+[[files]]
+file = "config/adpother/Emitters/nethersdelight$blackstone_blast_furnace.cfg"
+hash = "58217b240efcbb19cdf405a4769cdf3835e077e6576c0e83c034ca833072b36d"
+
+[[files]]
+file = "config/adpother/Emitters/nethersdelight$blackstone_furnace.cfg"
+hash = "8176dc1b78da350fe25a46ce0fb11f94eaff8738471b4977ebfccae58be7267d"
+
+[[files]]
+file = "config/adpother/Emitters/nethersdelight$blackstone_stove.cfg"
+hash = "24aede151420166d0930cfc166a30a233d1a31f081e824ad4e0203cc317ef654"
+
+[[files]]
+file = "config/adpother/Emitters/nethersdelight$nether_brick_smoker.cfg"
+hash = "5d907c9d42df142a2cd774df6856dd64cd8b089532ec56178c93dce76a8b3fa8"
+
+[[files]]
+file = "config/adpother/Emitters/nifty$alloy_smelter.cfg"
+hash = "64ecbf4dac8cecaf9bd2aeae617fbd524590dea53aa1546b6c00d21476a65910"
+
+[[files]]
+file = "config/adpother/Emitters/nifty$car.cfg"
+hash = "59a989200b945ef925b6bc964f52b4f1d05ef5269728e315b459bf74b47625d2"
+
+[[files]]
+file = "config/adpother/Emitters/nifty$coal_generator.cfg"
+hash = "9aa892069dfa50b4edf4fd5409e26c617883d50d5de8c10369dd3761cd04ec23"
+
+[[files]]
+file = "config/adpother/Emitters/nifty$crusher.cfg"
+hash = "71b1d6a9653f355dfa4cb619a0c0b746c844d45120d8ba3ff13c9417c5bd687a"
+
+[[files]]
+file = "config/adpother/Emitters/nifty$deepfryer.cfg"
+hash = "6733925d6249cd8b477cbee0bf545d14e2acd9f7490190e0b10aa9c91a8cbaac"
+
+[[files]]
+file = "config/adpother/Emitters/nifty$generator_large.cfg"
+hash = "155c222ecd839c1916cb39a52086eb64b08f2b8990ad4fb0531335017d2390ca"
+
+[[files]]
+file = "config/adpother/Emitters/nifty$generator_light_tower.cfg"
+hash = "20a50fc39d5694d832883f6c6f80523cf1677f5b4848941278c01130d3831464"
+
+[[files]]
+file = "config/adpother/Emitters/nifty$generator_portable.cfg"
+hash = "861a2a04b0c32a9df44655dcdc07f5c784e52cff504a0a18a2125efe0d22e86c"
+
+[[files]]
+file = "config/adpother/Emitters/nifty$generator_small.cfg"
+hash = "35dcfb069cc07861cefa66c8c32b3b07ebcd324e61363cd1ae3c839f315b1aa3"
+
+[[files]]
+file = "config/adpother/Emitters/plane$bush_plane.cfg"
+hash = "e7f70b22493202a700da7ab538a52d6fb07fe0824085b767d34d7aca329965e1"
+
+[[files]]
+file = "config/adpother/Emitters/plane$cargo_plane.cfg"
+hash = "098c3f74b921ba0310b752575ac6c751d4fb68262429e4caf17c01de74794b46"
+
+[[files]]
+file = "config/adpother/Emitters/plane$plane.cfg"
+hash = "9d8d2c7f2dd485877b53773af807fcf75dbe11949628b828932e49b7aaba0deb"
+
+[[files]]
+file = "config/adpother/Emitters/pneumaticcraft$advanced_air_compressor.cfg"
+hash = "7793787eb821a543187cf88d44b13b38468637189964a85d266279cd58878bd5"
+
+[[files]]
+file = "config/adpother/Emitters/pneumaticcraft$advanced_liquid_compressor.cfg"
+hash = "cdd764a6607cdd947f9239077c4e563852e0085748982d71a83d132ba2ddd695"
+
+[[files]]
+file = "config/adpother/Emitters/pneumaticcraft$air_compressor.cfg"
+hash = "ae907e082048457957776fde4d4b0bb95a13bed616b99f0fa401641b03989629"
+
+[[files]]
+file = "config/adpother/Emitters/pneumaticcraft$liquid_compressor.cfg"
+hash = "018304cfffee27c212fcd0fc47503039f188f0fe0c631b0c4a6404eac845b419"
+
+[[files]]
+file = "config/adpother/Emitters/powah$furnator_basic.cfg"
+hash = "064b4a7d1436b70d2dffb7c0719ce99d8ad48e12235e66a0eaf0f63220359cef"
+
+[[files]]
+file = "config/adpother/Emitters/powah$furnator_blazing.cfg"
+hash = "6b0811880602075f3dff5f98fb310fe3f98cfef5e2c3792d02c0516ac6adcb5f"
+
+[[files]]
+file = "config/adpother/Emitters/powah$furnator_hardened.cfg"
+hash = "8f117b71b9d8db3da68fa76b651ef500e7f67a5c19742367d8df5b8bdf14f456"
+
+[[files]]
+file = "config/adpother/Emitters/powah$furnator_niotic.cfg"
+hash = "928bafe1b187b6bf2b0fb59befaef7c9444399ef83bd0cb54cd815216b585688"
+
+[[files]]
+file = "config/adpother/Emitters/powah$furnator_nitro.cfg"
+hash = "96438d294dafcdb274448b7ef121bb2aaf4a2f99dc433b72dfa38d3c66f55ecd"
+
+[[files]]
+file = "config/adpother/Emitters/powah$furnator_spirited.cfg"
+hash = "1e341c80f1e691c7f37db0aba2c7cef079cbf4f1e91339c4633c91ab58a9fcfa"
+
+[[files]]
+file = "config/adpother/Emitters/powah$furnator_starter.cfg"
+hash = "bfd7d38adc6d6ad7a4e1614692c839771fda9f80a53f774a1a8463602410d7fb"
+
+[[files]]
+file = "config/adpother/Emitters/productivemetalworks$foundry_controllers.cfg"
+hash = "22f947e60dea3fa094a73953b63517091f525ca775313333f6f3941f30bc82e7"
+
+[[files]]
+file = "config/adpother/Emitters/projecte$dm_furnace.cfg"
+hash = "ab3e25c798b1288a7a20ee346945f2972b080e44fa903d295ba5088af1ce19ee"
+
+[[files]]
+file = "config/adpother/Emitters/projecte$rm_furnace.cfg"
+hash = "36b59c8a9131a6b499a500dd51c04c6a8d80804d5b149413115138bf65705e5c"
+
+[[files]]
+file = "config/adpother/Emitters/projectexplosive$big_bomb.cfg"
+hash = "6e85b736b57edf61f31bdf455a1ced558e643f1344e8a3f7c4e7a08b08b3420f"
+
+[[files]]
+file = "config/adpother/Emitters/projectexplosive$fire_bomb.cfg"
+hash = "0fd968023ff4fc9b8683d8806bb8ca3c9906cd99035ccbcf203308206f079b31"
+
+[[files]]
+file = "config/adpother/Emitters/projectexplosive$nuclear_bomb.cfg"
+hash = "519a92af9999b95a78178ecd68c1e821a54c60addb802bddde4a0c18499828a8"
+
+[[files]]
+file = "config/adpother/Emitters/projectexplosive$small_bomb.cfg"
+hash = "a74d0d29bc92bba5af614ad4247cf9a58a2c4b8e63b891146f5d0e2f5ebe1e6d"
+
+[[files]]
+file = "config/adpother/Emitters/quark$blackstone_furnace.cfg"
+hash = "77f98e66dbff04a5370acf73b40c2dc709edd2445dde8e10f1d0f608abd7e626"
+
+[[files]]
+file = "config/adpother/Emitters/quark$deepslate_furnace.cfg"
+hash = "5621bacbda4a40e2fdf70d8a76647cd23935ab36d24069e9f06c658871825a49"
+
+[[files]]
+file = "config/adpother/Emitters/quarryplus$solid_fuel_quarry.cfg"
+hash = "374f3ab8784c6d47cb5793573a14c62f26ec0512b852ec465fb3c94ef30fca2d"
+
+[[files]]
+file = "config/adpother/Emitters/railcraft$blast_furnace.cfg"
+hash = "f3e63ed166760d513da3f0841cbde4ebf613b233095dbf69141e71e267a6f3fa"
+
+[[files]]
+file = "config/adpother/Emitters/railcraft$coke_oven.cfg"
+hash = "a7116976fd305bd94801b5a2078baa0a4d4784dc7573fd8084dcd7c6955dbccf"
+
+[[files]]
+file = "config/adpother/Emitters/railcraft$crusher.cfg"
+hash = "509026c01d0c026293258f54b50e6f043d72c5ea154cc4a7533343966d16518e"
+
+[[files]]
+file = "config/adpother/Emitters/railcraft$fluid_fueled_firebox.cfg"
+hash = "82ee945bd5bce9e4ac1d9520cf18832853060d9b3fc80991d0a88c521fa6d1f2"
+
+[[files]]
+file = "config/adpother/Emitters/railcraft$solid_fueled_firebox.cfg"
+hash = "a7801ea2d581050d2c6f3897a1280109a11c5d67dab34ecdacca2b931e36b554"
+
+[[files]]
+file = "config/adpother/Emitters/railcraft$steam_locomotive.cfg"
+hash = "1ff7edd3ca3017b22cd04f52b76d0fa2e35ed50ba660150d29af9aa5d62a80d1"
+
+[[files]]
+file = "config/adpother/Emitters/railcraft$tunnel_bore.cfg"
+hash = "96b6f8e9b35baff79de2cb65ddc38b34137057d2cd475c7132a7698fd043ef85"
+
+[[files]]
+file = "config/adpother/Emitters/refurbished_furniture$dark_electricity_generator.cfg"
+hash = "fe36aa702128d2e9c81568be8034dcb9037ce61e009078d2ae9be1fb715a208b"
+
+[[files]]
+file = "config/adpother/Emitters/refurbished_furniture$light_electricity_generator.cfg"
+hash = "605cab3f44d78a56473902c9c8eace5b774bffbd0fcd25fa9c9ed645de48d7e2"
+
+[[files]]
+file = "config/adpother/Emitters/rftoolspower$blazing_generator.cfg"
+hash = "ce222f12e2d2e7e421546db0778a76fd6499999a8518b217889596d660b95fe5"
+
+[[files]]
+file = "config/adpother/Emitters/rftoolspower$coal_generator.cfg"
+hash = "30794fd504274377d9dd1d616ebffabcd958c454194f0694cd56c5c54e157b25"
+
+[[files]]
+file = "config/adpother/Emitters/securitycraft$keypad_blast_furnace.cfg"
+hash = "67bd37519ae21dc1688355f893686ae8a672a050830b3aede1bc526f21781789"
+
+[[files]]
+file = "config/adpother/Emitters/securitycraft$keypad_furnace.cfg"
+hash = "2ed628b4f74fcca9c8638c9cf27a0336ebc49c09f132e4d553a527db147805f0"
+
+[[files]]
+file = "config/adpother/Emitters/securitycraft$keypad_smoker.cfg"
+hash = "35b9d0b6d3bf0c9b7132649f1baa148cefd19d7b293b5d54c18c4c198d275ca8"
+
+[[files]]
+file = "config/adpother/Emitters/silents_mechanisms$basic_crusher.cfg"
+hash = "2b916cb47738350531b89cc5cda872fe83477852053cfe33d36e7b9312b1aa79"
+
+[[files]]
+file = "config/adpother/Emitters/silents_mechanisms$coal_generator.cfg"
+hash = "9029ea0637736e496306f8a8d9f7d414517227fb446b822710a2ca4f87bb3f9a"
+
+[[files]]
+file = "config/adpother/Emitters/silents_mechanisms$crusher.cfg"
+hash = "3aa65b6ac35b2ed4024e30899d80800e0f1dde57233e27236c6819b7f5d9988c"
+
+[[files]]
+file = "config/adpother/Emitters/silents_mechanisms$diesel_generator.cfg"
+hash = "42bcd436d1fa67f92a56258b6fa8852197110d392b65e2329b157a3b15171391"
+
+[[files]]
+file = "config/adpother/Emitters/silents_mechanisms$lava_generator.cfg"
+hash = "ee7628d2933142be6b5aa121648ab7338fd6625db602560d897758b171dba412"
+
+[[files]]
+file = "config/adpother/Emitters/simpleplanes$helicopter.cfg"
+hash = "04e51e7c58cb467c7041d3690244cdf5878f3fdeddce5e75b225adfbdcbbd63f"
+
+[[files]]
+file = "config/adpother/Emitters/simpleplanes$large_plane.cfg"
+hash = "836a720b9dd5be14f3fab330e2038ac368348697ab79ed64109bbaed75056a73"
+
+[[files]]
+file = "config/adpother/Emitters/simpleplanes$plane.cfg"
+hash = "f4ae7d9f2bf8419662ffbe1363872587b3d99d360c964c149ab857b2e02358a6"
+
+[[files]]
+file = "config/adpother/Emitters/smallships$cannon_ball.cfg"
+hash = "1e18719a4f652f91f57e6b6f7219b19cea787abfb1d787bdc132870f8d78be43"
+
+[[files]]
+file = "config/adpother/Emitters/steampowered$bronze_burner.cfg"
+hash = "7662ada502d37e3ff4410f2ea4ca8095ad949c2a0959ea6f40e76d0bcfb70dfb"
+
+[[files]]
+file = "config/adpother/Emitters/steampowered$cast_iron_burner.cfg"
+hash = "c47708e640658bbcba9675aa80684f951e4be70f94e3be7ebfe141d8d6b15afb"
+
+[[files]]
+file = "config/adpother/Emitters/steampowered$steel_burner.cfg"
+hash = "1bafa2243f646a5573df6f4f491417b8cc5b933f899c0c1567b2cff8d60c6a04"
+
+[[files]]
+file = "config/adpother/Emitters/tconstruct$foundry_controller.cfg"
+hash = "0a40dff2f33e4354e067142fd955bea33d987985bce67da878923640d6c6bcf5"
+
+[[files]]
+file = "config/adpother/Emitters/tconstruct$seared_melter.cfg"
+hash = "27f42a8d6a134daf81a2448f17ec88525c246c300341ce085935ffb2f57a64d0"
+
+[[files]]
+file = "config/adpother/Emitters/tconstruct$smeltery_controller.cfg"
+hash = "bc42527d44a2f2f741448d489875a72ed8b6b4e9a93f22a82769317551f63e6f"
+
+[[files]]
+file = "config/adpother/Emitters/tfc$blast_furnace.cfg"
+hash = "bc537e34fd4bda061e4e63f44a08ae79fa0f897199d846e5140aeacfc8f2c255"
+
+[[files]]
+file = "config/adpother/Emitters/tfc$bloomery.cfg"
+hash = "0e19126037df605588f046d42ab591c3e8da114c3dee4b3babd1f74bb4ddc41c"
+
+[[files]]
+file = "config/adpother/Emitters/tfc$burning_log_pile.cfg"
+hash = "5ebd05304f3e7e0ae57652e0ec3b725cb5f9339e955feb3541beefa44e9998ca"
+
+[[files]]
+file = "config/adpother/Emitters/tfc$charcoal_forge.cfg"
+hash = "f020928bd763fea37ffc89320d496e8b835bdb4c567fe4710dc337a69a6f9ba4"
+
+[[files]]
+file = "config/adpother/Emitters/tfc$firepit.cfg"
+hash = "5c4d5f3b04bfd2b45b8b0c6e28c9c25c6ed2f0af5b0225d4a0fdeead9ad76957"
+
+[[files]]
+file = "config/adpother/Emitters/tfc$grill.cfg"
+hash = "9698aa62c09c163af53ee8f1cc2c94e4ba5627968247ee3f694edcd764b43356"
+
+[[files]]
+file = "config/adpother/Emitters/tfc$pit_kiln.cfg"
+hash = "4fc4f76d3adaaba78ca1a60f2b323001080a03dd2233e50859be127bfa493541"
+
+[[files]]
+file = "config/adpother/Emitters/tfc$pot.cfg"
+hash = "99142d67642c503c6e8d3ca0003ca4f0b229742e771bd985f8c3f9f1a756f6f8"
+
+[[files]]
+file = "config/adpother/Emitters/thermal$dynamo_compression.cfg"
+hash = "6094396d8f554af23af8cc0eb1445f530e124f6b28f05556799652601a7ae41a"
+
+[[files]]
+file = "config/adpother/Emitters/thermal$dynamo_magmatic.cfg"
+hash = "a3a627096784d70558d1037256f47c81c415dedd5ae93fff27b579d8bbbd18b3"
+
+[[files]]
+file = "config/adpother/Emitters/thermal$dynamo_stirling.cfg"
+hash = "1644ba8aa09b3ac7a882d2749938124a64437bb9e150fd7eb51b6a69118aaccd"
+
+[[files]]
+file = "config/adpother/Emitters/thermal$machine_furnace.cfg"
+hash = "1269ca3a279f8e7a8d4921824c4046373e87004d4c1ae48967d6cf71dc1cc220"
+
+[[files]]
+file = "config/adpother/Emitters/thermal$machine_pulverizer.cfg"
+hash = "f982ecba10c16ea25734e000e33d42fd63fb8a250c6a4daad9965a1b7effe4ec"
+
+[[files]]
+file = "config/adpother/Emitters/thermal$machine_sawmill.cfg"
+hash = "be705d32b85b60fe7fcb2dd39ba6801ba88b5bcdf15dfcb5a2e4710ee988580a"
+
+[[files]]
+file = "config/adpother/Emitters/thermal$machine_smelter.cfg"
+hash = "bae681e3b6db938631f85796bfe17e0c5f986fca3b395cfe7e1e8f73d27ff11b"
+
+[[files]]
+file = "config/adpother/Emitters/trajanstanks$cruisermk1.cfg"
+hash = "9af91b8cef4db13eca75ca43901307ea2d3c03352031c4ce88c0452ead877522"
+
+[[files]]
+file = "config/adpother/Emitters/trajanstanks$m4sherman.cfg"
+hash = "647d6e310319ad73e169e2149447b5a5a05ad9cf3f118dba428f00f05e95b5c4"
+
+[[files]]
+file = "config/adpother/Emitters/trajanstanks$panzer_two.cfg"
+hash = "52806372ce60cb73d7e7652e74fdbdf1dc3c72fbd6d5f989905961365c96e11f"
+
+[[files]]
+file = "config/adpother/Emitters/trajanstanks$t34.cfg"
+hash = "e6d370ffe9e5ca2eccc6b8ddcf634ed505e3bf27c84d15b18ef9693b9498221f"
+
+[[files]]
+file = "config/adpother/Emitters/trajanstanks$tiger_tank.cfg"
+hash = "0220d9f62338b340a750633139ee97116b9298c38b016c82fdabc058c62bdc04"
+
+[[files]]
+file = "config/adpother/Emitters/twilightdelight$maze_stove.cfg"
+hash = "75e176784275e726c9608bc15d622ecb1821bbd750ad0e7b8d38c78782f383f9"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$aluminum_boat.cfg"
+hash = "bc60e8a3e7a0b9e25e3ac26399d87c4a766c20cdd5905de429437907ca256cac"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$atv.cfg"
+hash = "117ee4a10ba32406457b9f417efa074dc3ca43ea1947ce8bb4a1a8fab373cad9"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$bumper_car.cfg"
+hash = "5972cf01cbc48253a0fc6755046c4ba18c9e4b313f121e86fd694b43405ca327"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$dirt_bike.cfg"
+hash = "1897c4bdbb8966d00d9aa41918de067344a79d4c5de64e9fa5e16d38f61eab66"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$dune_buggy.cfg"
+hash = "afbbc31d0dacf4fd883f90bab5556dd4218a30f8bca3127d7c4aaf73b55bfb3a"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$go_kart.cfg"
+hash = "b161001bf29ee1c46ee5a35dc356dbff5ca4a05a12a07299e46a74e422a58e7f"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$golf_cart.cfg"
+hash = "86025aaa3c7cac2806ad59fedd0cd4e1b69364d8d8711b8989df8147d43a8e35"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$jet_ski.cfg"
+hash = "f49ce931ee7cd161d2ee325efeb5d20fb139feaf029c96648d6fce0c75e2d002"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$lawn_mower.cfg"
+hash = "8efe79f76fd687210e933b331f4583a8faad87fc9060c20f689d5cb074b2c542"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$mini_bike.cfg"
+hash = "2fdb9d78b1b0ce545a9e367e5b07f65e9ca0e31bd68c41eeff25d97748cbfcce"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$mini_bus.cfg"
+hash = "cd596c811f87f7e67bdff27a2b58473fd392cef29b10ecb4c2db982d456d7b5c"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$moped.cfg"
+hash = "641b2a1ae3c913b9b80b0f2cf98f0af24d062127ca3be13398f03f6673aa8c9c"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$off_roader.cfg"
+hash = "95d4d4c49e03d84ce3192c53da6c8954cedbaff61990cc1f958801213b063993"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$shopping_cart.cfg"
+hash = "5a189200acbcb59c595220a3830f29b9bda1a584525234c8b07244cbf8fa3cbc"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$smart_car.cfg"
+hash = "1f14fd49fc0d5412dd72bbe14712043e4369578ff9dcae9c0e71c760e8d30e6a"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$speed_boat.cfg"
+hash = "63a56bd93c8a4cc6801d8bfbe8307e1a2a85a418d80573637d43a8f666daa30e"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$sports_plane.cfg"
+hash = "4e7061841442546147e5837c2e247c0b8322b43cb934e7c3579ef11768a1bbe5"
+
+[[files]]
+file = "config/adpother/Emitters/vehicle$tractor.cfg"
+hash = "8569faaf8a2ac3674b91c8b1c294dd2288359934e9ec47c3985475f666fded49"
+
+[[files]]
+file = "config/adpother/Emitters/ytech$fire_pit.cfg"
+hash = "89b17616598c331171df0a839d2f7948d2a014b973a30d0d77a56957ffe69d1f"
+
+[[files]]
+file = "config/adpother/Emitters/ytech$millstone.cfg"
+hash = "dab1729f5aec9899237bece556304b6d163726cd2b45e6da38bb3d2b9828732d"
+
+[[files]]
+file = "config/adpother/Emitters/ytech$primitive_alloy_smelter.cfg"
+hash = "c9a3fbb9fa267411e32b039ec9bd1490b9b3c63864db96e44cfbbfa7dc5ec74d"
+
+[[files]]
+file = "config/adpother/Emitters/ytech$primitive_smelter.cfg"
+hash = "b23b6037c909f2aa839e4e84ff3f93a70c158f3eccc4588292002458064d828c"
+
+[[files]]
+file = "config/adpother/Fuels/adpother$dust.cfg"
+hash = "97c1e5b1619dc9d8eb088c850aea88db720af0ccee01a8952a97f1c67cb68c88"
+
+[[files]]
+file = "config/adpother/Fuels/burningfurnace$burned_food_powder.cfg"
+hash = "d3bc20db468f1c7a3a9e09bbaddc407c68445d83a553dd1a8fd4cb7909710f48"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$benzene.cfg"
+hash = "e3915f9930250438d4e314653a3a4c9b96e922ace091dd882d0a2bb2f6f10e8b"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$biodiesel.cfg"
+hash = "c981baffa5582c5bc0990b217dc4d4a385548227000528b5cef007398cb0668d"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$bioethanol.cfg"
+hash = "f73ed36b2db9f1c85400ce601db90af47823ba9e35aa48e7e4b3bc6f106a3cf6"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$biofuel.cfg"
+hash = "1d2126fcd6f87cc9e37ba2a29975e93fddee44b0d094076f132af3b14af1317c"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$biogas.cfg"
+hash = "6a9bd744abdf9bba7a82ca62e816dd7f9279ba728461b0351e84c8876b00ff1a"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$biomass.cfg"
+hash = "ab69426b8083ffc5436652431ddf40be942afa05dde76e3cdf3aa8d876f79eab"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$butane.cfg"
+hash = "dca12315c31bf98e61ffbb0e3818fe87d74a0d0d172b013d056cd0fb11d7fdda"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$butene.cfg"
+hash = "ae867cee3d9a6567ed591c4664f58fb921aaf575042aab0349a1d268fa114b16"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$createtfmg$carbon_dioxide.cfg"
+hash = "e72fff7e6bb6c671bea96446b04e314684320da1c12e3c347869de79425adc35"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$createtfmg$flowing_carbon_dioxide.cfg"
+hash = "8173a4b172b9c2a9a8fb734d0e0c804d50dddae97aed9449c22605877f80d79c"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$creosote.cfg"
+hash = "c635323cddd6463d930345ae6b53496a63e7290f19eec13f16fdedb12e646d2a"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$crudeoil.cfg"
+hash = "c46268c9e7645607a1353e80b50022915bddb09c45e44600b32dcf392dcc573a"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$diesel.cfg"
+hash = "798050078bd59f8af98a1e6a97f291d5223d7627f24daf82912e7df3edad6469"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$ethane.cfg"
+hash = "c33ab00c2b62d083c6056705cf3d5000fd67eb693b3cb5e136753a4aad6c99e2"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$ethanol.cfg"
+hash = "4c409d1515478d0f8cfff45cb23c59fc5b5f3c68358bebf9626f0e5f220af656"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$ethylene.cfg"
+hash = "b99fd3531350f260ff4e173d995b7322f8bedf52dd651e93b85b2335969d50dc"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$fishoil.cfg"
+hash = "bd47df9828cd3708966bce9562070ec27c249d07db522de7972e6e4ac7b56877"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$fuelium.cfg"
+hash = "9383b8b2845f25bc0903dc8a29df9695abf7dac3b42c4a4f2fcf88e94892c7e3"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$gas.cfg"
+hash = "6f39cce0cdb9d36b2e0922a0266ec8dd1a16bc52cab7d58d27ea19c71f4f8b67"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$gasoline.cfg"
+hash = "edcb9dd439deeaa2f2e466ce78fc3a4b85550b0ddd9ffce3518e757d4808a2c0"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$kerosene.cfg"
+hash = "a658163a0391899c7073ee71cb08cb71cdc5a9783e761387c4ee333a993315ba"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$lava.cfg"
+hash = "96e76fd214659b3050f91f9f7a0f6509089b96eb1409abeecf1c7b3acc51f28c"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$lpg.cfg"
+hash = "cfa6e9c977b6781cee6ad9876ddc4fe822b81821d963509cc571b86e5a33ff5a"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$methane.cfg"
+hash = "52819ac0f11a29e0a75eb3225c70c1c3f4abe6b0f73a89e1506ce1f29d0b5516"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$methanol.cfg"
+hash = "af841c439ccc2a20a4612a21da8ba8709d872ebeb69c9b03685e04cccee70c35"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$naphtha.cfg"
+hash = "f8457cdf00ffdca202997998a906a0148d7d42951e7ed452742b738eed752416"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$nitan.cfg"
+hash = "9c5dc3c7d7f6cb8b0133937c9874482012dd3fed5f432224ef69d0fd26076322"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$octane.cfg"
+hash = "d8b4e7ed61eb351133c1f6a19b9a497b867526e070e1d2d09eebcc092d871023"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$petrol.cfg"
+hash = "8085463b3a0ab8970c137bdbf347a52eb50c446b84521fdca66914e88a8b5eec"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$petrolium.cfg"
+hash = "255f79712e8f2cebb49a5f4de801ecd410dc858497befc265954711866f4933a"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$phenol.cfg"
+hash = "2406d083032ada1812f75c4f7095e8700d7f479d9f4aa6a143ef2c43a620bd21"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$plantoil.cfg"
+hash = "386e37a84dee2d7fbd85bc0cf018274b0be2294c30d6015d0c4beb7aeac3cf66"
+
+[[files]]
+file = "config/adpother/Fuels/fluid$propane.cfg"
+hash = "9de24fc265e9fc54421cb4d1822a4c59d7043bdc84e027b25915a480f04088ab"
+
+[[files]]
+file = "config/adpother/Fuels/group$arrows.cfg"
+hash = "7121f8b237ede93d3e042b89274627719a87617d216a510c6c03c84dae3dea27"
+
+[[files]]
+file = "config/adpother/Fuels/group$banners.cfg"
+hash = "b8942146c76e5c70f2f93438f11cf93739edce4e89b936633297076018614c8a"
+
+[[files]]
+file = "config/adpother/Fuels/group$beds.cfg"
+hash = "a2ca187f477a3a7457a0d6c98da99895d961ebf79797628b9f7e6afd1900496a"
+
+[[files]]
+file = "config/adpother/Fuels/group$bio_fuels.cfg"
+hash = "3be9cf09dcb9ce76066279a652adc4b1131f1706382d93dd19e878a7fb13a73a"
+
+[[files]]
+file = "config/adpother/Fuels/group$blaze_rods.cfg"
+hash = "96d08cb46840d1da6154148ff20da3e898a6a72712c555433ad6c73635904bb3"
+
+[[files]]
+file = "config/adpother/Fuels/group$boats.cfg"
+hash = "aa6e70b5f117bcdecf648e9d15f7dd04d413262ec2463336c64f995af079dc9b"
+
+[[files]]
+file = "config/adpother/Fuels/group$bookshelves.cfg"
+hash = "944641c42c4c7b1d0a74fd833fbbfd9be5df6de97be06da9deaaba7a615be1c2"
+
+[[files]]
+file = "config/adpother/Fuels/group$carpets.cfg"
+hash = "a1d9ac7ae1cf51c46a7a2bf47fbbce4a54845cbdc33219afaaa1dd4a699c7327"
+
+[[files]]
+file = "config/adpother/Fuels/group$carrots.cfg"
+hash = "d75d8b6512bf9aa503d9e08ee149eef92a922f6c7e45705cab43cd5fe2241e2c"
+
+[[files]]
+file = "config/adpother/Fuels/group$charcoal.cfg"
+hash = "b1346f72b3bb45bfe630b9fa44d66d06b60b5640b080f2bd252bcd9674a4ab3f"
+
+[[files]]
+file = "config/adpother/Fuels/group$charcoal_blocks.cfg"
+hash = "1b4b428b39d762ae694ad844c5debb4bc679681b3b60fa0c17e203c2d935ffb7"
+
+[[files]]
+file = "config/adpother/Fuels/group$charcoal_dust.cfg"
+hash = "e18c96b30294dde700d5caebadc9a7132eddabad3779456ee85f6bfd9b50553f"
+
+[[files]]
+file = "config/adpother/Fuels/group$coal_blocks.cfg"
+hash = "129743e256e98f3681462904904c8926237021514c61d4239c9d559d3099ce6a"
+
+[[files]]
+file = "config/adpother/Fuels/group$coal_coke.cfg"
+hash = "fd29257565b81231d97b5231fccb7ec17c5b6b720b4eba8a1b888c7808ffdbea"
+
+[[files]]
+file = "config/adpother/Fuels/group$coal_coke_blocks.cfg"
+hash = "f4b7458ab579989fb73a04425dce632b4a1566eeb52664e5ee665715218a2e02"
+
+[[files]]
+file = "config/adpother/Fuels/group$coal_coke_dust.cfg"
+hash = "4ce4a2d833f98141f7741786da8b84f238459d6f7487bfc4f7c581e88c88cbf4"
+
+[[files]]
+file = "config/adpother/Fuels/group$crops.cfg"
+hash = "a12dae462d77b90aba392fb95857f61a919679cfe6722ca67f971176c35f7208"
+
+[[files]]
+file = "config/adpother/Fuels/group$ender_pearls.cfg"
+hash = "d21e5b78ae9aa669fbc2c67403e7ff996f468f3500dec9172f03e12bc04b07f0"
+
+[[files]]
+file = "config/adpother/Fuels/group$feathers.cfg"
+hash = "cda19eef6063c6fa0a0b6ef6814c57493759104e574cf3dd0b25b17632050815"
+
+[[files]]
+file = "config/adpother/Fuels/group$fishes.cfg"
+hash = "3c2ab93e45ccd5b7da3229da9798c991f1fd69017bbef5c88531b5346e7a5558"
+
+[[files]]
+file = "config/adpother/Fuels/group$gunpowder.cfg"
+hash = "c027c547b39f4c60cbf48982ad83439bd1c268d266d056f01b9bd78e97fae47f"
+
+[[files]]
+file = "config/adpother/Fuels/group$leaves.cfg"
+hash = "cefa48b7b40b5ad31d5db72f22a487a9c5d31cf8b355f0c42bced982a06adf52"
+
+[[files]]
+file = "config/adpother/Fuels/group$lectern_books.cfg"
+hash = "c57b449da96812f6ee6b6133738bfd59a628731f767720eae8d05592d95a19a0"
+
+[[files]]
+file = "config/adpother/Fuels/group$logs.cfg"
+hash = "110fad59a1342eb598344fec7d17d851621f1ac3c06016ff800617e2d5a4d0d5"
+
+[[files]]
+file = "config/adpother/Fuels/group$mushrooms.cfg"
+hash = "bdba5bf2485b16d46f009eb8a30ea18fa84c1a0d921abd176d6430843d178f33"
+
+[[files]]
+file = "config/adpother/Fuels/group$nether_stars.cfg"
+hash = "be099c11b2eeede9ab4a58874b077cd55086604ea4b75ce2216a80b882856e87"
+
+[[files]]
+file = "config/adpother/Fuels/group$planks.cfg"
+hash = "481b4bcb2d015f14472ec5f67c9ff34ef84c336b9713bb405a6095db7de47431"
+
+[[files]]
+file = "config/adpother/Fuels/group$rails.cfg"
+hash = "cfdac0771d9daa8d8d1b4529bb7b95999b4d5b88e6fa2a5e93f585b5e2ee1da2"
+
+[[files]]
+file = "config/adpother/Fuels/group$saplings.cfg"
+hash = "14cc1cf8df3530ea603d9cb7aeeb041e7239f9ec83b2999cd03f8397430d5e35"
+
+[[files]]
+file = "config/adpother/Fuels/group$seeds.cfg"
+hash = "07235ad8644f3d78871c65824616578227a0b4a13c06ddaff168f0df82794434"
+
+[[files]]
+file = "config/adpother/Fuels/group$signs.cfg"
+hash = "69cea066f735e0c7b1d48da6de753950298e1da3bd14f9cd7924fd74af509ba8"
+
+[[files]]
+file = "config/adpother/Fuels/group$small_flowers.cfg"
+hash = "0de5a7c99dd1e93fbea3ef68a901ede7e1488ee629ae6874298af12b573c9dc4"
+
+[[files]]
+file = "config/adpother/Fuels/group$sulfur_dust.cfg"
+hash = "7dec349f6d4c837f5831ea2c28c193a9753f1689b951e236cb144cf06d9d93f6"
+
+[[files]]
+file = "config/adpother/Fuels/group$tall_flowers.cfg"
+hash = "474b6c1e2516d56abc2c4924609101a6a3361b49ce6e31d87ebcc542232efb28"
+
+[[files]]
+file = "config/adpother/Fuels/group$wooden_buttons.cfg"
+hash = "70ac14ae671c8bbc5d91020b0e3e0767bf4258a71be574c4e4d453c0a809d4fe"
+
+[[files]]
+file = "config/adpother/Fuels/group$wooden_chests.cfg"
+hash = "22a322129949f12c3816c1d3e35004fdc1aaa45b795eeea3832f68453fa4bcdb"
+
+[[files]]
+file = "config/adpother/Fuels/group$wooden_doors.cfg"
+hash = "8d5a06ff042870a6ac5100a09bd59c6e7ba9403fe6f5419bd7bc6a460b47a14b"
+
+[[files]]
+file = "config/adpother/Fuels/group$wooden_fence_gates.cfg"
+hash = "5d45320e2b09560b232fce131126595d9a2a01a338d83fedccbf95bedebaa996"
+
+[[files]]
+file = "config/adpother/Fuels/group$wooden_fences.cfg"
+hash = "e8ab6acc110ce38d06e4ae4e35981beaf3885b61b36fce7dec371385bcdb6e12"
+
+[[files]]
+file = "config/adpother/Fuels/group$wooden_pressure_plates.cfg"
+hash = "8e8c5d4182d24fed0a0278d72e4621c0a90edb341074fe685402ec9705204b99"
+
+[[files]]
+file = "config/adpother/Fuels/group$wooden_rods.cfg"
+hash = "ef533f45708ad1700884593d4afd2073302313868fbe8ed0fa17d494667dbee2"
+
+[[files]]
+file = "config/adpother/Fuels/group$wooden_slabs.cfg"
+hash = "bca981e77b373450d30d09f0fa4d445c5edb53a1966a0bf7c187b9f52bee67c9"
+
+[[files]]
+file = "config/adpother/Fuels/group$wooden_stairs.cfg"
+hash = "844b2baebfc8b3f5cc34bc83ebc45445b18fee3370b9b8a7bd72fb7d0bc60f2c"
+
+[[files]]
+file = "config/adpother/Fuels/group$wooden_trapdoors.cfg"
+hash = "a317246464417435b0ab67351870a3e27a7764f002a5e51003d065b313a53fb4"
+
+[[files]]
+file = "config/adpother/Fuels/group$wool.cfg"
+hash = "1f7e0e922d6aae5c8c907734c43d12d893982778284b396d32475ec580165b4a"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$apple.cfg"
+hash = "01f73f9ae7f39dd2ca73846772961d0f82b67d5ea8adc164c144988cae9d0eec"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$armor_stand.cfg"
+hash = "a8791073d58b3a472edfcca66de713b7c0a5ca91d815435d746e7c3e4609c8ca"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$beef.cfg"
+hash = "d14bcada7d3063cb3bb7fedb2cc5eee611e24ca8610d614f41fd74ca012acc68"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$blaze_powder.cfg"
+hash = "8dce8e05f08e6df3d761cbffeb2b7333a6e185a21c16debaabe28175fb7e3de8"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$book.cfg"
+hash = "1f9f0701ec0b84157678927fdbf3481f4d7d391f8df560131d7b3bbc49b8127d"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$bow.cfg"
+hash = "db9e13c3a46f018f7d611367874b5f1793be47486c0bccc571fb4c9c509c708d"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$bowl.cfg"
+hash = "95dd2eb2e6b285292fa6d66499534ae16a6e53730e566642eb6b70d26eb781b0"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$cactus.cfg"
+hash = "7a592a87870068bb069950324859dbc8a96159a2e3c7eed7305865856b3614d9"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$carrot_on_a_stick.cfg"
+hash = "37b25da6dbbc516aedde27340d00cb35f34029c5358688543b824d5b62a776b1"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$charcoal.cfg"
+hash = "0c89a918a591070a4a922c8810fe402db45b79bc427fbdad72ec44a32ff4ddb0"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$chicken.cfg"
+hash = "7e85a4418cb6a72b7cabe6e4160394ddf2b026d736c017caed0e20069aba2015"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$chorus_flower.cfg"
+hash = "97072f14e6046b3b71de05dce9400f4bb8b8b3fb635ddfe7067dc8f8d372200a"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$chorus_plant.cfg"
+hash = "7fe922168779d6ed50b1ce80476c2c86cfc890fa6e51c4c13deb7460987abe4c"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$coal.cfg"
+hash = "4adb46d46180130c7cd32c96e637b6fac3d2475ecd831e47c67e474b90aabeef"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$cobweb.cfg"
+hash = "cd79bbf26111a5a90b4aff50a13e257642f8ee885bc2d839b601f5cf31583801"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$crafting_table.cfg"
+hash = "d33d0d3580390560ed7e8e9d69378613597075815155aca9190bf53e355039a0"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$crossbow.cfg"
+hash = "59a764b00d3a341c9f5b0ad012acfe19841bc1f9bac73c5a4e0a297a6bdcdce3"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$daylight_detector.cfg"
+hash = "e055502ae66c3d3bc81019b44c2655a806378c650370b03585c7a134c6bee137"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$deadbush.cfg"
+hash = "8fc886d44bafeabf10929ba0c94d6cb95d5cb0009f636b874e78687d8d8ecc2f"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$dragon_breath.cfg"
+hash = "df4cb04065ec4e2b742a3660befa27140aeb57572c32c59c3819157346425228"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$dried_kelp_block.cfg"
+hash = "61d2287ec3a2cdc480e91cd6c3206fb2318db36251d0d81f09acd3414a677ce3"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$ender_eye.cfg"
+hash = "a2f67e604158404be42f845083e76eadfdd3cfdaee9a3c03d31caf9d3aa97249"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$fire_charge.cfg"
+hash = "1363bdaee171945c37d90eb82bbd54e2eba5aa2f24b2dabee1191ace7faca653"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$firework_rocket.cfg"
+hash = "70b24de17617bf9c3e6b880943f8af863e94e8e24eb95462ecc5f9d2d5a2e3e3"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$firework_star.cfg"
+hash = "760b01dd376abf3632992138a557d754ac6bbe29cd2b6afa499fca5b1574e22d"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$fishing_rod.cfg"
+hash = "1f36d106b74b5b52b5f210e8904ef70394134f9110256703caa439da945106b4"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$ghast_tear.cfg"
+hash = "2e6ffef4b3b1938e32b8f0c3df1489db59f0a0c878cd41c641b7c769a2a3bfea"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$golden_apple.cfg"
+hash = "ca33b9a357a51c1d74c53eea27d870a75575cfb2e529e3541f72c68db0f09ae5"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$grass.cfg"
+hash = "72d05e0484f65820a06bb827994d523bcd26764322a219544c548f33ecc543eb"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$hay_block.cfg"
+hash = "82439dfea9c27428bcee17789d385b381e346c0c3a61acb8adae8186eea651f2"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$item_frame.cfg"
+hash = "346c3f19a100cdac616aa230dbf0d70a2842fd02e38cf4a2b16754b56fcbd040"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$jukebox.cfg"
+hash = "63c4dac11d07afe77967f61f755ad75da6cd7af7492622f626b561431fd9d687"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$ladder.cfg"
+hash = "e0b51e999aac7c9d7b64a5772dfb0e4f174d25db7c20168bbd3fc7d3264a06de"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$lever.cfg"
+hash = "e70391403f3ba84bd6a4f2a76e60494edcbcda5d3718d318cf78a2c4842182c6"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$lily_pad.cfg"
+hash = "0ad9ab80c898ffe55066254d5d5f02f609ac8df49ff1bfe3c5410fc720b90434"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$magma_cream.cfg"
+hash = "f6d1974c2bf643567f03774a94c0b21c61fabbce3994cfd01cd703fa7478b503"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$map.cfg"
+hash = "da1420e0f9a69d2769015648881ef032af23aed71569787cfa640954431587bb"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$mutton.cfg"
+hash = "031cb553af6b56313cf4be75985a7d3aa5d79b3b9989787c941fa68edb08eb83"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$note_block.cfg"
+hash = "8ff738066d7cda48cceef5f9817511ddd46fe716bbf2f099a36adf6df6cc8dd5"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$painting.cfg"
+hash = "fe89738817f7904226c41c31610087a3032024aea7a89d333fd26755238896c7"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$paper.cfg"
+hash = "d489d1146edf0f7561cb5f944ffc77dbc4dd18ec5708efdab062c70aa40c7c21"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$piston.cfg"
+hash = "161a3d0894c9296a718f77c725698547bbfc0cbcb95da1f31a1661941d3aeaaf"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$poisonous_potato.cfg"
+hash = "19e136d3e1dbdc16518efba7c2405eec95eb9af886091d83bc532ee5613029da"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$porkchop.cfg"
+hash = "62db33431dbd224268e4649b5a89b858281576096cf60186e002288802f95e7c"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$potion.cfg"
+hash = "4a8248713f21f07a8ab8ce8f0920a96df755d5807207843962f6c119de23512e"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$rabbit.cfg"
+hash = "d22beaf5850ffa452fe24933041130bedb85d833b24b1a149f18e596d4d644a4"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$redstone_torch.cfg"
+hash = "39067547a8c23fad1a75f1d9968f640e8f8ad1e5d89355b6043f0a988aefb95e"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$rotten_flesh.cfg"
+hash = "8e3ac005b1046e3a68c4bc73300087fa861b1166d1f55a06d5bcfc55db12e135"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$seagrass.cfg"
+hash = "449fb5ab7954f23585f25ca3322002e20e1ccb3a249cd4e793b13cc6aef0d17f"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$shield.cfg"
+hash = "42d9934ce0679c5f6249baa779aefe5e18570cba63248031066bd2c11fdc1430"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$short_grass.cfg"
+hash = "ac077f641b098490a77f39c1cd3c98870844dbffe65bc0c90f60ef4b41a1092a"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$soul_torch.cfg"
+hash = "6a41a613ab745aa86ee19717c259828b0f4bd7fa3ef97a60634506c26be079d9"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$spider_eye.cfg"
+hash = "a30cfeb9cafa19152605d99ee9576e7c6f4090331dffd0e7b93a11fe34275f22"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$sticky_piston.cfg"
+hash = "667c66cae860656dabf47d008398b6337fa4c09d24f84cb975af08d409808961"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$sugar_cane.cfg"
+hash = "a3c81a839e79006052ee477a539395f6ef1b527b06575a31f846cc7c02e3e22d"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$tall_grass.cfg"
+hash = "476b86db6356f5a6ee97479dee345c55ba573859f5277af5f8d4baefa5ef9eab"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$tnt.cfg"
+hash = "82861b6f8e7f54854bc2e18ba8d21dda7ae2cb5d84bd77477f0b2b4cb6835749"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$tnt_minecart.cfg"
+hash = "3a6e25437f9cf24f8cd3c70c8dc023e6215100fc7d6c8c0b444d15b7bb510743"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$torch.cfg"
+hash = "aba13f852326bc639382b3d7cfe10ecc12cfb7cc74c1a04d528f288684634ded"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$tripwire_hook.cfg"
+hash = "bff5de7089ed00e11b4327180eac2895073afc15596408e40a0e0ed9da72bf70"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$vine.cfg"
+hash = "b7638c65c766d2769d04cf402f4fc1adb9bb617dde31a7b09b8a20b7f9fb2292"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$wooden_axe.cfg"
+hash = "d943bc621f261c8c57cecfb0aa3ff961423d91aec42227f1bc8e6de342776bec"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$wooden_hoe.cfg"
+hash = "d011b8048aa55e89a00fe3dc6100f73077bfaa9bc5a4ef36a8975beeea2f8406"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$wooden_pickaxe.cfg"
+hash = "fbca4fad39b99d64c910d7a2be580e069a70f706a28247d27066b0b8cf1b75f0"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$wooden_shovel.cfg"
+hash = "49d45d405ac42bfb570b4237c80f3967c26932cc960f383ff423e053d57cc5f4"
+
+[[files]]
+file = "config/adpother/Fuels/minecraft$wooden_sword.cfg"
+hash = "e9d31313d496c705ad03c046ad88d9d444881b945f2f9c6cef39bbe953fc118d"
+
+[[files]]
+file = "config/adpother/Fuels/rftoolspower$blazing_rod.cfg"
+hash = "a25eebe9d4c654ce6983dfdc79ff6f417a01ed39b07606b66fc48233ec973f77"
+
+[[files]]
+file = "config/adpother/Fuels/tfc$peat.cfg"
+hash = "202037ca5b1aafc02dba891f8627d80b81cbf8a165c131b97b5eabc477755a3f"
+
+[[files]]
+file = "config/adpother/Fuels/unlit$coal_dust.cfg"
+hash = "82ddf2f7eafa51e791d62cd68893155fdc0a9337e2ddc6beb4714e5bbd3d9178"
+
+[[files]]
+file = "config/adpother/Impacts/environment.cfg"
+hash = "627816d753458088569f64fb93cf499f026aeca567f6e3d0ce77a2c17489c8a9"
+
+[[files]]
+file = "config/adpother/Impacts/fluids.cfg"
+hash = "dbef52a59b18be56fcfc16777a861902e2da3ef02484c232696d3dea207dd856"
+
+[[files]]
+file = "config/adpother/Impacts/hostile_mobs.cfg"
+hash = "4b5cfd087e08e276a5941c23c314d3e772b2ac70645886979b2214c0add1015b"
+
+[[files]]
+file = "config/adpother/Impacts/livings.cfg"
+hash = "1ba50712a8cdedc19437b46ed21aa6b0b85b9cb8d73aaa5ec5d6165d4c40e832"
+
+[[files]]
+file = "config/adpother/Items/aerometer.cfg"
+hash = "255dd5d24eb2f7a713835b0c059b78e515a53ac2128e49360e6d2d96a58656ce"
+
+[[files]]
+file = "config/adpother/Items/respirator.cfg"
+hash = "aa31e7e78ffce8cbfd0a6a828c38de29cc348b06fe8e846223e5ed4ee40fe17a"
+
+[[files]]
+file = "config/adpother/Items/vacuum_bag.cfg"
+hash = "7ac2ae5534b27ee732c20eeaad83ae5f4e385c3894afebd011ed56cef04a762d"
+
+[[files]]
+file = "config/adpother/Items/vacuum_tube.cfg"
+hash = "a60c062d34451e2046389ad58112c2670f454b4962cab9db396d7aed3ae5ac4a"
+
+[[files]]
+file = "config/adpother/Pollutants/carbon.cfg"
+hash = "3d2c65596bbd24a5a5bf6dc5153b559cb39491c945ade66c4c67012e904adc6b"
+
+[[files]]
+file = "config/adpother/Pollutants/dust.cfg"
+hash = "32e0930dfb680a2b7b2c53a22f3dfdcd2367cceec28f1694b4eb26b4c7e9402b"
+
+[[files]]
+file = "config/adpother/Pollutants/sulfur.cfg"
+hash = "33a9a64c88a2f8ee9257e1005b831ee095c3d537971e8427d1762c703554ef5e"
+
+[[files]]
+file = "config/adpother/Respirators/ad_astra$jet_suit.cfg"
+hash = "fd4a759ab3db950a21440c9a0c099f32d30310857100d56829905867286064d2"
+
+[[files]]
+file = "config/adpother/Respirators/ad_astra$netherite_space_suit.cfg"
+hash = "39834578b14b38ced65391e3bef70193921203a6ec7c42037a2664bfa1d3129b"
+
+[[files]]
+file = "config/adpother/Respirators/ad_astra$space_suit.cfg"
+hash = "0a91c19d39fbf070a4e97bf071b1a162c0d0144a5ae7293909167659c005e040"
+
+[[files]]
+file = "config/adpother/Respirators/ad_astra_giselle_addon$netherite_oxygen_can.cfg"
+hash = "d971266a3c37ff054f97bec932ee032d95716b8a457eb8db2a6860b690c254ce"
+
+[[files]]
+file = "config/adpother/Respirators/ad_astra_giselle_addon$oxygen_can.cfg"
+hash = "edc1694d9743a2924ac43fa6918a2ba499d30ca3105736a36bb0910900c3ab5f"
+
+[[files]]
+file = "config/adpother/Respirators/adpother$diamond_respirator.cfg"
+hash = "d440ca43265321adcba656d308caad9c22708e3798bb61f73ff4aea346d2eb36"
+
+[[files]]
+file = "config/adpother/Respirators/adpother$gold_respirator.cfg"
+hash = "4bfe3febdaadeaa77765839cc1df7eac28d70ad8444257021a8cfec1915d0efc"
+
+[[files]]
+file = "config/adpother/Respirators/adpother$iron_respirator.cfg"
+hash = "949d34344da46404cf7af584e7200fa33e61e7b175556535b792c4691370a3fc"
+
+[[files]]
+file = "config/adpother/Respirators/create$copper_backtank.cfg"
+hash = "b7b2c325a5453de63eb7503c9401a45cd3d41367cbf32258760766953efad0ee"
+
+[[files]]
+file = "config/adpother/Respirators/create$netherite_backtank.cfg"
+hash = "a856cce5bc7e8c4e4ebe703a7c3fc9169cf814e9a8cbad24193d1fd7cf1f663d"
+
+[[files]]
+file = "config/adpother/Respirators/createbigcannons$gas_mask.cfg"
+hash = "c138cfc1009738188f634f72ca9ed1e64b5a1fd4b9417de9aab4353b64ee04aa"
+
+[[files]]
+file = "config/adpother/Respirators/creategoggles$chainmail_backtank.cfg"
+hash = "6c07c882bb5d39869fc8508fcce0f2528db5fb79627ce08baf4bb247e4340b12"
+
+[[files]]
+file = "config/adpother/Respirators/creategoggles$diamond_backtank.cfg"
+hash = "56c482c95ca920264c6f3a05a5dbd1c115eec6ed4626553b1f5bb1bc8a1a9f1e"
+
+[[files]]
+file = "config/adpother/Respirators/creategoggles$golden_backtank.cfg"
+hash = "0fc6f40c88182ce6eef4ff0eec76cec84843885d92cf05eb0419b7ee52d57ffb"
+
+[[files]]
+file = "config/adpother/Respirators/creategoggles$iron_backtank.cfg"
+hash = "2d14177f9ee3dc54d15f89dbe49a4b491ad215debc7be7c2be7d338e7e3a43af"
+
+[[files]]
+file = "config/adpother/Respirators/creategoggles$leather_backtank.cfg"
+hash = "3d63112e052e9a92be8d00f2f4b603b40c7d81216506801955aae086b7bf1c2b"
+
+[[files]]
+file = "config/adpother/Respirators/electrodynamics$combatarmorhelmet.cfg"
+hash = "1e49c3bf2afc8f321ccd95dbb49193f3604a3178ccb8b9d85b89c2e42444c59b"
+
+[[files]]
+file = "config/adpother/Respirators/electrodynamics$compositearmorhelmet.cfg"
+hash = "781598af174140da9a9a816e42dff1a42211b49f17d04d9797cee7c3843550e7"
+
+[[files]]
+file = "config/adpother/Respirators/hbm$m65_mask.cfg"
+hash = "6becdf72337c45d928038b36116c922f5fc527a80cdfe59a9245ed015170dd33"
+
+[[files]]
+file = "config/adpother/Respirators/mekanism$hazmat_mask.cfg"
+hash = "29fe8544db1f72615546fe1a41edcb7be33e5e9ecfe63fa938db836d58eabccb"
+
+[[files]]
+file = "config/adpother/Respirators/mekanism$mekasuit_helmet.cfg"
+hash = "7910a5065ccf5e6e92a306afb4da0969df29a109497f97e111bfc2c155a9f042"
+
+[[files]]
+file = "config/adpother/Respirators/mekanism$scuba_tank.cfg"
+hash = "f27cfbd5fcb329b17c4fd04ea9ae7c44736b122f5ec2b03459a20896648b67f4"
+
+[[files]]
+file = "config/adpother/Respirators/projectexplosive$hazmat_hood.cfg"
+hash = "71b1c181edd29f33ab17cdfae8db5b1793ff2fb82526d081d3571b987f6b74ed"
+
+[[files]]
+file = "config/adpother/Sources/animal_burning.cfg"
+hash = "a276bf74bf45198f23cdfaf61870acb9ce8b2403f22302f2942217c83a6b72e5"
+
+[[files]]
+file = "config/adpother/Sources/animal_dying.cfg"
+hash = "d1550d841599c908b6682a176ce904f33ad8b443f61c1da78060b6eade3e9102"
+
+[[files]]
+file = "config/adpother/Sources/animal_feeding.cfg"
+hash = "1f8de2ac07cdf427e035cffc1a7afc4f2ce480227b0a83c8fb6793c5c3a19928"
+
+[[files]]
+file = "config/adpother/Sources/explosion.cfg"
+hash = "7edc72837e3117d347c8a042cf671f7cd9fcddf13ef712d0f8cab7ab3cce2e54"
+
+[[files]]
+file = "config/adpother/Sources/hostile_mob_burning.cfg"
+hash = "58850a8a69fa5c41e9b7da591f8a27a540ea84f01f2b2d9b90c0e6ea978dc2e0"
+
+[[files]]
+file = "config/adpother/Sources/hostile_mob_dying.cfg"
+hash = "d75408b661575398a54a49681420024c64cd2b101a67550c97dba45206273a06"
+
+[[files]]
+file = "config/adpother/Sources/lava_touching_water.cfg"
+hash = "eadbfd68ac28dc0080a8511fb039f75658304114fca73239a22dcb77b5be37f0"
+
+[[files]]
+file = "config/adpother/Sources/player_burning.cfg"
+hash = "93af3ec589a9121121536a85b857d47f746b48012a783012f934606724bacd0e"
+
+[[files]]
+file = "config/adpother/Sources/player_dying.cfg"
+hash = "d6a90e5d3eee2f785715cff0091e09ea87e0a826fe7218a8eac1bf48d9f14657"
+
+[[files]]
+file = "config/adpother/Sources/player_eating.cfg"
+hash = "515d1cf8ca4911af49ff9f6c1eaca4c68814e36f258e536fa591d21ffe929b9c"
+
+[[files]]
+file = "config/adpother/Torches/aether$ambrosium_torch.cfg"
+hash = "f8dbf8b0d5f8ec7fae386ac2f7ea26aee1d617286bbf2963cace19febd18c399"
+
+[[files]]
+file = "config/adpother/Torches/aether$ambrosium_wall_torch.cfg"
+hash = "e44f5a4f0d9a3154c2c790a804958db616b6b70d395834e00d3f3386bdae69e0"
+
+[[files]]
+file = "config/adpother/Torches/chipped$acacia_torch.cfg"
+hash = "e16e3bd4fdddb3d4389511c861be26fb8e33ff3929e39d8750d7f5abcd4f0d29"
+
+[[files]]
+file = "config/adpother/Torches/chipped$acacia_wall_torch.cfg"
+hash = "3b3406fc35cc72203c37caaadafc7b6198d689ccfedaaf8b2239223883dca0bb"
+
+[[files]]
+file = "config/adpother/Torches/chipped$birch_torch.cfg"
+hash = "d3395253d0013193b25ddaa864de2c3fad03000419c591980695636f168fb8da"
+
+[[files]]
+file = "config/adpother/Torches/chipped$birch_wall_torch.cfg"
+hash = "2a4fa8106332dea6c7404b2a75235d06bf70c8c5eebb1b846a7824a18e1b30f7"
+
+[[files]]
+file = "config/adpother/Torches/chipped$crimson_torch.cfg"
+hash = "a5320adb07b12e62367137eb34a819af6f1c3ff58c509657c69d52a8cf1f1f2f"
+
+[[files]]
+file = "config/adpother/Torches/chipped$crimson_wall_torch.cfg"
+hash = "ecd6e1ee991ed8a3100fb6ea8648dbc0c7a31d0900a862d1d84e93a8d9a21f4c"
+
+[[files]]
+file = "config/adpother/Torches/chipped$dark_oak_torch.cfg"
+hash = "f4862c2fb913682f3f965414d96d739429992f145e1ce74f0c13e69cc25a64f4"
+
+[[files]]
+file = "config/adpother/Torches/chipped$dark_oak_wall_torch.cfg"
+hash = "b430361d2967824707c2a0a6303ef9b13b888504838dcc94dd3ed9dd9f12bca5"
+
+[[files]]
+file = "config/adpother/Torches/chipped$glow_torch.cfg"
+hash = "dec82c6d8900f7ae21829b63f74d0072b417869e57c3925764f736e6afbf2387"
+
+[[files]]
+file = "config/adpother/Torches/chipped$glow_wall_torch.cfg"
+hash = "2ec35fc2d3f0a50f8a0556d85ee79c5ed825d2f37348dcc4fdaf75b761c3a44b"
+
+[[files]]
+file = "config/adpother/Torches/chipped$iron_torch.cfg"
+hash = "c045c205bcd0b423eb50945b9e21c25d6ecc70888c076a3a6832b7a48893f483"
+
+[[files]]
+file = "config/adpother/Torches/chipped$iron_wall_torch.cfg"
+hash = "e9eed393ea2c8ca0d4e795e28aeb987e4299c240622abff06792460bd1ede0ce"
+
+[[files]]
+file = "config/adpother/Torches/chipped$jungle_torch.cfg"
+hash = "978eb288ed04823ce83a865675c2292b0efa78752d36dd86917583564972a191"
+
+[[files]]
+file = "config/adpother/Torches/chipped$jungle_wall_torch.cfg"
+hash = "f62ee7c7401470cd16e6f465e39fa09178231c06651a4c7f34894d2220e55a86"
+
+[[files]]
+file = "config/adpother/Torches/chipped$spruce_torch.cfg"
+hash = "36e56068a7fa97709de67e4892f45fe1170f2d38080fe52f0a8784d47499fb7d"
+
+[[files]]
+file = "config/adpother/Torches/chipped$spruce_wall_torch.cfg"
+hash = "1f5ab2b358559b102524d75b789d4852cfeb68f25cf6d2a87717a7f0e4ff49ba"
+
+[[files]]
+file = "config/adpother/Torches/chipped$warped_torch.cfg"
+hash = "ea837aaf9d487002df5c2f34238c6979703db0f424870ce372f929fcc623f72e"
+
+[[files]]
+file = "config/adpother/Torches/chipped$warped_wall_torch.cfg"
+hash = "b4c33de8e739e94f778ff05116629e04903c532dc6943e6e082a8a8843773a8e"
+
+[[files]]
+file = "config/adpother/Torches/framedblocks$framed_soul_torch.cfg"
+hash = "97eeb75078f565edc6c17a3e93c186f52ecf92bc320dded2111ef8a6ee4b0ada"
+
+[[files]]
+file = "config/adpother/Torches/framedblocks$framed_soul_wall_torch.cfg"
+hash = "9c8112e5463ad89ab59930b8ca45d765782877cad4c8d1535507c44a13a2e409"
+
+[[files]]
+file = "config/adpother/Torches/framedblocks$framed_torch.cfg"
+hash = "aa503612f114e6d53da179c7a9433aa5b363a76d2313f9bf00a82080e8e06071"
+
+[[files]]
+file = "config/adpother/Torches/framedblocks$framed_wall_torch.cfg"
+hash = "91a58ec83f05dcf51259215f466a00d62592ecbf8d3b4ac2f6d9bd21322f942e"
+
+[[files]]
+file = "config/adpother/Torches/hardcore_torches$lit_lantern.cfg"
+hash = "0c97804abfac4c69f2e770028ce91b4fa3f995ecfc7ee8e13255899dbf83fd08"
+
+[[files]]
+file = "config/adpother/Torches/hardcore_torches$lit_soul_lantern.cfg"
+hash = "91543ef20a810c94557a94b8679f57544e0e41d94ca4941a2b8b858f6adf4d19"
+
+[[files]]
+file = "config/adpother/Torches/hardcore_torches$lit_torch.cfg"
+hash = "71adb7cdc57d0844728f888a74c974e25b120235df3eef61122bef96a886c936"
+
+[[files]]
+file = "config/adpother/Torches/hardcore_torches$lit_wall_torch.cfg"
+hash = "0907011d5752090eb835d7be06f65ecf2fba4036a7079dfdd4c544098973cedf"
+
+[[files]]
+file = "config/adpother/Torches/hardcore_torches$smoldering_torch.cfg"
+hash = "7fe9e18ecb6ae5c1a362a232baadeab91c48c15013a3c2fbcf833d570a99a139"
+
+[[files]]
+file = "config/adpother/Torches/hardcore_torches$smoldering_wall_torch.cfg"
+hash = "ff9577a42f5f80b1defa493c19e41bea3bb436e40df082fd6302c9bb12f6a076"
+
+[[files]]
+file = "config/adpother/Torches/magnumtorch$amethyst_magnum_torch.cfg"
+hash = "a448fecbf23de03fe0d8cca2c0cb86bc669d4e49f0a156b7647f4dda4d65c20d"
+
+[[files]]
+file = "config/adpother/Torches/magnumtorch$diamond_magnum_torch.cfg"
+hash = "0f481f78e10a72ff6f226fbf7fdd8c21f4c2fe79e240aabf1b2c544d9240546a"
+
+[[files]]
+file = "config/adpother/Torches/magnumtorch$emerald_magnum_torch.cfg"
+hash = "e78523072ac58d0b119a3fcd9829a23f04098f5aa1a7035177bc08d47488ec1a"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$acacia_tiki_torch.cfg"
+hash = "78f66b87f5ef51f50c29c52d2867ec679f655f8ba5cdbe2d5c48be3407d45c52"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$bamboo_tiki_torch.cfg"
+hash = "21ce447acb5a28103b2d81f8661e937838b7b43f0da7e5d56b97aa8c960836c2"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$birch_tiki_torch.cfg"
+hash = "67d699437179f0bbc116f474006bbad610a78e93b16e133fbb3ce8465fe1c589"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$crimson_tiki_torch.cfg"
+hash = "523457bacf9d08154e9c5c3f287e768dd06b2b934f0eec8174a8653fe38dcdbb"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$dark_oak_tiki_torch.cfg"
+hash = "f3546593746ea8dedcdca2bfcfae165be05aa7fc5e757f9c147c3ee76b4f42f6"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$framed_torch.cfg"
+hash = "3241ccc5fd5e1e38b36c0b27870cd67c50e92761c03412e535bf1766d678b922"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$iron_framed_torch.cfg"
+hash = "c28f722055a42e4a06d2967a966633678b302b93380c45effca27079c49ab52a"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$jungle_tiki_torch.cfg"
+hash = "32a795c1d19bd648d880e0607ab2c4ca77ee7b3a30e71d9e61d9705af2abdf2d"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$mangrove_tiki_torch.cfg"
+hash = "35ab3fdc541258ffc44eec201e3768c9743d05006ba439b5f68b252f7c001137"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$oak_tiki_torch.cfg"
+hash = "37603e59e15ac058fa833416278fd8bb7840fbc569693c9d99069c84c6af36c1"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$reinforced_torch.cfg"
+hash = "1e0ee0d3f8f3d38ef818b02cf0c24ecc3568ecf26d0eceac2747631e5970b0d6"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$rustic_torch.cfg"
+hash = "cb2c4e6f926a4ded2b69e4101fb963d315bee3d1e4fe0f9fd0f5fe8cd0ee5d46"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$soul_acacia_tiki_torch.cfg"
+hash = "ccae8a52702624e8947df621d37c93bb5f31932fba979f822badf93209a68f37"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$soul_bamboo_tiki_torch.cfg"
+hash = "dbcc485813518c17a003632c6e5f5ef8aecf76013d51ee8d81497001121bc4cc"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$soul_birch_tiki_torch.cfg"
+hash = "7e632ccdf0ab54ac899a067573d3ad16adeef40a6913ff80c29df6f02eed11cf"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$soul_crimson_tiki_torch.cfg"
+hash = "92eff5b4ee8d39e4d3a3de1962184fc8aaa96a0c12c68b07e174db83ba0702e4"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$soul_dark_oak_tiki_torch.cfg"
+hash = "538b12c3ebe4fac831387edb1eab2c38fc701781a7be49012460fd505262e9ed"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$soul_jungle_tiki_torch.cfg"
+hash = "6a4e7d569c4216f680d78681c009ae4fa70a05de6326ee4c1ed5aa3cf82e20dd"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$soul_mangrove_tiki_torch.cfg"
+hash = "3d70396da85572fc1afce23ef8a837ba38e7c0083290a3456e8794f61c9b09e8"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$soul_oak_tiki_torch.cfg"
+hash = "7b84ea4fd4e98920c6c2e0457491111b5d1bf493253918e55eb5ede5d28088ef"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$soul_spruce_tiki_torch.cfg"
+hash = "c050579dc34332d49c14606a6c64e4f39504d1bac60af439ac6073835d7877e5"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$soul_warped_tiki_torch.cfg"
+hash = "0ad59db195226a59a20e68ee0cd2a32dd68c6b0792f1b9e1dee6d5806012c68e"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$spruce_tiki_torch.cfg"
+hash = "5f1912a6cb4ef9dce720fadd54715b63f03262017c35e4e9990837efa98e9578"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$upgraded_torch.cfg"
+hash = "5dea7608fb76b20bc66d88bd631bf3d2b64f2ed981a1813cbd9245ac76d96e27"
+
+[[files]]
+file = "config/adpother/Torches/mcwlights$warped_tiki_torch.cfg"
+hash = "b83d727ae9df59bc7afa8708bf0e6a7a97b047d4007d723dcc1ab7ce8ea80e9b"
+
+[[files]]
+file = "config/adpother/Torches/minecraft$soul_torch.cfg"
+hash = "907467148d9f5c8b16163cc1b1f3c32e04629c631290151d1336200c7d5c6aa5"
+
+[[files]]
+file = "config/adpother/Torches/minecraft$soul_wall_torch.cfg"
+hash = "43f4593ae81ce1a4a0d501120563f318ce7caa1adb9bc03c080d3ca953d96971"
+
+[[files]]
+file = "config/adpother/Torches/minecraft$torch.cfg"
+hash = "f27f1ee442c3bbf915e38d8c87f71114209d0cac58ff755b5f826ddd8547c5ef"
+
+[[files]]
+file = "config/adpother/Torches/minecraft$wall_torch.cfg"
+hash = "6fba1900948efc9706551d0e7447bb9246b28fb89339696afdde136953a4a727"
+
+[[files]]
+file = "config/adpother/Torches/realistictorches$torch_lit.cfg"
+hash = "358e8bf937cb815107187e29402ee9394a7106b7d0423ed9c207c7031eda090a"
+
+[[files]]
+file = "config/adpother/Torches/realistictorches$torch_smoldering.cfg"
+hash = "9a09e990bd31944814b5e6e3e146d065967c541ac20254fdf2a651cd99feac6b"
+
+[[files]]
+file = "config/adpother/Torches/realistictorches$wall_torch_lit.cfg"
+hash = "2bf2d471eb36d5594fdd53ad559c0e770c6e94f613ba23854b656cb504a3aad2"
+
+[[files]]
+file = "config/adpother/Torches/realistictorches$wall_torch_smoldering.cfg"
+hash = "4f1043d500bc1800e83ce5976c6271c107831dc2dfd59f32bba67d252a415385"
+
+[[files]]
+file = "config/adpother/Torches/supplementaries$sconce.cfg"
+hash = "adf44dffc28fa02728ef1eec8a7ffba9084af0acec873ea699df38a513323b90"
+
+[[files]]
+file = "config/adpother/Torches/supplementaries$sconce_lever.cfg"
+hash = "58f7a91c6f4231c12138c8994c1b27cf75828caff736b6749cb983f3578fefae"
+
+[[files]]
+file = "config/adpother/Torches/supplementaries$soul_sconce.cfg"
+hash = "f59c001e2f16dc6bcb9292821f7703063589c94157dc2c0f24d72c8c1c32c343"
+
+[[files]]
+file = "config/adpother/Torches/supplementaries$soul_wall_sconce.cfg"
+hash = "78289574aaa41891b947e9f95eb568b5bbaf645cf9806c28f9d5760cac1c724c"
+
+[[files]]
+file = "config/adpother/Torches/supplementaries$wall_sconce.cfg"
+hash = "df1a94d984a4a5a3363830344ad4bbe96e879a0d41eb0e3e58c3671aa1e5e787"
+
+[[files]]
+file = "config/adpother/Torches/tfc$torch.cfg"
+hash = "1bb79af160abbcd8b60d9a0f40028d577a7ceac342f4bdb4567ff79e39ba9287"
+
+[[files]]
+file = "config/adpother/Torches/tfc$wall_torch.cfg"
+hash = "953014e22b451bf941fb4704bb3879474fa9c4a1e4494dd07a6e205042071443"
+
+[[files]]
+file = "config/adpother/Torches/unlit$jack_o_lantern.cfg"
+hash = "2541707f9dbb7d085b2d54b2254941d31e1be787f80ba0c9def6a37ad5cf286c"
+
+[[files]]
+file = "config/adpother/Torches/unlit$lantern.cfg"
+hash = "24f1887b47a1f862e51c5ae5a254aa0e03431d379e28a1ef016a50741f0705de"
+
+[[files]]
+file = "config/adpother/Torches/unlit$standing_torch_lit.cfg"
+hash = "74e9eaeb0f73fa9f7640295b2e62557746d572d8c87eb6a31e9e7db95e4006d6"
+
+[[files]]
+file = "config/adpother/Torches/unlit$wall_torch_lit.cfg"
+hash = "55eb3767ffe5b79ce02da7f57d8a98caedd0569b540616136bb23cc40689a2ce"
+
+[[files]]
+file = "config/adpother-client.toml"
+hash = "c9e77e4644fc522e46e9fa44fcc4dd912d7e8e6bcba451aefdfe87191669c4df"
+
+[[files]]
+file = "config/adpother-common.toml"
+hash = "17b570a495f2f6aa2c72d6bbfbe4f390af9469e52ce28242546e57d703ab0566"
+
+[[files]]
+file = "config/Advancedperipherals/general.toml"
+hash = "7e0aeb2ca910d573019420a7ec2b452b3ba046411a2d1c6d9ee53ba08d51678e"
+
+[[files]]
+file = "config/Advancedperipherals/metaphysics.toml"
+hash = "f815a0f04a93fad5cacca28e5db7fae1d1b006a160ff44666a854cf878e48df7"
+
+[[files]]
+file = "config/Advancedperipherals/peripherals.toml"
+hash = "9f4c7798706e0eddc741856b0c5568a2ba77f718317f1be22e550a33c3dcc2d9"
+
+[[files]]
+file = "config/Advancedperipherals/world.toml"
+hash = "d7f384a445706d453a0d392d12eb983d9417405656495c4d617f0d9dd87f1749"
+
+[[files]]
+file = "config/ae2-client.toml"
+hash = "c003fb3ac64c789cea15fd44a8f19d1f4f0c925758d376406472294f16a5b52d"
+
+[[files]]
+file = "config/ae2-common.toml"
+hash = "d5bb325da6d3dbaf0015cf02fbd2d708c22fe761232d2b9bb2112e1f187458d2"
+
+[[files]]
+file = "config/aeronautics-client.toml"
+hash = "27ff265934c173ba8a925505f3a1423bbe20cd5adbf8410bb6c921e318b62e6a"
+
+[[files]]
+file = "config/aeronautics-server.toml"
+hash = "a9302b0253e494e7d80f0a2785bf4514b0b67da85796437ca032482db62be514"
+
+[[files]]
+file = "config/apotheosis/apotheosis.cfg"
+hash = "0d567c27b10feb3945d329fc6ff0bf4f3eaeace7456aa814b7912063b2281e42"
+
+[[files]]
+file = "config/apotheosis/apothic_attributes.cfg"
+hash = "336a1dcfde783fb49e7f5ae3f5905179e2e7800c0cd41cee8fc6bd210edb2e06"
+
+[[files]]
+file = "config/apotheosis/apothic_enchanting.cfg"
+hash = "2150a9e5f1bf77a33843d3a9d290efad799e7aaf338b1f6d0bedfae190864aa8"
+
+[[files]]
+file = "config/apotheosis/enchantments.cfg"
+hash = "1d4a48747a1846a329c56cd77cdb545c24081119a85500f76e20443433fb2700"
+
+[[files]]
+file = "config/apotheosis/name_generation.cfg"
+hash = "bfcfc0ac83a553bb7355b34d076669001f6999d0338f51e260c5132b820c124b"
+
+[[files]]
+file = "config/apothic_spawners.cfg"
+hash = "eda93df8c30acf8d7e14f4f2baf583f77ec37fcc05d8acc85988ffd465d5038c"
+
+[[files]]
+file = "config/appliede-client.toml"
+hash = "ff5824e4bafeccaf9a9d23f152be01995a9cb00637e8b1607043062bdbea4082"
+
+[[files]]
+file = "config/appliede-common.toml"
+hash = "d4f89e10bf04fe07e0fdc356af6779d1457185b1f97d41e4cb694ea8e79056e7"
+
+[[files]]
+file = "config/ars_nouveau/doc_data.json"
+hash = "081b1b98b191d81c4ff5b49760b51f491bb330a6ac45dfac831a3a6313cb072f"
+
+[[files]]
+file = "config/ars_nouveau/glyph_accelerate.toml"
+hash = "a31f5889f63fe0dbf691ee7dd7206899a57deef186b3b2b46d7efa628c4c9d80"
+
+[[files]]
+file = "config/ars_nouveau/glyph_amplify.toml"
+hash = "1f08cedc144ec201d890842b5073d9c5f7a9b061274a472b29ca564b4ba819cf"
+
+[[files]]
+file = "config/ars_nouveau/glyph_animate_block.toml"
+hash = "0fb48deefa414eb5b2df9f519ae8e8df8253f8d26565a41c275b9b8a54254fc4"
+
+[[files]]
+file = "config/ars_nouveau/glyph_aoe.toml"
+hash = "6067cc16ce094c79c33841a718a5b9af9ecfaddb56f186b0901df50e76b7c0ab"
+
+[[files]]
+file = "config/ars_nouveau/glyph_blink.toml"
+hash = "b1be9bd915365b3abbe81b327dab17f7f26bb43f3ad11ea6bb4bfea35d091b28"
+
+[[files]]
+file = "config/ars_nouveau/glyph_bounce.toml"
+hash = "62447efc5276f8069a2ea44a1627c59a92e260fea86cf3ba8b617cca3509e1d2"
+
+[[files]]
+file = "config/ars_nouveau/glyph_break.toml"
+hash = "ad9edccc148cb07d3134acb4a4ece9a77c38cad6e5ef2ca9bb11ca25ae5ef05e"
+
+[[files]]
+file = "config/ars_nouveau/glyph_bubble.toml"
+hash = "92fc53b20e893fcf59264d4804f875936ba78e4e593591fef16e095e094fb70a"
+
+[[files]]
+file = "config/ars_nouveau/glyph_burst.toml"
+hash = "78ab4ac2f8e4b1509226075249774feb048851007aa5b6bd1dde6132f68bfed1"
+
+[[files]]
+file = "config/ars_nouveau/glyph_cold_snap.toml"
+hash = "228b1ac24a26b16c65ea1e40d7cb6adc912e17e319f741ceb6fe025cbcd988c6"
+
+[[files]]
+file = "config/ars_nouveau/glyph_conjure_water.toml"
+hash = "8c09b754d12127b13e3b5c4b1ca02f833480e5b17ea5c30407fff2bf2437bbc6"
+
+[[files]]
+file = "config/ars_nouveau/glyph_craft.toml"
+hash = "a816b622f7f5f854eab26acc5482df2b3899ac5347552bbfa4fd9d9c0463c85c"
+
+[[files]]
+file = "config/ars_nouveau/glyph_crush.toml"
+hash = "14eb1329449f03ac7941a6eea6e74fd1fea8b47e42a250ce2099e00e3ee4988d"
+
+[[files]]
+file = "config/ars_nouveau/glyph_cut.toml"
+hash = "b8415cea74a8a393207ff5246ddb8e1834eff5f6bd23c7bc410c60c1611e9d83"
+
+[[files]]
+file = "config/ars_nouveau/glyph_dampen.toml"
+hash = "dd21ec3899d06bff70793eeefbdc372e0b93b3842bf1e1c8a15f7e0b0f8e5f7f"
+
+[[files]]
+file = "config/ars_nouveau/glyph_decelerate.toml"
+hash = "b5990e67e62d60837508ef900955ba274ed580aa865cd377379ddf69762cdc85"
+
+[[files]]
+file = "config/ars_nouveau/glyph_delay.toml"
+hash = "64b39a22cd33e19c245dbec70e14da76da09368a16e346e42bd95cce5fd91e54"
+
+[[files]]
+file = "config/ars_nouveau/glyph_dispel.toml"
+hash = "0526dbfce1d8351539200857e343455871cc811a025f43568217d360e335413a"
+
+[[files]]
+file = "config/ars_nouveau/glyph_duration_down.toml"
+hash = "102d57868ed836487c5e9d1060027211f86eea12cc95db7c8650fe8c4bf1239b"
+
+[[files]]
+file = "config/ars_nouveau/glyph_ender_inventory.toml"
+hash = "2a1fcb27cfcdf2ae95bafe7b485977cd22b64ff593a9a0034827858e47bd935b"
+
+[[files]]
+file = "config/ars_nouveau/glyph_evaporate.toml"
+hash = "a816b622f7f5f854eab26acc5482df2b3899ac5347552bbfa4fd9d9c0463c85c"
+
+[[files]]
+file = "config/ars_nouveau/glyph_exchange.toml"
+hash = "2a1fcb27cfcdf2ae95bafe7b485977cd22b64ff593a9a0034827858e47bd935b"
+
+[[files]]
+file = "config/ars_nouveau/glyph_explosion.toml"
+hash = "beacf60540f77b97b4bc12e4aa722c425893bf6d22745c8e6c935b8d85d90aba"
+
+[[files]]
+file = "config/ars_nouveau/glyph_extend_time.toml"
+hash = "a31f5889f63fe0dbf691ee7dd7206899a57deef186b3b2b46d7efa628c4c9d80"
+
+[[files]]
+file = "config/ars_nouveau/glyph_extract.toml"
+hash = "558434e11f6a82855a8e43c6bf4896bcc86677aed0f6a06827295c0c1d33fbe7"
+
+[[files]]
+file = "config/ars_nouveau/glyph_fangs.toml"
+hash = "4cc4c94639da07abb843d2f0e213c7e00e6f97ac25f4d9bd47ec592f25f4a022"
+
+[[files]]
+file = "config/ars_nouveau/glyph_fell.toml"
+hash = "2d63e4dab44c445888035153f016535a471b45a5b63cb5060727dbcdd4eb4e41"
+
+[[files]]
+file = "config/ars_nouveau/glyph_firework.toml"
+hash = "8e7fbe8d06d9e7fdfe4e191f9a1ad699813eee2e41e1ba3ecec22392925591e7"
+
+[[files]]
+file = "config/ars_nouveau/glyph_flare.toml"
+hash = "61e5c27ed697fb87fb693aaf0f1dd0e7d40081a589c59c00bb2b004aa2a743ea"
+
+[[files]]
+file = "config/ars_nouveau/glyph_fortune.toml"
+hash = "a1b14281c77dc0588771af4e235d03912b17b73090d68a2f4106b6a0d3ff4fd5"
+
+[[files]]
+file = "config/ars_nouveau/glyph_freeze.toml"
+hash = "cd7351df30eadfd4a5583dee4882fac2f76fef2e0d1f7e3cd7a9b9a354d61e65"
+
+[[files]]
+file = "config/ars_nouveau/glyph_glide.toml"
+hash = "ea07f2419ded616ff01c33cb04c81cdc1eff77ca681eb16b2351e0a7aa41fbb1"
+
+[[files]]
+file = "config/ars_nouveau/glyph_gravity.toml"
+hash = "db83e5fb8ce9e8fb19e25655a233c3a6800f8437f8e776c9e3cca78875cda12c"
+
+[[files]]
+file = "config/ars_nouveau/glyph_grow.toml"
+hash = "8cb26465bdad2ecee54319f83445a41ba2bbf26a7071eac93131812ea0af3e53"
+
+[[files]]
+file = "config/ars_nouveau/glyph_gust.toml"
+hash = "9f60447a11660f62afafcf56c295faa78208fc83df991a4ccde07ce9cd9f28d0"
+
+[[files]]
+file = "config/ars_nouveau/glyph_harm.toml"
+hash = "e132dad7db10594ae4c4f421300194e66d242b3c12017b5bd878cc6d17c0c781"
+
+[[files]]
+file = "config/ars_nouveau/glyph_harvest.toml"
+hash = "63274ce775cae15a45124a0e8cb84021aa4e3f228a48cc3e88157c90f3aaf84b"
+
+[[files]]
+file = "config/ars_nouveau/glyph_heal.toml"
+hash = "8973781972472014a1b81e4107734c482ef9cc268ddb08d73901838503b776a7"
+
+[[files]]
+file = "config/ars_nouveau/glyph_hex.toml"
+hash = "4169a17c968a70aed11b64fab82f61c19d9d07f0fcc569365ff212008da64c12"
+
+[[files]]
+file = "config/ars_nouveau/glyph_ignite.toml"
+hash = "a8063898d4c718297aa4862f68d4174a6f0d384e05e7b7b55f48fbc01de4c8e2"
+
+[[files]]
+file = "config/ars_nouveau/glyph_infuse.toml"
+hash = "06aa8cd35dea1dd11468c882d121365ef4f786eba6a3cd3eb6687e7715fc1449"
+
+[[files]]
+file = "config/ars_nouveau/glyph_intangible.toml"
+hash = "be5aca1382603d2de080205417d063e09602018ce910ec789cdb47da87f8e46f"
+
+[[files]]
+file = "config/ars_nouveau/glyph_interact.toml"
+hash = "07b250690cc61289a015440fd7b3e97764157b12625ce69f857bc57bc131373f"
+
+[[files]]
+file = "config/ars_nouveau/glyph_invisibility.toml"
+hash = "cad5a54db1c8515614c12f0aae81de81db83a52d4803463f46a998adaaf1c533"
+
+[[files]]
+file = "config/ars_nouveau/glyph_launch.toml"
+hash = "3982b1d34b2ca9665699e3c14bf9919c9e82da79e27cbe0b084b9b578f7ab125"
+
+[[files]]
+file = "config/ars_nouveau/glyph_leap.toml"
+hash = "3f2a6124981a7a360867e319cfd3731c493d449083239a02560ae8ffaa3d284f"
+
+[[files]]
+file = "config/ars_nouveau/glyph_light.toml"
+hash = "bd0bc89ccb0ba38c181596a4378a323e578805bd89e1ba980b2fb3781e2d1d64"
+
+[[files]]
+file = "config/ars_nouveau/glyph_lightning.toml"
+hash = "0177b63a5fcb9e0b50523bb39c5babfd8a6fdf1c6d11b736d337254d5fa4e57a"
+
+[[files]]
+file = "config/ars_nouveau/glyph_linger.toml"
+hash = "a7c281c535969659ba1578598eeaa0d7751c94081acf09f6953bff5b76cf4756"
+
+[[files]]
+file = "config/ars_nouveau/glyph_name.toml"
+hash = "bb76094a2602e94a1b04703879c154b9c7e785e028c06bc48f3c5c377d664070"
+
+[[files]]
+file = "config/ars_nouveau/glyph_orbit.toml"
+hash = "2c62e6e7d96d7bbe5cb9e67af0d0f2003c6021c0a18bfff0de65e2371cf8fae2"
+
+[[files]]
+file = "config/ars_nouveau/glyph_pantomime.toml"
+hash = "59279368035dd965e62431da2d189d417ae78371668b49f8bd6b1c1e325047bd"
+
+[[files]]
+file = "config/ars_nouveau/glyph_phantom_block.toml"
+hash = "595b43d01cdd6aa3b878f032f3e4c240559fba498f0c135ea6e2bdb2e05349cc"
+
+[[files]]
+file = "config/ars_nouveau/glyph_pickup.toml"
+hash = "63274ce775cae15a45124a0e8cb84021aa4e3f228a48cc3e88157c90f3aaf84b"
+
+[[files]]
+file = "config/ars_nouveau/glyph_pierce.toml"
+hash = "a514cd3b7a903a483ae2dacc7ed00cfeb9b2e0663997d4821acb6343a2a19958"
+
+[[files]]
+file = "config/ars_nouveau/glyph_place_block.toml"
+hash = "53883e24d2ec0a7a86d0246ec373e74b252476d3a8aed44a9697b5d61eeb9b62"
+
+[[files]]
+file = "config/ars_nouveau/glyph_prestidigitation.toml"
+hash = "dce9b819f6078583fe575c1f465b0c1bcda44e64edb02d367728512adf65fafe"
+
+[[files]]
+file = "config/ars_nouveau/glyph_projectile.toml"
+hash = "75e67c910beb7a4ac4a20d929fa0075ff3430642b337bd0e59a472b6921e0424"
+
+[[files]]
+file = "config/ars_nouveau/glyph_pull.toml"
+hash = "94f4318b159b004eb17817aa60a0d25fa38e6994e48704ec4e82582010480de9"
+
+[[files]]
+file = "config/ars_nouveau/glyph_randomize.toml"
+hash = "1fbef113921700cb95768f8c25cd28c03ef3814c146592cac08567319169cc4c"
+
+[[files]]
+file = "config/ars_nouveau/glyph_redstone_signal.toml"
+hash = "fcc34d8f285896bb7bdacbd05a7ead8f70ce95b0b11834ac75eb9d267c526b63"
+
+[[files]]
+file = "config/ars_nouveau/glyph_rotate.toml"
+hash = "ab29558b612a2aae5770be84688c7a363874fe3a97662fda1558328b72afd595"
+
+[[files]]
+file = "config/ars_nouveau/glyph_rune.toml"
+hash = "d97f22e6a2dda9ad91f1dab25b2a700ed87a4d91a9420e576e9516c8476603f4"
+
+[[files]]
+file = "config/ars_nouveau/glyph_self.toml"
+hash = "1e88e21e1251b0ec88e73df02fa317ce62b744eaaebc42b1d17349e2b716df73"
+
+[[files]]
+file = "config/ars_nouveau/glyph_sense_magic.toml"
+hash = "944f91fb6ea9d469f2ab8ec81d908af0ff86a2d1d93098d3bcd3fd517046cab7"
+
+[[files]]
+file = "config/ars_nouveau/glyph_sensitive.toml"
+hash = "3bfc7fe9767892cf8d9e8d9622eaa0885e19813bb286c8ce65c18be244a7755a"
+
+[[files]]
+file = "config/ars_nouveau/glyph_slowfall.toml"
+hash = "cad5a54db1c8515614c12f0aae81de81db83a52d4803463f46a998adaaf1c533"
+
+[[files]]
+file = "config/ars_nouveau/glyph_smelt.toml"
+hash = "b3319285867d0e5cf609e171e9d0d1c8a2b3a8706bb26c798ca8a10cbe273cea"
+
+[[files]]
+file = "config/ars_nouveau/glyph_snare.toml"
+hash = "bcc530d2c08046256cd0ceadca6369826157b6dd9d571f7661e60e5e16ce3a79"
+
+[[files]]
+file = "config/ars_nouveau/glyph_split.toml"
+hash = "084c274c075eca508a74685b21c066eea0b14d816652152cd3cc75e6b4f692e8"
+
+[[files]]
+file = "config/ars_nouveau/glyph_summon_decoy.toml"
+hash = "1bdadb76d582d01fb61ece1415abcc684cd37502c759e153c39af3768536a014"
+
+[[files]]
+file = "config/ars_nouveau/glyph_summon_steed.toml"
+hash = "14d04da5fa4e1230b4a0ec76bb55cc5d39d1d7d6ecfbec806add2b5eef2b1d7d"
+
+[[files]]
+file = "config/ars_nouveau/glyph_summon_undead.toml"
+hash = "15786295b7aa1295bff15d52139baefbb0ba532ffa67a9b5a265e664ad7c4d98"
+
+[[files]]
+file = "config/ars_nouveau/glyph_summon_vex.toml"
+hash = "15786295b7aa1295bff15d52139baefbb0ba532ffa67a9b5a265e664ad7c4d98"
+
+[[files]]
+file = "config/ars_nouveau/glyph_summon_wolves.toml"
+hash = "afc91de685aa8e4a619443ff158a55392fc6f300c45aaa83c46cf097c26cd6fa"
+
+[[files]]
+file = "config/ars_nouveau/glyph_toss.toml"
+hash = "63274ce775cae15a45124a0e8cb84021aa4e3f228a48cc3e88157c90f3aaf84b"
+
+[[files]]
+file = "config/ars_nouveau/glyph_touch.toml"
+hash = "a1f827f53981ec72d2f356b6e92ef32d40caf0aeb26c8ee5130d20f51b6c3ca4"
+
+[[files]]
+file = "config/ars_nouveau/glyph_underfoot.toml"
+hash = "6a92f02f8b006e0053d10f27dbc80da9bfa36d0203f52d364b736033c0eaad14"
+
+[[files]]
+file = "config/ars_nouveau/glyph_wall.toml"
+hash = "da7512f154f9718e3c431a095b10bc87da01196897e4c70d85988794e680f2aa"
+
+[[files]]
+file = "config/ars_nouveau/glyph_wind_burst.toml"
+hash = "bba5f0fcca3ed14efcc274b040d300419c6055f0773ead64ef2e56a3b536dc5f"
+
+[[files]]
+file = "config/ars_nouveau/glyph_wind_shear.toml"
+hash = "7aa97b266a9a8af07db4803bd61aeba15e8f6e3e059b562faa3c40bc8da31dd4"
+
+[[files]]
+file = "config/ars_nouveau/glyph_wither.toml"
+hash = "4169a17c968a70aed11b64fab82f61c19d9d07f0fcc569365ff212008da64c12"
+
+[[files]]
+file = "config/ars_nouveau/reset.toml"
+hash = "dce9b819f6078583fe575c1f465b0c1bcda44e64edb02d367728512adf65fafe"
+
+[[files]]
+file = "config/ars_nouveau/rewind.toml"
+hash = "927983e00266b0b3af2d78c1d5c10e791ed052e3cd8e525cc1bdb773845e921e"
+
+[[files]]
+file = "config/ars_nouveau/search_index/_6.cfe"
+hash = "564418d1376f434779fce4c24dafbdd12cacc13545e2e04c630de07cbf32e868"
+
+[[files]]
+file = "config/ars_nouveau/search_index/_6.cfs"
+hash = "61970deb4a27e0dcdb1d72af360ceb77e17d30ec493e04c74fbcf72d74eb11a5"
+
+[[files]]
+file = "config/ars_nouveau/search_index/_6.si"
+hash = "6f6983bfcb4a42ea31cade0be06a5656fdf236e688b2a8d494a9e210195caeba"
+
+[[files]]
+file = "config/ars_nouveau/search_index/segments_7"
+hash = "fba217b378645eabbcb5c93a1df88314a18f8761f25f5c97e528789cc94f4619"
+
+[[files]]
+file = "config/ars_nouveau/search_index/write.lock"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/ars_nouveau/wololo.toml"
+hash = "d97f22e6a2dda9ad91f1dab25b2a700ed87a4d91a9420e576e9516c8476603f4"
+
+[[files]]
+file = "config/ars_nouveau-client.toml"
+hash = "442e7d4aa8f85dc37e8bfa29a71126b1757056a82cb825e606fae4470a814a56"
+
+[[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "027bdab2329e2e71cc2546871f3eca724cd97a0667a623c9de7fc7c4e9dfd9b4"
+
+[[files]]
+file = "config/ars_nouveau-server.toml"
+hash = "50d87126cc3863dba54f9cbf1fa7161c4293ce4dc056275a23510a4a846df9e1"
+
+[[files]]
+file = "config/ars_nouveau-startup.toml"
+hash = "0d44fbcf1c1b361b833e1e0da847d5c5d1ca38f927a55b057e14e13e30ae85fb"
+
+[[files]]
+file = "config/ars_ocultas/base-server.toml"
+hash = "cd85630b4f7e3387557b3288d1e102deb8a7dd030e36a22696835ee9f4bd293b"
+
+[[files]]
+file = "config/artifacts/client.toml"
+hash = "fcc980a4e12e76dc42a3bc27db9fe237f628c63e2544048802b239a2a989c44c"
+
+[[files]]
+file = "config/artifacts/general.toml"
+hash = "b73793e634d1a441c12ed1c3d02ec074b2f19a24766512f78ff0b9d83cf9768b"
+
+[[files]]
+file = "config/artifacts/items.toml"
+hash = "85218a5af8b311d663c58a6c9b69c98eebd92fb8d1b8aaffab4118aa22519cdf"
+
+[[files]]
+file = "config/better-advanced-tooltips-client.toml"
+hash = "5b0da765c45397402cffe340f632544a8e740a767937f353a3a8206b6cdde0fa"
+
+[[files]]
+file = "config/botania-client.toml"
+hash = "f15b774c164ae07a980dc0959f3f080ecfed9d533fbe8b7588eedfc67e251ee7"
+
+[[files]]
+file = "config/botania-common.toml"
+hash = "12ce25ff86b995a8fb1e3933dbe50526eb1fe610793a6bca98b78c258b3ea9d7"
+
+[[files]]
+file = "config/botaniabackpack-server.toml"
+hash = "24333ff6ba09c965bcb156c8152c98495e819b4e48c8270d379d6dca38cd55c3"
+
+[[files]]
+file = "config/ccgraphics-server.toml"
+hash = "3af8b52cbee21f0f6b988dbacd522a62e8f9974e5d7bfb1ffc1d287596688252"
+
+[[files]]
+file = "config/chromeware-client.toml"
+hash = "0721cd9243a30636478b56c67d6918c5074e718abf418bf2baccabe101c9c710"
+
+[[files]]
+file = "config/chromeware-server.toml"
+hash = "260bc115e78ab0375cd83688428f4e628740df1be831e44449ffee51510ed2ac"
+
+[[files]]
+file = "config/computercraft-client.toml"
+hash = "db7bbdc89ab05070b2a4c22f6348b0c80aca4a3c449d92cdc6bc56b5af25ff7b"
+
+[[files]]
+file = "config/computercraft-server.toml"
+hash = "d4995da449d5c96d24245c7108b339b729cc088b012170b3445f7f4fc1e20b3d"
+
+[[files]]
+file = "config/corpse-server.toml"
+hash = "806dc2002f95b1bcd16dec843051abc513576a1986ea1931d8c2cc82aef201c7"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "cce3eab1a290cc1f0eada00031f0577f661f883aee3438cf1139283c65d1f319"
+
+[[files]]
+file = "config/create-common.toml"
+hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
+
+[[files]]
+file = "config/create-server.toml"
+hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
+
+[[files]]
+file = "config/create_wizardry-common.toml"
+hash = "9c1da44c801326ab8ac6fe2c21a614d11e3e5f6540373b2a8f233112474eaf11"
+
+[[files]]
+file = "config/curios-client.toml"
+hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
+
+[[files]]
+file = "config/curios-common.toml"
+hash = "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0"
+
+[[files]]
+file = "config/curios-server.toml"
+hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
+
+[[files]]
+file = "config/dimdoors-config.json5"
+hash = "22fcbba3f46f1a7659a74e932ff82bde157a81871d180827fb47cd621b2a337b"
+
+[[files]]
+file = "config/dimdoors-config.json5.bak"
+hash = "821a636c2a5d6d1edf9a498800310edddebf3e5c3fb26cd77158d015e0918ef8"
+
+[[files]]
+file = "config/dimdoors-config.json5.bak2"
+hash = "2af2419ec533043da129c84cba5de8bebf9fd5a52bbd8dd5d1022ecdfe911f54"
+
+[[files]]
+file = "config/dummmmmmy-client.toml"
+hash = "ca39ea621add2f88bc72245f8c69046c783ac4b90d4b102459722ab3945abdc0"
+
+[[files]]
+file = "config/dummmmmmy-common.toml"
+hash = "9867888efe0d40714c8ba340f7310a7a5b7bcfcc2e31ebb9d299bbae86a68b51"
+
+[[files]]
+file = "config/elemental_wizards_rpg/effects_v2.json"
+hash = "cde0a1981f6de54702b7d41e46c4d76cb2dc99a5ef0ba909cee87a967c2c2982"
+
+[[files]]
+file = "config/elemental_wizards_rpg/equipment_v1.json"
+hash = "29b70d3482cc636944b75afe415bb4b3c7d9d6855a5459284071692ae571b492"
+
+[[files]]
+file = "config/elemental_wizards_rpg/summoned_entities.json"
+hash = "e22fa83ff77f5fae85f9fd872630d4811482305a5121d9a73cef7eaf6ba7d544"
+
+[[files]]
+file = "config/elemental_wizards_rpg/tweaks.json"
+hash = "c65d45723c82f675bafb6b6b7c91ce10dfdacede919f8e7ada1b582d1889c719"
+
+[[files]]
+file = "config/emi.css"
+hash = "b2fefce8b997851759990d1ec0c71d4be631e435857eb7b19516e4806986ac34"
+
+[[files]]
+file = "config/enderio/base-client.toml"
+hash = "f9ae6e2003204c996e9c5df8c60139ed91543fb3eb9c835cb5f2586a579ca43b"
+
+[[files]]
+file = "config/enderio/base-common.toml"
+hash = "8e43bcafd77aa21fc8b34025dded5ce24743bda16eac71de66077b46fbce932b"
+
+[[files]]
+file = "config/enderio/conduits-common.toml"
+hash = "203f6a2b24ba8692090b3ffd49cc2189e6771471e296410e129801c90acc367a"
+
+[[files]]
+file = "config/enderio/machines-client.toml"
+hash = "7da5ac03ef8448720a7f8955558c9c602c3c73e38af145a47302061e8038bb41"
+
+[[files]]
+file = "config/enderio/machines-common.toml"
+hash = "ad13d35810e9baef039050967d06e1e6afcb459b3b8d7c26f8d1fc14b4b86eb0"
+
+[[files]]
+file = "config/enderio/modded-conduits-common.toml"
+hash = "16b611c3293a17dbecf634a37776507fd102c200c3075b360534ab373d4713b7"
+
+[[files]]
+file = "config/exposure-client.toml"
+hash = "d2f9b7dc9155c116f5aca00c8eabdef3a9da0eb84b321da7e7fdeefb94fe9905"
+
+[[files]]
+file = "config/exposure-common.toml"
+hash = "f437a2bff2337eecc996f8d0d17d348403eae070045dfbd37065c6fcb79ce6ce"
+
+[[files]]
+file = "config/exposure-server.toml"
+hash = "a4e7d2d6bac537024dda0a613d6edfbb114cb4971e692e010cf5a43cb743e675"
+
+[[files]]
+file = "config/exposure_polaroid-client.toml"
+hash = "a5b310842f230d58680375561bfaf43db571ce0c6f2a5e5ad5559f7bb51433b6"
+
+[[files]]
+file = "config/exposure_polaroid-server.toml"
+hash = "09d330b29443d9579ecc014f2be2fcb31075bfe1e9f9ac4e750f271128650fe6"
+
+[[files]]
+file = "config/flywheel-client.toml"
+hash = "49414280350d38397bb99dc9f721e07e8d3d17920094455f08ae10079d460d9a"
+
+[[files]]
+file = "config/fml.toml"
+hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
+
+[[files]]
+file = "config/forgeendertech/Biomes/ae2$spatial_storage.cfg"
+hash = "cf13614941619114af645a0cc0ea18ad201ad132c0810dad617008203fd2c1df"
+
+[[files]]
+file = "config/forgeendertech/cached.dat"
+hash = "ead140d97711da1ca8185d44cafbb49984ab3ccc530dd7e9379ea77cc1d48eeb"
+
+[[files]]
+file = "config/forgeendertech/Wind.cfg"
+hash = "7882ac3550b0967d81e2f68d02554dacf12a3e13a25bd86ffd190a9fbae87be3"
+
+[[files]]
+file = "config/forgeendertech-common.toml"
+hash = "f0ab7bd51d22fa7401a42279c31662cc316efe4f9446a056b4ff13b52e61208c"
+
+[[files]]
+file = "config/ftblibrary-client.snbt"
+hash = "4a98161835ae188156dbc1f1015287c0c17aa91db082a083ba6a505de99923f1"
+
+[[files]]
+file = "config/ftbqopt.snbt"
+hash = "e9b2aac274fca344993154713919afc40de44be68c2978e84efa6a74aa915a29"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "0062c98b4f4fa17133f6d3ab2b29d4cd32c1a67e3b21a57559372c71e3cb9d92"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch00_awakening.snbt"
+hash = "19b432b09122017cc10f1ea5a1b302627c31d37bab9d5729dbf8f54006dbb6d9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch01_weaves.snbt"
+hash = "6cd32774bedc79cd42b3f9244eda2738892d068f6e14b237b6a257627302bc70"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch02_depths.snbt"
+hash = "732ffcc9e1b7b9d7668ebc9c4bbc431ee4040c0018bb8afa6b2ec4a5aeb36528"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch03_souls.snbt"
+hash = "7d32f6bbaaa6e612c9ff471868d919b9f4b910c0261d34f963ac2784e2ad16c1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch04_logic.snbt"
+hash = "928ef7cd09027197c7cad51ccb46257c61752023d8fd06dd9264653803bc00b4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch05_reality.snbt"
+hash = "287094a593dc6025fb126bfa42f4e934f1429f38953b177d9945aee7943c555b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch06_sky.snbt"
+hash = "e3387a385617b3a272354f3be27bcaa974c0149ad130e518d72bc04434ae354a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ch07_echo.snbt"
+hash = "fb19ad8d97554e3700d14792fd889400506d11a25caeabd8b7f4f920b3759fe1"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "3a27f1c5716429dbfce7f1cd3f30f0cb09d54620c532953913c21be477cc49a6"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
+hash = "f0dfdd7544ca77c142d1156af6c69bd6dcbfe76ee7da95f476ee090ebb0133d9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
+hash = "32edaabb382a5828299babe66fd77dc8d2d19861581fcd83d571a3affe031f2d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/ch00_awakening.snbt"
+hash = "80065d214f7a99cfc7c012c06a5332d8f33d7d7e46a287b476fb7ef095836096"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/ch01_weaves.snbt"
+hash = "a367bc893cb031f604780593274164d402cb8f67d57d0820937bfd7397dae042"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/ch02_depths.snbt"
+hash = "c31d257f8ea1cd79e80d369e3e84dd2a240523104291b15e5104cc0fd265700d"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/ch03_souls.snbt"
+hash = "d7a2060416db4128666d58bb493e356890eae6b0d61e60a0665ecd0477a3aae3"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/ch04_logic.snbt"
+hash = "b009f19844b1fb01f9c13015722e5bd1f700137f6b0ce184a058e2597a1c238b"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/ch05_reality.snbt"
+hash = "e23138e9d17846b3fa8b37247ff479f6b27317fa442a6976d19e9141fd6c53f9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/ch06_sky.snbt"
+hash = "d69f7d2aa6bdbafc53a73360f49e7467a948bac33a998b7dc2afbc3115e86f87"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/ch07_echo.snbt"
+hash = "141a78b31d35ffb4eee5fd5f361a48ce5aacf6165da0b7bec6bf397656d81470"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/file.snbt"
+hash = "63be32220be6e52bd5e7758ac92f812547157bd954ca6aa78ba091791e10dd52"
+
+[[files]]
+file = "config/ftbquests-client.snbt"
+hash = "1032e8651b80ddc5ddc712a56ae0d5a3408e9c28d5dcac2578705cce9ea4bcd0"
+
+[[files]]
+file = "config/ftbteams-server.snbt"
+hash = "61b37c30c24d841f4d993e933df0d60f198fbcf06671a87a73b9a23f8434858d"
+
+[[files]]
+file = "config/guideme.toml"
+hash = "e4f58ced20ccf200592141f4afcad54a0d33faa6b672a90e58781c1a8183a036"
+
+[[files]]
+file = "config/hex-spell-wheel.v1.2.json"
+hash = "41215ac857cbdc0385f1274dbd22775c6941bae78ed51e4b883ea931e1fdd2b6"
+
+[[files]]
+file = "config/hex_orbit-client-backups.json"
+hash = "e25c8e5297521b1658bb3e797cc7cdd40b054b924584a6bc80b1893da76f676f"
+
+[[files]]
+file = "config/hex_orbit-server-backups.json"
+hash = "4bd7e8716e5234da2fe7c408b16f9548e2b1dc04861a97239966bd3ca72ee918"
+
+[[files]]
+file = "config/hex_orbit-server.json"
+hash = "68c286d6418567634c59f3288e0d5eaab57d9279cb6b3a055bb6bf2fa6af9530"
+
+[[files]]
+file = "config/hexautomata-common.toml"
+hash = "42bb568b8855f7303189ce1e4d8a219d4034ea9e72b3638bbf4b2b95dec03237"
+
+[[files]]
+file = "config/hexcassettes-common.toml"
+hash = "37de18e285b8242b79ac71fed0b37f3b7b81562492ff6149cc3737653b9d20c4"
+
+[[files]]
+file = "config/hexcasting-client.toml"
+hash = "0eefabba4a918d51c844769e7b84d47b06a1080b73544ca20357bc9ca698a9cb"
+
+[[files]]
+file = "config/hexcasting-common.toml"
+hash = "2357a403d0f55276237a31408c5080084863e7cb4ea632b549fc4e9b0d60d5ba"
+
+[[files]]
+file = "config/hexcasting-server.toml"
+hash = "c4a62659d52ccd994ec1e0058e7dd6da6ea550d33d8ca20c03f6f9456774d440"
+
+[[files]]
+file = "config/hexcc.toml"
+hash = "8ce777cdd03c5de8cdce17234a7f37ae98ef70409f5b78e3253e83c46c7d9086"
+
+[[files]]
+file = "config/hexoverpowered-common.toml"
+hash = "a9d0d1e0dc9ee22f424cddad388c1f5b21c399ff4b8ffb51ef2e52e0d160ecc7"
+
+[[files]]
+file = "config/hexoverpowered-mixin.ini"
+hash = "92d45ff9a857eea5b5d8acbc36cb5392673d84d403f5824a5a126a9c7274e8b6"
+
+[[files]]
+file = "config/hexparse-common.toml"
+hash = "88ce738fa859b4c107c8649ad6d4708986bd2b3b9f9605ee66fe722ac955aef9"
+
+[[files]]
+file = "config/immersive_portals.json"
+hash = "275268aac0672c9e9df7d62bacd6cfe521c9271f6cc01e2a76b140d553623fe3"
+
+[[files]]
+file = "config/immersiveengineering-client.toml"
+hash = "aeb224c318fdb3543240f124cd10e7ea5aaaa7fc922aaecf876ecfbf7468b180"
+
+[[files]]
+file = "config/immersiveengineering-server.toml"
+hash = "162be7204c1c733844f28afa60d4642bef127f15b584e81b75b8018c83c4a364"
+
+[[files]]
+file = "config/immersiveengineering-startup.toml"
+hash = "db0592dacaddc8d709b9632c9fd4b785622b671fe0dba35009ee198f858f1bb2"
+
+[[files]]
+file = "config/inline/client-config.toml"
+hash = "270478924d8bc8bfb4aa2e6a2036682fc4b3e66caafd46da821ca812d84afa88"
+
+[[files]]
+file = "config/irons_spellbooks-client.toml"
+hash = "6beb668c942a607fd602e65ebec4281939eb0122c4fff02f01336bb47d257963"
+
+[[files]]
+file = "config/irons_spellbooks-server.toml"
+hash = "60433b671b895f0de388c1baa7aeb7c1dcd2dbd93622e0f3d7128b77daf8be11"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/global_config.json"
+hash = "7a8fd5e37e183cccd59a72a4af0b9e1fe1b4d930cd034b2f11da7307a8741580"
+
+[[files]]
+file = "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
+hash = "6bc0970336bc634a8e61f08fde69b2d7c0b12008d44978e87056852603cac421"
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "5754114a0a663b321793a61f741bafa70c2a6dd649657260cdc096600763ad94"
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "86d2cb627f348c8d126bca9a0fd5df444e739fae567ffe5feb8b00e2f823c141"
+
+[[files]]
+file = "config/jade/sort-order.json"
+hash = "d544aa869f65e49216619760ca7ecda8c1facffbad32fbd94495882c9846063e"
+
+[[files]]
+file = "config/lithostitched.json"
+hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
+
+[[files]]
+file = "config/lodestone-client.toml"
+hash = "c088a5e2ac97282375f0c346ced0647f0b76d09e62f0e37342b52dcba17f43c3"
+
+[[files]]
+file = "config/mahoutsukai-client.toml"
+hash = "c594e795c6157a1eeeafb4c50a2bf98c5881a401760f8b457736e24d3e9d11bd"
+
+[[files]]
+file = "config/mahoutsukai-server.toml"
+hash = "3e90cd8618ea8f98e4d9c7878bd30df50dbc48b6adbbbe10cc9c0d3aeb0dfa06"
+
+[[files]]
+file = "config/malum-client-1.toml.bak"
+hash = "2218854e9912e1c46d070ea3f55d258083642cac9b91499a79383a22c3ea28b9"
+
+[[files]]
+file = "config/malum-client-2.toml.bak"
+hash = "2218854e9912e1c46d070ea3f55d258083642cac9b91499a79383a22c3ea28b9"
+
+[[files]]
+file = "config/malum-client.toml"
+hash = "2218854e9912e1c46d070ea3f55d258083642cac9b91499a79383a22c3ea28b9"
+
+[[files]]
+file = "config/malum-common.toml"
+hash = "f78da01f7483cc27817cfa5d4124ea59d9ecc91c65a53f21d6750c05f333d2b8"
+
+[[files]]
+file = "config/mcjtylib-client.toml"
+hash = "d34e86af26ba1cca1c9326bb84e866a9805834689cb01aa4d40b9fe142e3a71a"
+
+[[files]]
+file = "config/mcjtylib-server.toml"
+hash = "03449a8be28502236ea48f274ca2c6bcf443fd79c646a9ef9e5e9517376451a0"
+
+[[files]]
+file = "config/Mekanism/client.toml"
+hash = "fa311a5086b0cc91ad4ddd1a13d39d841675e9294c70d8366e88526520d276e9"
+
+[[files]]
+file = "config/Mekanism/common.toml"
+hash = "41850b5f863ea3463cbaf2c194849c18f25971c548bb7ab469f16a3f07e63929"
+
+[[files]]
+file = "config/Mekanism/gear.toml"
+hash = "87c1277f6d6482fe60deea64e73b3de019c65c7b4b7d0ef08c79f0ab3db95173"
+
+[[files]]
+file = "config/Mekanism/general.toml"
+hash = "6a49a2810766c272012bf72aa298364b09a963d3d613515f3a591f3d103ed95d"
+
+[[files]]
+file = "config/Mekanism/generator-storage.toml"
+hash = "cffe68411b03dd9a454f7bac2dda8a5c71a9243a02c75056d58dd0014a07ebe2"
+
+[[files]]
+file = "config/Mekanism/generators-gear.toml"
+hash = "a1cabe21624e576f52a5586c0940ebab86b5301ba5f2b318dbc4e353206e58e6"
+
+[[files]]
+file = "config/Mekanism/generators.toml"
+hash = "047feff0eb690392487a3e36adaced8849d50f3d5695deb87d8d1cfdf792a144"
+
+[[files]]
+file = "config/Mekanism/machine-storage.toml"
+hash = "029c07fbceff23b8545519a46d192f40cb18d28feea5fc91544e8f6e3e934420"
+
+[[files]]
+file = "config/Mekanism/machine-usage.toml"
+hash = "ecf9f2597282ab1c1287122de664f85eb54b6dcc611c17e70732871f8a9ba35c"
+
+[[files]]
+file = "config/Mekanism/startup.toml"
+hash = "4b1cf299c46ac8b9fb77ba9e8fe79d5594652ab4224f21b4ffc355ba1ade9b08"
+
+[[files]]
+file = "config/Mekanism/tiers.toml"
+hash = "06c76a1a1e2a70d4f56dc3dd9a3d26057ce9f4e64a7cdadf1712e05e5a2c4165"
+
+[[files]]
+file = "config/Mekanism/tools-client.toml"
+hash = "35d13264e852fee60462bbf0aa0ce3de3684906e479d4df3519b6626bc8d2fe7"
+
+[[files]]
+file = "config/Mekanism/tools-materials-startup.toml"
+hash = "07c6f2a578caa6bb71a59c0b290ba0a5af9397a4fdefc64e2bd15b229d5edc08"
+
+[[files]]
+file = "config/Mekanism/tools.toml"
+hash = "d0e129bb5c552e991f673aa841236844b0e35fcebb38e253cffe37cf5974a66c"
+
+[[files]]
+file = "config/Mekanism/world.toml"
+hash = "e4f20adff1bedc918445de3d149e5275b7cf642a49ca8bdd3480cf54f6a455a1"
+
+[[files]]
+file = "config/miehex_revolution/client.toml"
+hash = "c801d568c8346d14f79ba061ea64ed9814e87f57ebe55985dd5e75d70e0213cb"
+
+[[files]]
+file = "config/miehex_revolution/server.toml"
+hash = "04c29a09b7be08e7c18e2b1175d62d08b6dae491a7d8e7ccd1194629b9e0e7fb"
+
+[[files]]
+file = "config/mielib/client.toml"
+hash = "c801d568c8346d14f79ba061ea64ed9814e87f57ebe55985dd5e75d70e0213cb"
+
+[[files]]
+file = "config/mielib/server.toml"
+hash = "eb09ad29251f691e8e9d861f7b0e26977a87937e7b5463a50f9ea0af9222fdb5"
+
+[[files]]
+file = "config/modonomicon-client.toml"
+hash = "f7301ac5c174fd4958b6a7bbca7d6211da2f4ac83f85ef87e55461a2110f9044"
+
+[[files]]
+file = "config/moonlight-client.toml"
+hash = "70bf06a1baa99b6c6edbe9a324ccfe5f92536ba4eebee90523dfddd22554d07a"
+
+[[files]]
+file = "config/moonlight-common.toml"
+hash = "a6d5e783dc1469e925d4cf62f17a94ee2dff4ff025d9ed9e61b129581019cdf3"
+
+[[files]]
+file = "config/morerelics-client.toml"
+hash = "d198058dca56f41d9215af3191effc6288b70f006a0d8679d938d7c8f2bb0fb8"
+
+[[files]]
+file = "config/morerelics-common.toml"
+hash = "9e7443eb55e94ede6741799845fd905d4c355bca2c0d3d3a69fd63d460754c08"
+
+[[files]]
+file = "config/mrpg_lib/client_fx_v1.json"
+hash = "3818f5bb94c94c51a48f59ce7a6141661f2beaa5e86b8c35d9ad9e67a935b2ff"
+
+[[files]]
+file = "config/mrpg_lib/effects_v4.json"
+hash = "7bf255531cd71387d460ad1bf37d60612b19208e9d736e427ad557f35a1c9465"
+
+[[files]]
+file = "config/mrpg_lib/elemental_weaknesses.json"
+hash = "9f5e5667a861ff6ff4021e0d179ab5d968baf0c03013e05d9638c8a170c88a99"
+
+[[files]]
+file = "config/mrpg_lib/loot.json"
+hash = "69f44a0c6243fca5144e161cd41b35f146921e85f98febeea9c846efca6de711"
+
+[[files]]
+file = "config/mrpg_lib/tweaks_v2.json"
+hash = "9ebab727d4edca966d1a7275c82c143d2cbc24cd8ba6f67d9c53fcee8bf2b458"
+
+[[files]]
+file = "config/neoforge-client.toml"
+hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
+
+[[files]]
+file = "config/neoforge-common.toml"
+hash = "8575eb5db529376141370dc9cf80bc762c4c70c22f538d3c89254b592e329f73"
+
+[[files]]
+file = "config/neoforge-server.toml"
+hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
+
+[[files]]
+file = "config/occultism-client.toml"
+hash = "839dc8afb493c06c769ba0a17cf1ea985f767b285ac748575c31500e49d40ac9"
+
+[[files]]
+file = "config/occultism-server.toml"
+hash = "9c778ddd77611b3e60de62e3dca792ae9605e845e0a2e5bbfaccccccc7371eff"
+
+[[files]]
+file = "config/occultism-startup.toml"
+hash = "698caa85370cc13d2a6d636ec9ce9b5ed2dc8d813c8b89162ceda4136f66931e"
+
+[[files]]
+file = "config/offroad-server.toml"
+hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
+
+[[files]]
+file = "config/patchouli-client.toml"
+hash = "d9a6d7cadb6d473cf087602d9866840d2bb7f2c16915267eb3f6fbf68d5d774d"
+
+[[files]]
+file = "config/patpat/patpat/patpat-client-stats.json5"
+hash = "f41453262213656a282de1b23b8fe7d42ac9ac21e4217a1042ea9fc7fd31d966"
+
+[[files]]
+file = "config/patpat/patpat/patpat-client.json5"
+hash = "0dcd5930de0bd181400fdb04f2439e3de24ffb7c958aa638d5faa75aa5828f12"
+
+[[files]]
+file = "config/patpat/patpat/patpat.json5"
+hash = "3976038ba6a75a535ed0f6eb9860dd77390bb967982cc291648ebfc2beb2ae92"
+
+[[files]]
+file = "config/patpat/patpat/player-list.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/patpat/patpat/proximity_packet_servers_whitelist.txt"
+hash = "f7addbe1a44760c8f3242e202c7d24a56bafcbc23c1f7b8e25b20bdbf5187cfe"
+
+[[files]]
+file = "config/pehkui-client.toml"
+hash = "5e7703fc7e1ee9b5ae13fc356ed33940e3787fb4c206de670635b465d8d6d950"
+
+[[files]]
+file = "config/pehkui-common.toml"
+hash = "aba6cc9f54dac2e52fc0e4e5e93ddf545f80ab5f187fc447f3f8fe03ef577078"
+
+[[files]]
+file = "config/pehkui-server.toml"
+hash = "6c854242059fe818785de47c75056d14b7ce13f07085bebde1e455b0cc963ecc"
+
+[[files]]
+file = "config/placebo.cfg"
+hash = "eb7e9906d126543f03c2257ca98efa4b845d1e7479dc8b069a12b194c86debcf"
+
+[[files]]
+file = "config/pneumaticcraft/ArmorFeatureStatus.cfg"
+hash = "3260c358de448f81835cefd85f2da6a53e4bdcd2be2451c04c0a163e2c0e20be"
+
+[[files]]
+file = "config/pneumaticcraft/MicromissileDefaults.cfg"
+hash = "cf52b07316b17e5217bcd9983b8b5060683d0fe0ed26376e41011bf40e3ea997"
+
+[[files]]
+file = "config/pneumaticcraft/PneumaticArmorHUDLayout.cfg"
+hash = "052d37ccd8ea50a41b1313430b3b85690ae130e6fde53c1c4902ab40e51afb4f"
+
+[[files]]
+file = "config/pneumaticcraft/ProgrammingPuzzleBlacklist.cfg"
+hash = "a00060b0a6d0f9acbd77d6d2f2aeccbb72202d4e7a42121b97307e44681ae7ea"
+
+[[files]]
+file = "config/pneumaticcraft/thirdparty.cfg"
+hash = "1c22010588049656a1c063803be32a68ac063652d862393aa40233aa749cd8c4"
+
+[[files]]
+file = "config/pneumaticcraft-client.toml"
+hash = "d359f839fe527c3055748cd98c9ddfa6568a6a66edc49663e7069dbe21d2495b"
+
+[[files]]
+file = "config/pneumaticcraft-common.toml"
+hash = "a95f8156d513a8f47720e87e081d7af5719d1c818f0424b818960c8c030ee73e"
+
+[[files]]
+file = "config/ponder-client.toml"
+hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
+
+[[files]]
+file = "config/ProjectE/client.toml"
+hash = "d04bcbaa6c364dde41da4cd2b159f9d5c79c55838df2d2ac9ade7c8dc2b35a99"
+
+[[files]]
+file = "config/ProjectE/common.toml"
+hash = "dda23868ae73efd2b80e01b6baa0038487dd47686487cdf73225cb514d40e9c7"
+
+[[files]]
+file = "config/ProjectE/custom_emc.json"
+hash = "8b4cf277331d756010501c19a6874e1de6e56e3d6c6ee8e62690aef659c7a69e"
+
+[[files]]
+file = "config/ProjectE/mapping-1.toml.bak"
+hash = "a237f003935b32ac16d53dfa143448926355f8083547904de2bc0fd1e18e5040"
+
+[[files]]
+file = "config/ProjectE/mapping.toml"
+hash = "3c7bcb74e1aed759fabce888dd7c36939167cd0c9e22d658d43dc52fffb24446"
+
+[[files]]
+file = "config/ProjectE/server.toml"
+hash = "69c17834fd80b251c53d11fd519c9b472352d66a7b9917e7eee6f4497d255562"
+
+[[files]]
+file = "config/projectexpansion/client.toml"
+hash = "fe2b182d053bb7c88ebdffd2d758604d564c4344436bf8f835cbd7defc910d95"
+
+[[files]]
+file = "config/projectexpansion/server.toml"
+hash = "9f38e7b63a15c1558df33226a5abb9fc172b4dfc42ecb2cb2d73375f9a9684ce"
+
+[[files]]
+file = "config/psi-client.toml"
+hash = "715adf6d72a7c760f118aeef926760e090cadd68f824826c331ecde2327261c8"
+
+[[files]]
+file = "config/psi-common.toml"
+hash = "922e092a97f59c1ec2a019c61c52a0681a6f1bd9284a58a70f07e8dba238336f"
+
+[[files]]
+file = "config/psionicutilities-client.toml"
+hash = "16234c19d17cad1681b1c5602467bd52b5d34e60d521d34ef34308e7f52bea99"
+
+[[files]]
+file = "config/rbh-client.toml"
+hash = "ab9ebc5ac360a55c6e7cf45be3eea6200757ecb75e111035f78c48d45d5d9dd2"
+
+[[files]]
+file = "config/relics.yaml"
+hash = "4411078ac8d2107482e0f717576b1d9e1fa6c0938d11135a2541f4d8c2518278"
+
+[[files]]
+file = "config/Revelationary.json"
+hash = "c4d503f28869c49a42938fd4ba3379657bf61cef006886478716b8e25b7f70ce"
+
+[[files]]
+file = "config/rftoolsbase-server.toml"
+hash = "8b9043f561f4737d7d8c42742d76fce47576f3e0811ee008657947048812cd2c"
+
+[[files]]
+file = "config/rftoolsbuilder-client.toml"
+hash = "0620be144480a99c020ec12a0e708e0b6c2f1cb7509b54905413e2482c4e8bc4"
+
+[[files]]
+file = "config/rftoolsbuilder-server.toml"
+hash = "b60dbe253261b6a3309deadebe2d0232d00ddce5f0657ee9e68324fffb99c739"
+
+[[files]]
+file = "config/rftoolsutility-client.toml"
+hash = "7f96509b6b3213dd03a2057bd01e7a83c011437dc9874170af6c16d17933772b"
+
+[[files]]
+file = "config/rftoolsutility-server.toml"
+hash = "a2a8c1f83dc176112a11112b32d740db3151f5617b9930cf66c2619e65fca643"
+
+[[files]]
+file = "config/rpg_series/loot_equipment_v2.json"
+hash = "def36ccc6f024b1fb9686148d62a9b58637acf227a6dec37fa536101736807c6"
+
+[[files]]
+file = "config/rpg_series/loot_fallback_report.json"
+hash = "7cf5e831b0c5f3d7f39c5e3d35c9bc3fc09b5676e2d86279672ec565c53f978f"
+
+[[files]]
+file = "config/rpg_series/loot_misc.json"
+hash = "9c2a19fe10a7b6cb5ce5bec7da83bd37d348eeace71157c76697ff9371b172d7"
+
+[[files]]
+file = "config/rpg_series/loot_scrolls_v2.json"
+hash = "97635814eddfe6c691c13cc25c01345b9da87a7588e3b5af11d1903d6e52cf9e"
+
+[[files]]
+file = "config/rpg_series/tag_cache.json"
+hash = "aa4b64cb3ba3207d16278ead6d788f0639767112632bce5f66badd5a0eb02165"
+
+[[files]]
+file = "config/sable-client.toml"
+hash = "7915780a3c652760bc168a0505dcdceefe4c50c43f604b18c31cdcd7287016a4"
+
+[[files]]
+file = "config/sable-common.toml"
+hash = "43d5cdfc1997a8aaabfc301e746b773319999d348661a1a7a04b37a70fda93c1"
+
+[[files]]
+file = "config/sable-server.toml"
+hash = "9c3e9012ea23ca1449fdfc7df7a8134d4f0f2eacc46f8f8c1ab9ccb2b4510783"
+
+[[files]]
+file = "config/simulated-client.toml"
+hash = "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991"
+
+[[files]]
+file = "config/simulated-server.toml"
+hash = "fbcf40465f120ceac12fdc297e8e196ca2774936406404165402d94009f0e53c"
+
+[[files]]
+file = "config/smokeleafindustries-common.toml"
+hash = "4d06a7ea38fc93c9ea522b577545bfde29f62dc74ca59f51487915412e23f935"
+
+[[files]]
+file = "config/sophisticatedbackpacks-common.toml"
+hash = "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f"
+
+[[files]]
+file = "config/sophisticatedbackpacks-server.toml"
+hash = "7283ec8e7e25f1b9eef62db23d0c6f0a0ba018a27ff0619164ba03d6c9a4bd68"
+
+[[files]]
+file = "config/sophisticatedcore-client.toml"
+hash = "12f65a872b73c931b0a192d7e95c7d89f7ef7f1fd33f3ee7ff6bbda12fb8845f"
+
+[[files]]
+file = "config/sophisticatedcore-common.toml"
+hash = "1287960d3494f49bfac801055fafc78a8303944d6bbe65d562fba4febb181e10"
+
+[[files]]
+file = "config/spectrum-startup.toml"
+hash = "c2d6fec623fcb4b437ec9136e4d72b1c5a194ee4301be37afe87cb82075fa0f7"
+
+[[files]]
+file = "config/spell_engine/client.json5"
+hash = "cbbe02482b857f1d1c460649a935a6232ce6ad17680f52949330e4a3036eaf9d"
+
+[[files]]
+file = "config/spell_engine/elemental_weaknesses.json"
+hash = "6979c988ceab84dfaca3aacb4c60cfe067987f6a323c8eaddb911ffa9a257219"
+
+[[files]]
+file = "config/spell_engine/hud_config.json"
+hash = "b3342d39bea6633b095b67dcb7d6fbccf07ea9ddd19116ea4ca2cd747861f318"
+
+[[files]]
+file = "config/spell_engine/server.json5"
+hash = "a1f8cb3071bf9db94ff246eb94607be6e206ae58798555eec04c7ec53ebe0db6"
+
+[[files]]
+file = "config/spell_engine/spell_container_templates_v2.json"
+hash = "acd0869d6cce36ffe7a6f44db42c7ad8aa66183d94d05a9740484da9766bb972"
+
+[[files]]
+file = "config/spell_engine/weapon_fallback.json"
+hash = "9962841ccc06487c97ec1d4bdac6a505fcbece925c978ff9b4e866f2ad6bab8d"
+
+[[files]]
+file = "config/spell_power/attributes.json"
+hash = "6c1229abb5bf8774eedd8d0e88f03957fed14e557d6b2dc19ea34f0b105101f9"
+
+[[files]]
+file = "config/thaumaturge/aspect_index.json"
+hash = "9283d0414662fe8ecddb39ec58edb26ee9551231bf2056efc75f9f1887f3cc2f"
+
+[[files]]
+file = "config/thaumaturge-client.toml"
+hash = "d74c9fa11952366ad4be6300d58bb982f1afa82065dad995a324b5fd7b7b1e42"
+
+[[files]]
+file = "config/thaumaturge-common.toml"
+hash = "d881a0b82114c23d993d2b34c35e46ec99b62faf67a15afded695c549337d1e3"
+
+[[files]]
+file = "config/thaumaturge-server.toml"
+hash = "7c30170d185f3da305eedec8be3a49709d6382e4276562e84c75c1ecf657f043"
+
+[[files]]
+file = "config/thaumictinkerer-server.toml"
+hash = "1c4ab015ef672114a2ac033be66d9f2032c65e8cc55a7604bf7d357bb79a4fc2"
+
+[[files]]
+file = "config/tss.yml"
+hash = "89fb95d454905bd48864f74590bf4d408150037e3bb9e4899685b2a2d1d14c11"
+
+[[files]]
+file = "config/voicechat/category-volumes.properties"
+hash = "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
+
+[[files]]
+file = "config/voicechat/player-volumes.properties"
+hash = "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96"
+
+[[files]]
+file = "config/voicechat/translations.properties"
+hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
+
+[[files]]
+file = "config/voicechat/username-cache.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/voicechat/voicechat-client.properties"
+hash = "a275712db70c61ec3635c62e42c87c4da2234e4ff57d065892d38687b2be91bc"
+
+[[files]]
+file = "config/voicechat/voicechat-server.properties"
+hash = "aa5a4d65460b8d1ec0d7fa1fa353b6f9785704dd2200c875906bfa36c2f34850"
+
+[[files]]
+file = "config/wizards/effects.json"
+hash = "9ef38cdd36ed80352e4a667a2cf3eec77d894c26aadfe031238f7e1161c7dcbd"
+
+[[files]]
+file = "config/wizards/equipment_v2.json"
+hash = "ecca3e91dd3eba89a4e02f29bfd9f4cef13a1bb3761e2a09e3c4756c3ded3139"
+
+[[files]]
+file = "config/wizards/summoned_entities.json"
+hash = "964e40b8f2546da2cd21d4b0c3e4655d90b94cc48abf18f916b630978cab95c6"
+
+[[files]]
+file = "config/wizards/tweaks.json"
+hash = "4568418cb62da85fa6a4a88a5c332d7c786ba3f4b872d7dfc05b09619b85c9ea"
+
+[[files]]
+file = "config/wizards/villages.json"
+hash = "4f7d44cb2b2588446db0886af941fb2c4194d15bfba7d303de1ca0d2879cff31"
+
+[[files]]
+file = "config/worldedit/worldedit.properties"
+hash = "50ff24dd761ca55f4caf0892b24f022edac6d045ba1c204cd769fb564b80da4d"
+
+[[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/minimap/client.cfg"
+hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "c63fa9862b71e4d7d39f0ba3c214ec8482c622d960574003eabe56dd021cbead"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25"
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+
+[[files]]
+file = "config/xaeropatreon.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/xnet-client.toml"
+hash = "ad3b57c1e89fbc7fa9802c78813334242b5d4ef9ea7b11d1fdf3d5af739230f4"
+
+[[files]]
+file = "config/xnet-server.toml"
+hash = "26e112246e902d93bc7c6ae6c169cd810f2e61dd825918ecb86186e40629667e"
+
+[[files]]
+file = "defaultconfigs/ftbqoptimizer.snbt"
+hash = "44bfb991779a3327302e943a0ac918fe0d0484540fd6e3b918087326090e7178"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/example_block.png"
+hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/example_item.png"
+hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
+
+[[files]]
+file = "kubejs/client_scripts/main.js"
+hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
+
+[[files]]
+file = "kubejs/config/client.json"
+hash = "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef"
+
+[[files]]
+file = "kubejs/config/common.json"
+hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
+
+[[files]]
+file = "kubejs/config/web_server.json"
+hash = "0a539dfae934c2eb5e3c97695dc75a74b6957b8395d7e064d0e7a35d61cbabb5"
+
+[[files]]
+file = "kubejs/README.txt"
+hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
+
+[[files]]
+file = "kubejs/server_scripts/main.js"
+hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
+
+[[files]]
+file = "kubejs/startup_scripts/main.js"
+hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+
+[[files]]
+file = "mods/advancedperipherals.pw.toml"
+hash = "0b5d8698e33e68a2a1ded6a7a28282b1ef9182bfa64361ae016746fd0e23598d"
+metafile = true
+
+[[files]]
+file = "mods/ae2.pw.toml"
+hash = "c7e57cf471cef12678b71516b0b843fa974e3d83b99c4ab4692680d60cf18175"
+metafile = true
+
+[[files]]
+file = "mods/apotheosis.pw.toml"
+hash = "7927a973b2a57b0f0a6edbb0120f7e44f6f7d6a24ac29956319585d3bc74c0e0"
+metafile = true
+
+[[files]]
+file = "mods/apothic-attributes.pw.toml"
+hash = "cf5b1877a5acc749f75524f75357233bc22e4fab6f845ad87614abbb4fd48bfd"
+metafile = true
+
+[[files]]
+file = "mods/apothic-enchanting.pw.toml"
+hash = "d588bff7a5499bf34ef80e5dcefaa94957939d3cf1a3ac33a732ac929aa5c2b2"
+metafile = true
+
+[[files]]
+file = "mods/apothic-spawners.pw.toml"
+hash = "f7f5e908ece04c2016ec817cf2d5522d830cc9114c6193aeb8ee7dfdb260c4f1"
+metafile = true
+
+[[files]]
+file = "mods/appliede.pw.toml"
+hash = "bdf0c574a0f45d530547d13f3871655adf07f829808eeefb99d9b194949c9912"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "27aa9b9a5332d25169fc7f41204ce67bff9269f2c2015dcb477d4a7b1c282089"
+metafile = true
+
+[[files]]
+file = "mods/armor-model-api.pw.toml"
+hash = "8f67848f1824872a8e8c14a8ba78c5c2012b0d94a0cf56c395d624d67664d603"
+metafile = true
+
+[[files]]
+file = "mods/ars-nouveau.pw.toml"
+hash = "57c7b621aff83c9d74e4f9d32f57d032138177a7f2d2d4ab5cbbfbbefa6b513b"
+metafile = true
+
+[[files]]
+file = "mods/ars-ocultas.pw.toml"
+hash = "747892853ab1c7e8da82f319b3514d63acb2efe180a648fe32b876684a748157"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "a770e8148d3cec0a99d0eabb70e3f9f1d43cd0c69d3caad6b779bcaccb4416fd"
+metafile = true
+
+[[files]]
+file = "mods/avaritianeo.pw.toml"
+hash = "436db13a398f0bd93e2e207722c45b598b75af02c58ffdcaa49522907ba342ab"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "da472c1010617e39fbc220fc2fbf23ba6abf42c1d567f8dff97fe38cd33c5ff2"
+metafile = true
+
+[[files]]
+file = "mods/botania-backpack-upgrades-revived.pw.toml"
+hash = "aeec966f9a6be3195862b61b703b6afa3a75a5d24c575b2c0efdfdc33f84d50c"
+metafile = true
+
+[[files]]
+file = "mods/botania-revived.pw.toml"
+hash = "4f9c5e5c775272d4535893a5023cd6f7327fb430684c1a32d6fe9cc374fb360f"
+metafile = true
+
+[[files]]
+file = "mods/bundle-api.pw.toml"
+hash = "b216d4cd26e4c881b2cf4e389fe2a42e08914bd852ac227aeb9c4de36c918121"
+metafile = true
+
+[[files]]
+file = "mods/caelus.pw.toml"
+hash = "a7a824d85fb7ac3a18c0bde4416c71da2d9bdebd223001b34d003279e97f69fd"
+metafile = true
+
+[[files]]
+file = "mods/cc-graphics.pw.toml"
+hash = "f4d06457ef1cf6239b5acc36abfc538875699600e1aeac8c81281a288b98a862"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "e315a3e2e3003519563b8c8fbc17a40129a9122f5784f471e4468acc2fe52e05"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "a4a414939a45905bba4ebd58b03bf354d8a5b400951c362d2e4a1693b87f5801"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "d6adab6b3b0ca9c82f4de932029f31de2dc1e8298265b92ddecd97224ac7d01d"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics.pw.toml"
+hash = "c252b762e94865a25cb413ea6efae148ca4c097175c1030f8301ff4058e03662"
+metafile = true
+
+[[files]]
+file = "mods/create-broken-bad-fabric.pw.toml"
+hash = "9974c787ec5e54f1adc6b3afb79b40748552a47823069305f0244d5de6d684d4"
+metafile = true
+
+[[files]]
+file = "mods/create-wizardry.pw.toml"
+hash = "40ea836eaa152498f2f791bafa37f554432ffa4945fd67adb8665ffa3be4b730"
+metafile = true
+
+[[files]]
+file = "mods/create.pw.toml"
+hash = "9e109d9a774b722711555c8325700b8a593c380917b023ec8552ebf850d7f7c4"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "164efd5bdd244ba2ba94ee9d7a563ccb2bed08ab0b42ac2b2dc8779764c6ff1b"
+metafile = true
+
+[[files]]
+file = "mods/cyberpunk2077-mod.pw.toml"
+hash = "b7b68ca46748a0901ba1cb8d82d58b8d166e17368b2b9503462447b226128983"
+metafile = true
+
+[[files]]
+file = "mods/dimensionaldoors.pw.toml"
+hash = "69654477cc69a19a8c028cd1ad567110bb6897e498826e1e5099b736e633b1d7"
+metafile = true
+
+[[files]]
+file = "mods/emc-for-spectrum.pw.toml"
+hash = "53a9ac8153c8f334176732c9d4c1e8eb4ea7f52d58a78eef0a45e8f96f5cc4e7"
+metafile = true
+
+[[files]]
+file = "mods/emi.pw.toml"
+hash = "7939209e47622b992d05279bbef328a29b70b7e6c5509259b7a444642e967993"
+metafile = true
+
+[[files]]
+file = "mods/enderio.pw.toml"
+hash = "712bab48bad0d331646b85dd912a73662eae7faed04a4b6e0f03246ccaa51b11"
+metafile = true
+
+[[files]]
+file = "mods/exposure-polaroid.pw.toml"
+hash = "0156621b7e8ab42fbfa7f4bfb3f82df649ea22f2bb08248b40e29bcd24f0619d"
+metafile = true
+
+[[files]]
+file = "mods/exposure.pw.toml"
+hash = "9a9049e7d5f9fa1b5e6b0273f3658f564e31fbe5ae3ba1854110a3f384688b07"
+metafile = true
+
+[[files]]
+file = "mods/forgeendertech.pw.toml"
+hash = "1462cf4dbdcaa10be6ecad7a9cdb9f9772f1cd2ea7bb56c62b79d848ba8397df"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-neoforge-2101-1-40.pw.toml"
+hash = "4e0d1919e573c9f04cab2f2e6bb3b15b46b8cd847091f5ecbd3c6170acc3fc25"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-neoforge-2101-1-39-1-21-1.pw.toml"
+hash = "4a471402b9b56d89ea8555debaa47e79d24c37ec79ef36f37bc1b701303c5d01"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-optimizer.pw.toml"
+hash = "f1c07b405c6c30fef09ca7be2fc9a4f8be223e463de9926e673b5d18763a7e62"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-neoforge-2101-1-12.pw.toml"
+hash = "3e01c5f169f9ed3a69ca884c15391a1c82ef80aeaa4e129cf4b54249a16858b5"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "846705ae5ae072cb59dfc783646ea878a3c8bcf1de0e3a1816c7f3c9cdf58fad"
+metafile = true
+
+[[files]]
+file = "mods/guideme.pw.toml"
+hash = "92e310b6b7dfc2e76bb6c79f1f2451578dd5e85a6021ac088ec5fc1144ba9ec2"
+metafile = true
+
+[[files]]
+file = "mods/hex-orbit-neoforge-1-21-1-0-4-0-beta-7.pw.toml"
+hash = "6f708b9315784aca2fe5f80cd1e66ccc16b714c7e9929393a21008f915a68a63"
+metafile = true
+
+[[files]]
+file = "mods/hexautomata.pw.toml"
+hash = "2d48d38311bf296420a5b06e52d1de57349c759355d0ae9df194dcd78b37bc25"
+metafile = true
+
+[[files]]
+file = "mods/hexcassettes-forge-fork.pw.toml"
+hash = "595b492b232cc7e11c5f86c1d34108e4ff72e684c84e1de884e670f20e11e096"
+metafile = true
+
+[[files]]
+file = "mods/hexcasting-neoforge-1-21-1-0-12-0-devel-pre-64.pw.toml"
+hash = "9c5037ef6c80dcf9f2ece0a3797bbfbe43d596125386c93e02eff3368cf944d2"
+metafile = true
+
+[[files]]
+file = "mods/hexcc.pw.toml"
+hash = "1a9f62dec5e4a859dcac9a851b7731b89298723e8586ca5f2e6d37f39cef60fa"
+metafile = true
+
+[[files]]
+file = "mods/hexflow.pw.toml"
+hash = "9f9cb9b7215f204e946f70a626890f6ceabe8bd36ddfe756ddb4ee6bc0429c41"
+metafile = true
+
+[[files]]
+file = "mods/hexoverpowered.pw.toml"
+hash = "40374fdc1f999e71a651d00911a4710bf7079d93c0d8076fd01ddcfceb580926"
+metafile = true
+
+[[files]]
+file = "mods/hexparse.pw.toml"
+hash = "b00581577c313130b0a426a626903c8178fa611e09ad7f8d05b703f25ec99105"
+metafile = true
+
+[[files]]
+file = "mods/immersive-aeronautics1-1-4-1-21-1-neoforge.pw.toml"
+hash = "04edd6cbc8f1f2fb53792667f6758387098b072f0531de7e86939c6f6271cc3d"
+metafile = true
+
+[[files]]
+file = "mods/immersive-portals-neoforge.pw.toml"
+hash = "bca03284717ba1de03e8213820413bc66f7b2c3c6ce2b6b164973aa730c36d26"
+metafile = true
+
+[[files]]
+file = "mods/immersiveengineering.pw.toml"
+hash = "87c5d07a1e042c879f68ccd59c13b1893139f4a135ef63fb91d67cd7f8bad78f"
+metafile = true
+
+[[files]]
+file = "mods/inline.pw.toml"
+hash = "197c9c98c99d27711c228103d80ac8f408ad143a121915101566d65aa15b9f20"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "8c2a1ae31a3d8fec3c413af6ba1844986bf85b414b63ab5a29690f5889fe39ac"
+metafile = true
+
+[[files]]
+file = "mods/irons-spells-n-spellbooks.pw.toml"
+hash = "ac42a0e2c985c006168ce3be8dc42c65dbe066427c4091872db5ac3cc432291e"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "b2e8b89259a56ace1dd6187941d7d066a13950d473cfd2b8aec16395f01be148"
+metafile = true
+
+[[files]]
+file = "mods/kleiders-custom-renderer-api.pw.toml"
+hash = "bbac47f2f0bc9958e8d162afefbc54243fecbdad26e148a8e0b5af1be18b17f0"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "13a02a08519eea545a99dac633eb2ac3e59b451b8fab34fb8f9ffedd3a95b6b5"
+metafile = true
+
+[[files]]
+file = "mods/kubejs.pw.toml"
+hash = "e1be3f4bda3d9b15ca4c962030ce44cb1e390cf0ad8d6bcfa7125af6b8ee699e"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "ea97e1437de9853e398e4708a93248eeb3af0a10e16db6b3f5d024f0e0acf44c"
+metafile = true
+
+[[files]]
+file = "mods/lodestonelib.pw.toml"
+hash = "405426e835c3f8c862404e1d43b0fa4a950e3df57d47115e6932bb795c297ee7"
+metafile = true
+
+[[files]]
+file = "mods/mahou-tsukai.pw.toml"
+hash = "b1020556c3a767d38867bc5f9939ca18c40092cc44dab8e07589fdcf0dd09696"
+metafile = true
+
+[[files]]
+file = "mods/malum.pw.toml"
+hash = "2b0e931e2b904b5e223d8cb8211aa8c61520a74a8a2c9ce016ee467d6b7edbcc"
+metafile = true
+
+[[files]]
+file = "mods/mcjtylib.pw.toml"
+hash = "7055b0b0e7fe18cf9402b37ce784dd34cdd4ef4ed1070d2de4206b94a2eae840"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-generators.pw.toml"
+hash = "9478120140578aed7550c6004a97cc4ceee8f8700d4325f57a0fdeb03fa60680"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-tools.pw.toml"
+hash = "cac612a1f47e9567c23815a2051301a8c86146c834bb47589865ae0723f987fd"
+metafile = true
+
+[[files]]
+file = "mods/mekanism.pw.toml"
+hash = "4b02850431b7d021dbdab522cfec425e516790f1c424170c1e816ddea0559e13"
+metafile = true
+
+[[files]]
+file = "mods/miehex.pw.toml"
+hash = "2f1a6928a0b5c64dfbc467e3bb3114d177119679e2a644958d8f00efad827cad"
+metafile = true
+
+[[files]]
+file = "mods/miehexrevolution.pw.toml"
+hash = "717ff02517ca900b093369a05d9a0dc96530f14f4e2847cc1cfc9b86c6793680"
+metafile = true
+
+[[files]]
+file = "mods/mmmmmmmmmmmm.pw.toml"
+hash = "ce465181e3eecd85759238d21b15b6aa80e6e9c51df2cd52e9349a3c409b4f05"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "f3b8c2cf726e5efb6a2288e532f5f3e0b01a5e90c0c4b16867de6ca6640c974c"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "4c7eb925c5cb41a370eec3a32fca09433df6ea07bd560175acf8bd37eb6af757"
+metafile = true
+
+[[files]]
+file = "mods/more-relics.pw.toml"
+hash = "bf2f2f7ee058b0669405fed6b492610fb1e828e122b1256b0c4535ef50f3c357"
+metafile = true
+
+[[files]]
+file = "mods/more-rpg-library.pw.toml"
+hash = "3a8fc904594a8ceba5f0517cfa925f3c9819b66817cc8e593b2140a30b057709"
+metafile = true
+
+[[files]]
+file = "mods/occultism.pw.toml"
+hash = "f6d220f8a66270f90212295e608ad82ee877d03b9feeaed6f5ba5bd254937611"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "5a7b28bbec62fb715e0f726ed9a86bfa8eded0cc720da1cab974773eb3b21898"
+metafile = true
+
+[[files]]
+file = "mods/patpat.pw.toml"
+hash = "575329aee737c054024a1e2dda223373508ae3dcc7f80fa4ac712eb9fa86d7f1"
+metafile = true
+
+[[files]]
+file = "mods/paucal-0-7-1-pre-27-1-21-1-neoforge.pw.toml"
+hash = "02ad3a105d3ff2e8e2ffd78e6a19bdae5f64e6713fa7f03d9385756276624964"
+metafile = true
+
+[[files]]
+file = "mods/pehkui.pw.toml"
+hash = "28924c661414b18fbb36eef648f0fcc672443006b6339aeff5ace5379cfa6c1e"
+metafile = true
+
+[[files]]
+file = "mods/placebo.pw.toml"
+hash = "327623dfb24fa56bb0458af9cf1effe9f2e735afdc4c385d289f1da7131b5b79"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "44f35fa115bef5f68dbb673506499014f92c2cd8bba8ac26ce7fa3899cf3ddef"
+metafile = true
+
+[[files]]
+file = "mods/pneumaticcraft-repressurized.pw.toml"
+hash = "173c362388947e6ee801f3eb12c60ee32d3a8ddf8832fcc0d3c011bb5b018881"
+metafile = true
+
+[[files]]
+file = "mods/pollution-of-create.pw.toml"
+hash = "a61bee17d4d9e8b895b927eb5f7e28d442165ef5e08ff0146e4b87ad7c93961a"
+metafile = true
+
+[[files]]
+file = "mods/pollution-of-the-realms.pw.toml"
+hash = "1bb197a3731dc2bdb13af42fd2c74c329c42ca98aa52e52e911ef0a1be8da49f"
+metafile = true
+
+[[files]]
+file = "mods/project-expansion.pw.toml"
+hash = "f14488102f723b42fac77b476076c7a14e35fe5e70a614421f2a542fe2da0d0d"
+metafile = true
+
+[[files]]
+file = "mods/projecte.pw.toml"
+hash = "07bae992a0cda70830352b1e6f911592a064347dfa45ff329845370af5f95153"
+metafile = true
+
+[[files]]
+file = "mods/psi.pw.toml"
+hash = "5db0eaf2e45d5318d198fd5e70b7eacd75899e640e6d921719cd83b4b3f2bd58"
+metafile = true
+
+[[files]]
+file = "mods/psionic-utilities.pw.toml"
+hash = "c334e63644bcd2374f3e15e483cffb06c240745d461958be4421436347f85eae"
+metafile = true
+
+[[files]]
+file = "mods/relics-1-21-1-0-10-7-8.pw.toml"
+hash = "fdecc23e9bbb3cb661ee36e3234a5a388e332c5f11a77a296595e9a6f683bd94"
+metafile = true
+
+[[files]]
+file = "mods/revelationary.pw.toml"
+hash = "bae158293fe5430cebf7bc031be2a7ce89dc9aae38848352522fee2d50fe0eaf"
+metafile = true
+
+[[files]]
+file = "mods/rftools-base.pw.toml"
+hash = "2b75476d56b3f13ad27d344de231247d8af644b2b380f6c9cfc2d2b9d5f3ba2d"
+metafile = true
+
+[[files]]
+file = "mods/rftools-builder.pw.toml"
+hash = "59ea8939f8752491d3f262e809c6b58a2512d3f7dc1b6c67902f4d9088ecab99"
+metafile = true
+
+[[files]]
+file = "mods/rftools-utility.pw.toml"
+hash = "6c3adff74f4788de2f3367429e0004f7ff2dbe948c73d85196ef16b0849fef81"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "e1185ad9a2808903edce30f184dd67ba7b821d5ea99154aac83689504b6822cd"
+metafile = true
+
+[[files]]
+file = "mods/rimulib.pw.toml"
+hash = "b77fb945d075ec53db77b831584832dccf7c38d0177d79a85333a354b0793951"
+metafile = true
+
+[[files]]
+file = "mods/sable.pw.toml"
+hash = "44c99aacfd8bd597ea13e23535f18642e38c65c49b96edb88c8b43c933cdd11d"
+metafile = true
+
+[[files]]
+file = "mods/shatterbyte-lib.pw.toml"
+hash = "68bcee8f375b5e78fbddc27f33b110dc8b92f491968e0fa61f347404881ce4ea"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "7f1da2dcc729146d661573877290b257d9ebea713b2481bb49b571d5dac4ff6b"
+metafile = true
+
+[[files]]
+file = "mods/smartbrainlib.pw.toml"
+hash = "f933e8431996dd988fee466211ad301c4bf219ee4b322610a09277e75c1eeba0"
+metafile = true
+
+[[files]]
+file = "mods/smokeleaf-industry.pw.toml"
+hash = "4945acabcb1aeb85b455fd1178f58c396c24107fd343475eaeaa69ea3e62ef85"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "96457268c4fc90c09faf59a9493fba4c1dac636c828d308792314bccaab111c6"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "e27293db98324923e592f9ad3ec53b763a37999a9c317fe9ce075b5f0808f0df"
+metafile = true
+
+[[files]]
+file = "mods/spectrum.pw.toml"
+hash = "44b5a2ce9f1fef56c0a5101ecd868f6ef7e79c197bb5b162123012687b85fe8e"
+metafile = true
+
+[[files]]
+file = "mods/structure-pool-api.pw.toml"
+hash = "7ee78940295ababb06e85e896fddb4adcdc41ede0e382c9df67df7c7fb6ea6fc"
+metafile = true
+
+[[files]]
+file = "mods/thaumaturge-exploration-port-of-thaumic.pw.toml"
+hash = "91ff001545a39374be228374ae9a90352818c3eac89c3b800ae626ac0ddbb328"
+metafile = true
+
+[[files]]
+file = "mods/thaumaturge-tinkerer-port-of-thaumic-tinkerer.pw.toml"
+hash = "61892658f679f56f7cd5f532899b595409299f9e99d5cfa8211d9952a6539e76"
+metafile = true
+
+[[files]]
+file = "mods/thaumaturge.pw.toml"
+hash = "204b8bfce6510c51949285f73d2bcc8cac06b1fe028c7b394756772702a8ad79"
+metafile = true
+
+[[files]]
+file = "mods/thaumic-aeronautics.pw.toml"
+hash = "8ce0c98c1d413f4b307ca561f054ad8d82ec3dc2df27f2a701bd6599907eb127"
+metafile = true
+
+[[files]]
+file = "mods/the-shooting-star-demo.pw.toml"
+hash = "34c0bc7aae7494af05d85bab63bae190dc6dfbef2fe199fd5e437bfc43b27cdb"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "c11cfc37710c85ce4daf29bf3b824a601c74a6f89ca66632a06a6d738128256d"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-map-server-utils.pw.toml"
+hash = "df84a07728c94edb97c9f365108d8531a57cef07c43de728acf8dff235b8647b"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "9f72f26458c3553964de3acfd8586276cb4a4cbb0ade49e931a3754ab8bb8b0b"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "267612cd65a03efceec949fbd0f6c7f952ea32475af73cabc39389bfd1261c85"
+metafile = true
+
+[[files]]
+file = "mods/xnet.pw.toml"
+hash = "de4c7bfda965c5d680010750ca9e2bd79b4c62015e2e1d4b85177d260096442f"
+metafile = true
+
+[[files]]
+file = "README.md"
+hash = "02a49c04884a52a76df14110243eec555fd06c62cabb8c95d95c65e7e012eec0"

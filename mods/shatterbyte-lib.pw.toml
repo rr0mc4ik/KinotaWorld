@@ -1,0 +1,12 @@
+name = "ShatterLib | OctoLib"
+filename = "OctoLib-NEOFORGE-0.6.3.3-1.21.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "13f9804713b57daf4b1f3a519dabd3225c51ef67"
+url = "https://edge.forgecdn.net/files/9809/320/OctoLib-NEOFORGE-0.6.3.3-1.21.jar"
+
+[update.curseforge]
+file-id = 9809320
+project-id = 916747

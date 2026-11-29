@@ -1,0 +1,12 @@
+name = "HexFlow"
+filename = "hexFlow-neoforge-1.21.1-0.7.0.pre67.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "c1ad545a9047c93afcad93d9ee07280439d40a0abf53c65b6cd1ae0ce9a0cff8970b22e9932d4cbb5c46019622540e52f31173a260663aa24b51a28272cb787d"
+url = "https://cdn.modrinth.com/data/MRC1BQpK/versions/9zmLGB7p/hexFlow-neoforge-1.21.1-0.7.0.pre67.jar"
+
+[update.modrinth]
+mod-id = "MRC1BQpK"
+version = "9zmLGB7p"

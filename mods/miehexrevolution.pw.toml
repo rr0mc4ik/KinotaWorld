@@ -1,0 +1,12 @@
+name = "MieHex:Revolution"
+filename = "miehex_revolution-neoforge-1.21.1-1.0.9+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "e0b01033e29bd2a041715e528b02bb2028f56dcfccfe5c9107333a85ae8de3bf8b3e631d9f205a756bb54ad9ee79fa9d2692fda412add245a21921928aaf6140"
+url = "https://cdn.modrinth.com/data/vmlwjgbu/versions/TrdMvIRP/miehex_revolution-neoforge-1.21.1-1.0.9%2B1.21.1.jar"
+
+[update.modrinth]
+mod-id = "vmlwjgbu"
+version = "TrdMvIRP"

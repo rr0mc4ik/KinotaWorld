@@ -1,0 +1,12 @@
+name = "HexAutomata"
+filename = "HexAutomata-neoforge-1.21.1-0.3.5.3.pre68.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "90a4f2e7b6fb219cf3729f7399d6a28919b254bda38726b0256a00b36ff5a18ec2dba30d4991017c495d36b0a94a47c65422499a11db0e4410489dd938bc5d5d"
+url = "https://cdn.modrinth.com/data/7IlfT3Vo/versions/MAQomDJm/HexAutomata-neoforge-1.21.1-0.3.5.3.pre68.jar"
+
+[update.modrinth]
+mod-id = "7IlfT3Vo"
+version = "MAQomDJm"

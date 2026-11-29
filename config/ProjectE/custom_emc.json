@@ -1,0 +1,26 @@
+{
+  "comment": "Echo of the Fracture / Эхо Раскола - EMC anchors. All other items are auto-mapped from recipes. Edit in-game with /projecte setemc <value> while holding an item.",
+  "entries": [
+    { "tag": "c:ores", "emc": 0 },
+    { "tag": "c:raw_materials", "emc": 0 },
+
+    { "id": "minecraft:cobblestone", "emc": 1 },
+    { "id": "minecraft:dirt", "emc": 1 },
+    { "id": "minecraft:sand", "emc": 1 },
+    { "id": "minecraft:gravel", "emc": 4 },
+    { "id": "minecraft:oak_log", "emc": 32 },
+    { "id": "minecraft:oak_planks", "emc": 8 },
+    { "id": "minecraft:stick", "emc": 4 },
+    { "id": "minecraft:charcoal", "emc": 32 },
+    { "id": "minecraft:coal", "emc": 128 },
+
+    { "tag": "c:ingots/copper", "emc": 128 },
+    { "tag": "c:ingots/iron", "emc": 256 },
+    { "tag": "c:ingots/gold", "emc": 2048 },
+    { "tag": "c:dusts/redstone", "emc": 64 },
+    { "tag": "c:gems/quartz", "emc": 256 },
+    { "tag": "c:gems/lapis", "emc": 864 },
+    { "tag": "c:gems/diamond", "emc": 8192 },
+    { "tag": "c:gems/emerald", "emc": 16384 }
+  ]
+}

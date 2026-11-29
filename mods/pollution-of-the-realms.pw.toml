@@ -1,0 +1,12 @@
+name = "Pollution of the Realms"
+filename = "AdPother-1.21.1-9.1.16.0-NeoForge-build.1480.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "7967b32e745a7f7b53d7c998982e420feb1e1a37"
+url = "https://edge.forgecdn.net/files/9859/772/AdPother-1.21.1-9.1.16.0-NeoForge-build.1480.jar"
+
+[update.curseforge]
+file-id = 9859772
+project-id = 269973

@@ -1,0 +1,12 @@
+name = "Revelationary"
+filename = "revelationary-neoforge-1.5.2+1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "b4a77518afdb87106b435c0a8c80874f7db60f95"
+url = "https://edge.forgecdn.net/files/8824/216/revelationary-neoforge-1.5.2+1.21.1.jar"
+
+[update.curseforge]
+file-id = 8824216
+project-id = 656526

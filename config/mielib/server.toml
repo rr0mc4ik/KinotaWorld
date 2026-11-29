@@ -1,0 +1,3 @@
+dummyServerConfigOption = 64
+enableHexCli = false
+hexCliPort = 0

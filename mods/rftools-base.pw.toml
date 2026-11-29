@@ -1,0 +1,12 @@
+name = "RFTools Base"
+filename = "rftoolsbase-1.21-6.0.13.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "220c27749dea01932948355c374adda2b5ede368"
+url = "https://edge.forgecdn.net/files/9869/096/rftoolsbase-1.21-6.0.13.jar"
+
+[update.curseforge]
+file-id = 9869096
+project-id = 326041

@@ -1,0 +1,8 @@
+name = "ftb-teams-neoforge-2101.1.12"
+filename = "ftb-teams-neoforge-2101.1.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/ftb-teams-neoforge-2101.1.12.jar"

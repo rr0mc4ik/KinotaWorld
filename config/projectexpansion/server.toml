@@ -1,0 +1,129 @@
+#The delay between mod operations (in ticks, default 20) - this will slightly effect the amount of emc generated via rounding - increase if you're noticing lag
+# Default: 20
+# Range: 1 ~ 200
+tickDelay = 20
+#Notify users when something is changed about them via commands.
+notifyCommandChanges = true
+#Tell users the list of items they gained when using a knowledge book.
+notifyKnowledgeBookGains = true
+#The emc added on top of the distance when an alchemical book teleports to another dimension. Books that teleport for free stay free.
+# Default: 10000
+# Range: > 0
+alchemicalBookDimensionCost = 10000
+#If EMC Link Right-Click functionality should be Limited by Tier or Not.
+limitEmcLinkVendor = true
+#If fluid efficiency should be enabled.
+enableFluidEfficiency = true
+#The amount of items that the transmutation interface will report to have. Depending on your usage, you may want this to be a high value.
+# Default: 2147483647
+# Range: > 1
+transmutationInterfaceItemCount = 2147483647
+#Multiplies the output of Collectors.
+# Default: 1.0
+# Range: 0.1 ~ 50.0
+collectorMultiplier = 1.0
+#Multiplies the item limit of EMC Links.
+# Default: 1.0
+# Range: 0.1 ~ 50.0
+emcLinkItemLimitMultiplier = 1.0
+#Multiplies the fluid limit of EMC Links.
+# Default: 1.0
+# Range: 0.1 ~ 50.0
+emcLinkFluidLimitMultiplier = 1.0
+#Multiplies the emc limit of EMC Links.
+# Default: 1.0
+# Range: 0.1 ~ 50.0
+emcLinkEMCLimitMultiplier = 1.0
+#Multiplies the output of Power Flowers.
+# Default: 1.0
+# Range: 0.1 ~ 50.0
+powerflowerMultiplier = 1.0
+#Multiplies the bonus of Relays.
+# Default: 1.0
+# Range: 0.1 ~ 50.0
+relayBonusMultiplier = 1.0
+#Multiplies the transfer limit of Relays.
+# Default: 1.0
+# Range: 0.1 ~ 50.0
+relayTransferMultiplier = 1.0
+#The cost of using the infinite fuel item.
+# Default: 128
+# Range: > 1
+infiniteFuelCost = 128
+#The ticks each usage of the infinite fuel item will give.
+# Default: 1600
+# Range: > 1
+infiniteFuelBurnTime = 1600
+#The cost of using the infinite steak item.
+# Default: 64
+# Range: > 1
+infiniteSteakCost = 64
+#If ProjectE's processors.EnchantmentProcessor.persistent option should only include enchanted books.
+persistEnchantedBooksOnly = false
+#If players should be allowed to edit books bound to other players. A player is considered to be "OP" when they have an op level of 2 or greater.
+#Allowed Values: DISABLED, OP_ONLY, ENABLED
+editOthersAlchemicalBooks = "DISABLED"
+#If fluids which end their calculations at zero emc should be returned as free.
+zeroEmcFluidsAreFree = true
+#If optimizations (ticking only once per second) should be enabled for collectors. This will make them process at most one item each second.
+enableCollectorOptimizations = false
+#The bonus (multiplicative) the compact sun block should give. Set to 0 to disable.
+compactSunBonus = 10
+#Enable determining the sun bonus multiplier via the difference in emc price between the final power flower and the compact sun block, rounded up to the next 10. In normal gameplay this is ~33x, so a 40x multiplier. If either block has no emc value or the multiplier is lower than compactSunBonus, that value will be used instead.
+sunMultiplierPriceCompensation = true
+#Enable the /projectexpansion reloademc command. This is experimental.
+enableReloadEMCCommand = true
+#Reload EMC right after /projecte setemc, removeemc and resetemc instead of asking for /projectexpansion reloademc. This is experimental, like that command.
+reloadEMCAfterCommands = false
+#The emc an extracting side of an EMC Pipe can move each tick without an upgrade.
+# Default: 16
+# Range: 1 ~ 9223372036854775807
+emcPipeRate = 16
+#The emc an extracting side of an EMC Pipe can move each tick with a basic upgrade.
+# Default: 1024
+# Range: 1 ~ 9223372036854775807
+emcPipeRateBasic = 1024
+#The emc an extracting side of an EMC Pipe can move each tick with an improved upgrade.
+# Default: 65536
+# Range: 1 ~ 9223372036854775807
+emcPipeRateImproved = 65536
+#The emc an extracting side of an EMC Pipe can move each tick with an advanced upgrade.
+# Default: 4194304
+# Range: 1 ~ 9223372036854775807
+emcPipeRateAdvanced = 4194304
+#The emc an extracting side of an EMC Pipe can move each tick with an ultimate upgrade. Infinity upgrades are unlimited.
+# Default: 268435456
+# Range: 1 ~ 9223372036854775807
+emcPipeRateUltimate = 268435456
+#The emc a Basic EMC Storage can hold.
+# Default: 1000000
+# Range: 1 ~ 9223372036854775807
+emcStorageCapacityBasic = 1000000
+#The emc an Improved EMC Storage can hold.
+# Default: 100000000
+# Range: 1 ~ 9223372036854775807
+emcStorageCapacityImproved = 100000000
+#The emc an Advanced EMC Storage can hold.
+# Default: 10000000000
+# Range: 1 ~ 9223372036854775807
+emcStorageCapacityAdvanced = 10000000000
+#The emc an Ultimate EMC Storage can hold. Infinity EMC Storage is unlimited.
+# Default: 1000000000000
+# Range: 1 ~ 9223372036854775807
+emcStorageCapacityUltimate = 1000000000000
+#The emc a Basic EMC Storage can send out each tick, shared between its output sides.
+# Default: 1024
+# Range: 1 ~ 9223372036854775807
+emcStorageRateBasic = 1024
+#The emc an Improved EMC Storage can send out each tick, shared between its output sides.
+# Default: 65536
+# Range: 1 ~ 9223372036854775807
+emcStorageRateImproved = 65536
+#The emc an Advanced EMC Storage can send out each tick, shared between its output sides.
+# Default: 4194304
+# Range: 1 ~ 9223372036854775807
+emcStorageRateAdvanced = 4194304
+#The emc an Ultimate EMC Storage can send out each tick, shared between its output sides. Infinity EMC Storage is unlimited.
+# Default: 268435456
+# Range: 1 ~ 9223372036854775807
+emcStorageRateUltimate = 268435456

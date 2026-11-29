@@ -1,0 +1,80 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch06_sky"
+	group: "2000000000000003"
+	icon: {
+		id: "immersiveengineering:hammer"
+	}
+	id: "200000000000002A"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2000000000000029"]
+			id: "200000000000002B"
+			rewards: [{
+				id: "2000000000000075"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2000000000000076"
+				item: { count: 1, id: "immersiveengineering:hammer" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000002B"]
+			id: "200000000000002C"
+			rewards: [{
+				id: "2000000000000077"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2000000000000078"
+				item: { count: 1, id: "immersiveengineering:coke_oven" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000002C"]
+			id: "200000000000002D"
+			rewards: [{
+				id: "2000000000000079"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "200000000000007A"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000002D"]
+			id: "200000000000002E"
+			rewards: [{
+				id: "200000000000007B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "200000000000007C"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+	]
+}

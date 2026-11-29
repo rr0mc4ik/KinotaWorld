@@ -1,0 +1,12 @@
+name = "AppliedE"
+filename = "appliede-1.0.8-beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "a80c6c3fbff9589d0f5e086b737f29ba9136ecf659c03457fe580d8e62803ee3e9dc6a7d6338570fb09c686e50205898eba8964ed7b0ebeaa9ebfecf3b2b7469"
+url = "https://cdn.modrinth.com/data/SyKS54UY/versions/R5MXisky/appliede-1.0.8-beta.jar"
+
+[update.modrinth]
+mod-id = "SyKS54UY"
+version = "R5MXisky"

@@ -1,0 +1,8 @@
+name = "ftb-library-neoforge-2101.1.40"
+filename = "ftb-library-neoforge-2101.1.40.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/ftb-library-neoforge-2101.1.40.jar"

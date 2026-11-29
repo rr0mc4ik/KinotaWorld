@@ -1,0 +1,8 @@
+name = "Immersive-Aeronautics1.1.4-1.21.1-NeoForge"
+filename = "Immersive-Aeronautics1.1.4-1.21.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b42de5b81fe76fee7dd1bded7ed7a581abdb461479db1831f2714c5c60c77b35"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/Immersive-Aeronautics1.1.4-1.21.1-NeoForge.jar"

@@ -1,0 +1,96 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch04_logic"
+	group: "2000000000000002"
+	icon: {
+		id: "computercraft:computer_normal"
+	}
+	id: "200000000000001E"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["200000000000001D"]
+			id: "200000000000001F"
+			rewards: [{
+				id: "2000000000000061"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2000000000000062"
+				item: { count: 1, id: "computercraft:computer_normal" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000001F"]
+			id: "2000000000000020"
+			rewards: [{
+				id: "2000000000000063"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2000000000000064"
+				item: { count: 1, id: "computercraft:disk_drive" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000020"]
+			id: "2000000000000021"
+			rewards: [{
+				id: "2000000000000065"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "2000000000000066"
+				item: { count: 1, id: "ae2:controller" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000021"]
+			id: "2000000000000022"
+			rewards: [{
+				id: "2000000000000067"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2000000000000068"
+				item: { count: 1, id: "ae2:pattern_provider" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000022"]
+			id: "2000000000000023"
+			rewards: [{
+				id: "2000000000000069"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "200000000000006A"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

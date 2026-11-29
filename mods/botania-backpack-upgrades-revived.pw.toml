@@ -1,0 +1,12 @@
+name = "Botania Backpack Upgrades Revived"
+filename = "BotaniaBackpackUpgrades-1.21.1-1.0.3-NeoForge.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "69f8ec886d0a9beda76e6cd49829354aace78cce"
+url = "https://edge.forgecdn.net/files/9595/093/BotaniaBackpackUpgrades-1.21.1-1.0.3-NeoForge.jar"
+
+[update.curseforge]
+file-id = 9595093
+project-id = 1764692

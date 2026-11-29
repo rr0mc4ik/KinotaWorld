@@ -1,0 +1,9 @@
+.git/**
+.gitignore
+README.md
+INSTALL*.md
+KinotaWorld-Prism-bootstrap.zip
+KinotaWorld-manual.zip
+*.exe
+*.bat
+.packwizignore

@@ -1,0 +1,12 @@
+name = "Thaumaturge Exploration: Port of Thaumic Exploration"
+filename = "thaumic-exploration-thaumaturge-0.1.19-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "09c3da1d74c12bd6004b12f91d523fccdf0b3a0d"
+url = "https://edge.forgecdn.net/files/9772/551/thaumic-exploration-thaumaturge-0.1.19-1.21.1.jar"
+
+[update.curseforge]
+file-id = 9772551
+project-id = 1825955

@@ -1,0 +1,12 @@
+name = "Pollution Of Create"
+filename = "pollutionofcreate-1.21.1-0.0.4.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "f15956991a3883420de1c7795d415cb1fd3c6201"
+url = "https://edge.forgecdn.net/files/6778/282/pollutionofcreate-1.21.1-0.0.4.jar"
+
+[update.curseforge]
+file-id = 6778282
+project-id = 1011284

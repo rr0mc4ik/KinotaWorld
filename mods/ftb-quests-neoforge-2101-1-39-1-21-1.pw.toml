@@ -1,0 +1,8 @@
+name = "ftb-quests-neoforge-2101.1.39-1.21.1"
+filename = "ftb-quests-neoforge-2101.1.39-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/ftb-quests-neoforge-2101.1.39-1.21.1.jar"

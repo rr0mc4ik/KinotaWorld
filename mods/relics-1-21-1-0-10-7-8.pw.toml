@@ -1,0 +1,8 @@
+name = "relics-1.21.1-0.10.7.8"
+filename = "relics-1.21.1-0.10.7.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "024f63a0706a94fbb4dff5fb6534500817f72751a0e16577fe117e510b056e5c"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/relics-1.21.1-0.10.7.8.jar"

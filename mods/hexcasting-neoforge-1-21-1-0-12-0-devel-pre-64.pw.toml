@@ -1,0 +1,8 @@
+name = "hexcasting-neoforge-1.21.1-0.12.0-devel-pre-64"
+filename = "hexcasting-neoforge-1.21.1-0.12.0-devel-pre-64.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "702c2f98160d73975c4535a547ed94ab5c29a496f0e77dc468ce363b198095f8"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-64.jar"

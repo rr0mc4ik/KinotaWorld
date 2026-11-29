@@ -1,0 +1,12 @@
+name = "McJtyLib"
+filename = "mcjtylib-1.21-9.0.23.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "fc09f1f39684367808c9257800e5efde7654d727"
+url = "https://edge.forgecdn.net/files/9752/889/mcjtylib-1.21-9.0.23.jar"
+
+[update.curseforge]
+file-id = 9752889
+project-id = 233105

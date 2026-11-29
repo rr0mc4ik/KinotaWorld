@@ -1,0 +1,8 @@
+name = "hex_orbit-neoforge-1.21.1-0.4.0-beta.7"
+filename = "hex_orbit-neoforge-1.21.1-0.4.0-beta.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "b30861744f463302be34a2391e2a4e6333f6dfcf8d73c07382ab5a7b6390b77a"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/hex_orbit-neoforge-1.21.1-0.4.0-beta.7.jar"

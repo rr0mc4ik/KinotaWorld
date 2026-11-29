@@ -1,0 +1,97 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch07_echo"
+	group: "2000000000000003"
+	icon: {
+		id: "projecte:red_matter"
+	}
+	id: "200000000000002F"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["200000000000002E"]
+			id: "2000000000000030"
+			rewards: [{
+				id: "200000000000007D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "200000000000007E"
+				item: { count: 1, id: "projecte:red_matter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000030"]
+			id: "2000000000000031"
+			rewards: [{
+				id: "200000000000007F"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				id: "2000000000000080"
+				item: { count: 1, id: "projectexpansion:magnum_star_ein" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000031"]
+			id: "2000000000000032"
+			rewards: [{
+				id: "2000000000000081"
+				type: "xp_levels"
+				xp_levels: 4
+			}]
+			tasks: [{
+				id: "2000000000000082"
+				item: { count: 1, id: "projecte:condenser_mk2" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000032"]
+			id: "2000000000000033"
+			rewards: [{
+				id: "2000000000000083"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "2000000000000084"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2000000000000033"]
+			id: "2000000000000034"
+			rewards: [{
+				id: "2000000000000085"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				id: "2000000000000086"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,12 @@
+name = "More Relics"
+filename = "morerelics-1.8.0-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "b5f07fa23ecf049873732ba7b15fd2c4db98589b"
+url = "https://edge.forgecdn.net/files/9735/896/morerelics-1.8.0-1.21.1.jar"
+
+[update.curseforge]
+file-id = 9735896
+project-id = 1269280

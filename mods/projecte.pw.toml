@@ -1,0 +1,12 @@
+name = "ProjectE"
+filename = "ProjectE-1.21.1-PE1.1.0.jar"
+side = ""
+
+[download]
+hash-format = "sha1"
+hash = "24fb5997727453a15e956522761a3f586e646c2a"
+url = "https://edge.forgecdn.net/files/6611/984/ProjectE-1.21.1-PE1.1.0.jar"
+
+[update.curseforge]
+file-id = 6611984
+project-id = 226410

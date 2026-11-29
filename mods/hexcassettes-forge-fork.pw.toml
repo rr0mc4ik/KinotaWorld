@@ -1,0 +1,12 @@
+name = "Hexcassettes (Forge Fork)"
+filename = "Hexcassettes-neoforge-1.1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "3b9ce199870d010c0cb8a0f23d9999c1e0102dc584e6444534d64d65e19469f9319a4434df63bc14d3ca958d78a9c17dd9a0cf973d0a424af2b30d9f406bd0ff"
+url = "https://cdn.modrinth.com/data/wut8CbYY/versions/3OKGq7nD/Hexcassettes-neoforge-1.1.6.jar"
+
+[update.modrinth]
+mod-id = "wut8CbYY"
+version = "3OKGq7nD"

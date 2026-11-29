@@ -1,0 +1,12 @@
+name = "Rimulib"
+filename = "rimulib-1.3.1-neoforge.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "8f501e0154633810a81856fc963de8561ff44c4c"
+url = "https://edge.forgecdn.net/files/9857/970/rimulib-1.3.1-neoforge.jar"
+
+[update.curseforge]
+file-id = 9857970
+project-id = 1753907

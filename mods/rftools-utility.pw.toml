@@ -1,0 +1,12 @@
+name = "RFTools Utility"
+filename = "rftoolsutility-1.21-7.0.15.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "3f5a66afb7c001cd0fecd52472e479925e0e0dca161507ad7fcdf2f5a6528f4803f6922c5774b50c8353f37d525c07b39367a30ad7c244c9f3bce0deb987d34e"
+url = "https://cdn.modrinth.com/data/7n3HbHSE/versions/OSGZWAAK/rftoolsutility-1.21-7.0.15.jar"
+
+[update.modrinth]
+mod-id = "7n3HbHSE"
+version = "OSGZWAAK"

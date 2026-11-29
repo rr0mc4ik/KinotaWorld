@@ -1,0 +1,99 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch05_reality"
+	group: "2000000000000002"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "hexcasting:staff"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "2000000000000024"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2000000000000023"]
+			id: "2000000000000025"
+			rewards: [{
+				id: "200000000000006B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "200000000000006C"
+				item: { components: { "ftbquests:missing_item": "hexcasting:staff" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000025"]
+			id: "2000000000000026"
+			rewards: [{
+				id: "200000000000006D"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "200000000000006E"
+				item: { count: 1, id: "hexcasting:focus" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000026"]
+			id: "2000000000000027"
+			rewards: [{
+				id: "200000000000006F"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2000000000000070"
+				item: { count: 1, id: "hexcasting:scroll" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000027"]
+			id: "2000000000000028"
+			rewards: [{
+				id: "2000000000000071"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			tasks: [{
+				id: "2000000000000072"
+				item: { count: 1, id: "dimdoors:rift_pearl" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000028"]
+			id: "2000000000000029"
+			rewards: [{
+				id: "2000000000000073"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "2000000000000074"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

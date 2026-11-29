@@ -1,0 +1,99 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch03_souls"
+	group: "2000000000000002"
+	icon: {
+		id: "occultism:book_of_binding_foliot"
+	}
+	id: "2000000000000018"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2000000000000017"]
+			id: "2000000000000019"
+			rewards: [{
+				id: "2000000000000057"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2000000000000058"
+				item: { count: 1, id: "occultism:book_of_binding_foliot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000019"]
+			id: "200000000000001A"
+			rewards: [{
+				id: "2000000000000059"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "200000000000005A"
+				item: { count: 1, id: "occultism:dictionary_of_spirits" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000001A"]
+			id: "200000000000001B"
+			rewards: [{
+				id: "200000000000005B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "200000000000005C"
+				item: { count: 1, id: "malum:soul_stained_steel_ingot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["200000000000001A"]
+			id: "200000000000001C"
+			rewards: [{
+				id: "200000000000005D"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "200000000000005E"
+				item: { components: { "irons_spellbooks:spell_container": { data: [ ], maxSpells: 6, mustEquip: 1b, spellWheel: 1b } }, count: 1, id: "irons_spellbooks:iron_spell_book" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"200000000000001B"
+				"200000000000001C"
+			]
+			id: "200000000000001D"
+			rewards: [{
+				id: "200000000000005F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "2000000000000060"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+	]
+}

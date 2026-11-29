@@ -1,0 +1,12 @@
+name = "Spectrum"
+filename = "spectrum-1.12.9-1.21.1-neo.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "9f93a810e822a725d25ef526e9c0a10b6444fbe1"
+url = "https://edge.forgecdn.net/files/9021/449/spectrum-1.12.9-1.21.1-neo.jar"
+
+[update.curseforge]
+file-id = 9021449
+project-id = 556967

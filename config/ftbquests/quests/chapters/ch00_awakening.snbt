@@ -1,0 +1,130 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch00_awakening"
+	group: "2000000000000001"
+	icon: {
+		id: "projecte:transmutation_table"
+	}
+	id: "2000000000000004"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2000000000000005"
+			rewards: [{
+				id: "2000000000000035"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 8L
+				id: "2000000000000036"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000005"]
+			id: "2000000000000006"
+			rewards: [{
+				id: "2000000000000037"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 8L
+				id: "2000000000000038"
+				item: { count: 1, id: "minecraft:coal" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000006"]
+			id: "2000000000000007"
+			rewards: [{
+				id: "2000000000000039"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				count: 8L
+				id: "200000000000003A"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000007"]
+			id: "2000000000000008"
+			rewards: [{
+				id: "200000000000003B"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "200000000000003C"
+				item: { count: 1, id: "projecte:philosophers_stone" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000008"]
+			id: "2000000000000009"
+			rewards: [{
+				id: "200000000000003D"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "200000000000003E"
+				item: { count: 1, id: "projecte:transmutation_table" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000009"]
+			id: "200000000000000A"
+			rewards: [{
+				id: "200000000000003F"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2000000000000040"
+				item: { count: 1, id: "projecte:klein_star_ein" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000009"]
+			id: "200000000000000B"
+			rewards: [{
+				id: "2000000000000041"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "2000000000000042"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+	]
+}

@@ -1,0 +1,12 @@
+name = "EMC for Spectrum"
+filename = "spectrum_emc-0.1.2+neoforge-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "1c521cec821f9566c45d93743058dc28dcb239c0"
+url = "https://edge.forgecdn.net/files/8818/540/spectrum_emc-0.1.2+neoforge-1.21.1.jar"
+
+[update.curseforge]
+file-id = 8818540
+project-id = 1564863

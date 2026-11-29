@@ -1,0 +1,12 @@
+name = "Smokeleaf Industry"
+filename = "smokeleafindustries-0.7.1-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "f4e761bfd67eaec48b23e1c7624665fc302de0b3"
+url = "https://edge.forgecdn.net/files/9059/757/smokeleafindustries-0.7.1-1.21.1.jar"
+
+[update.curseforge]
+file-id = 9059757
+project-id = 998358

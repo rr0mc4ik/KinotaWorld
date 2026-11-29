@@ -1,0 +1,12 @@
+name = "Lithostitched"
+filename = "lithostitched-1.8.1-neoforge-21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "88cdded5b617e19b4d2676948b5550699de23578"
+url = "https://edge.forgecdn.net/files/9170/709/lithostitched-1.8.1-neoforge-21.1.jar"
+
+[update.curseforge]
+file-id = 9170709
+project-id = 936015

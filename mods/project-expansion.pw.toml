@@ -1,0 +1,12 @@
+name = "Project Expansion"
+filename = "projectexpansion-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "7e6c36ca00986dfc109bea282dde648fc9b7e820e424063fca8a10d56f137305e0729b82b15009001a61813121cf2b866bc388f01d4cd605ea7c08ebf6cca443"
+url = "https://cdn.modrinth.com/data/a7yNQPzW/versions/1tZ6jLZC/projectexpansion-1.21.1-2.0.0.jar"
+
+[update.modrinth]
+mod-id = "a7yNQPzW"
+version = "1tZ6jLZC"

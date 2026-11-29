@@ -1,0 +1,12 @@
+name = "Thaumaturge Tinkerer: Port of Thaumic Tinkerer"
+filename = "thaumaturge-tinkerer-2.7-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "950fe775ae0c7ae3574cb2a1000f803faa6908a2"
+url = "https://edge.forgecdn.net/files/9722/509/thaumaturge-tinkerer-2.7-1.21.1.jar"
+
+[update.curseforge]
+file-id = 9722509
+project-id = 1774168

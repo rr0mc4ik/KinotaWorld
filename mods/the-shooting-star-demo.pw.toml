@@ -1,0 +1,12 @@
+name = "The Shooting Star [Demo]"
+filename = "the-shooting-star-demo-1.6.1-neoforge.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "01be58d274b8a4da53f86d34eb9a23cbe59be7a5"
+url = "https://edge.forgecdn.net/files/9857/895/the-shooting-star-demo-1.6.1-neoforge.jar"
+
+[update.curseforge]
+file-id = 9857895
+project-id = 1719195

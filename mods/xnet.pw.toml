@@ -1,0 +1,12 @@
+name = "XNet"
+filename = "xnet-1.21-7.0.9.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "4be5a6c341429e512c7ee4ec5a6ebfa9b6c8ce7b"
+url = "https://edge.forgecdn.net/files/9787/533/xnet-1.21-7.0.9.jar"
+
+[update.curseforge]
+file-id = 9787533
+project-id = 260912

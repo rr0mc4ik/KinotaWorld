@@ -1,0 +1,13 @@
+name = "KinotaWorld"
+author = "rr0mc4ik"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "f407f92693ed1f4096d78de67de8dcbad25e7e278c6544662557298ee85e9fda"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"

@@ -1,0 +1,12 @@
+name = "RFTools Builder"
+filename = "rftoolsbuilder-1.21-7.0.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "77475f8d7bc222d11e8e2559fe71c2970beb6e78dd12b06bd80509abfc46f2ecbd6cdfd9c41826b9b201183f90f8ff0be86b5a1712742b45906ad5dcc2080080"
+url = "https://cdn.modrinth.com/data/e0IclJLr/versions/uq9XtVHD/rftoolsbuilder-1.21-7.0.10.jar"
+
+[update.modrinth]
+mod-id = "e0IclJLr"
+version = "uq9XtVHD"

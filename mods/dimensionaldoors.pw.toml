@@ -1,0 +1,12 @@
+name = "DimensionalDoors"
+filename = "dimdoors-neoforge-1.21.1-6.2.2.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "43c8bec68ecf1197ee4312060dc56f1550c1bfba"
+url = "https://edge.forgecdn.net/files/8347/493/dimdoors-neoforge-1.21.1-6.2.2.jar"
+
+[update.curseforge]
+file-id = 8347493
+project-id = 284876
