@@ -1,0 +1,12 @@
+﻿name = "EMC for Iron's Spellbooks"
+filename = "irons_spellbooks_emc-0.2.0.jar"
+side = "server"
+
+[download]
+hash-format = "sha512"
+hash = "bb3c25d464368a7a5ea3a1fc0730edffb314480a81e6705d9173683a978fa65abe4f0fe461349a114278a37d3d4e3de5112a2d1477476ee5b351a61d83bc4430"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8817986
+project-id = 1563249

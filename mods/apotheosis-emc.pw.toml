@@ -1,0 +1,12 @@
+﻿name = "EMC for Apotheosis"
+filename = "apotheosis_emc-0.1.0+neoforge-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha512"
+hash = "f47b22eb8653b7c902cfec38b7cfb863f6dd15b643a91f5eb124ac9b2c0e0e6b6c43f19224beb9716c715e48b64b542480e46152a0e0c69e9f7a2d15105b8c3a"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9044172
+project-id = 1723613

@@ -1,0 +1,12 @@
+﻿name = "EMC for Artifacts"
+filename = "emc-for-artifacts-0.1.0+neoforge-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha512"
+hash = "26873ac02935d186eb5775b0181ff191f5fc513a8b5b5489ea5be0d6eb87b3c892709ebe200993cad2234bba22f36dd593b23dad2ba6282f8306dab0d70f0753"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9060469
+project-id = 1726704

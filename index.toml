@@ -1,4 +1,4 @@
-hash-format = "sha256"
+﻿hash-format = "sha256"
 
 [[files]]
 file = "config/adpother/Biomes/ae2$spatial_storage.cfg"
@@ -5269,13 +5269,15 @@ metafile = true
 
 [[files]]
 file = "mods/psi.pw.toml"
-hash = "69c4a537f81d7c2df99355b95f02bc101264bef5a54a779a955610ea105f7edb"
+hash = "753e8ec75e93896cb3df0ee63e27b7f22122abb49525d9e31d077191d3ebe9ce"
 metafile = true
+
 
 [[files]]
 file = "mods/psionic-utilities.pw.toml"
-hash = "e9c75996e0098ddc8ecc1c878e136dfc2ed97c2f4d05a2f6a3d44a9e2b8a937e"
+hash = "51f2aa58f5582f630bb508262e0fb3d25d2e4e2b7c970f3b35024893a1d5d8cd"
 metafile = true
+
 
 [[files]]
 file = "mods/relics-1-21-1-0-10-7-8.pw.toml"
@@ -5415,3 +5417,28 @@ metafile = true
 [[files]]
 file = "README.md"
 hash = "9c089264b7a5dc9fea3328f088d28e2cafe4463b2dd414969d623760186c365b"
+
+[[files]]
+file = "mods/apotheosis-emc.pw.toml"
+hash = "9a215b5d2b5ee37120555949a785cb2bc2834199f4b5ea34cf7a2c1bc677183e"
+metafile = true
+
+[[files]]
+file = "mods/emc-for-artifacts.pw.toml"
+hash = "a8b19acb1dc70eab71a744c69e0907859be58541a24348e24390b53e054dac23"
+metafile = true
+
+[[files]]
+file = "mods/emc-for-irons-spellbooks.pw.toml"
+hash = "b1f76decba03e365745d4300669b53429158a9562ba6c17f63896151568a1290"
+metafile = true
+
+[[files]]
+file = "mods/emc-for-malum.pw.toml"
+hash = "25304b93f7a7abb1794a647076b3e2471cf4fa8d6bc78f0072cb0466ebb6f1e8"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-upgrade-patch.pw.toml"
+hash = "38f0aa3d12117a8c4c0437f7ae93a38553cf73bbbd7378cabcc5113c9cdf15e7"
+metafile = true

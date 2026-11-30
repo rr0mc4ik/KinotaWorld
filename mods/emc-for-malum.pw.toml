@@ -1,0 +1,12 @@
+﻿name = "EMC for Malum"
+filename = "malum_emc-0.1.2+neoforge-1.21.1.jar"
+side = "server"
+
+[download]
+hash-format = "sha512"
+hash = "d82b4f2000b1ae764283f5e7271a2a970f42cfc656e7cce9527d7992eb2da8f82019ca1db1d33fab5296588b09a5f50246c6d900bc9e14b94e30f7d0a9a67166"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8818539
+project-id = 1564837
