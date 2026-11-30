@@ -1,6 +1,6 @@
 name = "ProjectE"
 filename = "ProjectE-1.21.1-PE1.1.0.jar"
-side = ""
+side = "both"
 
 [download]
 hash-format = "sha1"

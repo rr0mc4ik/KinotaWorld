@@ -5259,7 +5259,7 @@ metafile = true
 
 [[files]]
 file = "mods/projecte.pw.toml"
-hash = "07bae992a0cda70830352b1e6f911592a064347dfa45ff329845370af5f95153"
+hash = "848993f8b1cdc52e334df604cb6293a252ec718aba76e6bcbf1ff5e5c5443050"
 metafile = true
 
 [[files]]
@@ -5269,7 +5269,7 @@ metafile = true
 
 [[files]]
 file = "mods/psionic-utilities.pw.toml"
-hash = "c334e63644bcd2374f3e15e483cffb06c240745d461958be4421436347f85eae"
+hash = "d9e54b7797947c84dc709f16beada79e9ba07a0ca84824bb0f7cb75dc27c1e14"
 metafile = true
 
 [[files]]
