@@ -5244,7 +5244,7 @@ metafile = true
 
 [[files]]
 file = "mods/pollution-of-create.pw.toml"
-hash = "b8fb750b1ab673cd1551026a6039585b1a1fc85bdbc947650c7747e6db2801de"
+hash = "aa60df6583734f3f08a132047f4f9d63c3be793d665dcbe3c82d11a9fa38a8fb"
 metafile = true
 
 [[files]]
