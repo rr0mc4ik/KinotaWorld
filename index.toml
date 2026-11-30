@@ -5333,6 +5333,11 @@ hash = "7239b9a2ac3aacf1eceefd65477b6735b953955bcb1adf7b2ca763956a85877d"
 metafile = true
 
 [[files]]
+file = "mods/sodium.pw.toml"
+hash = "0b86848dc4b62c4c92668094af93951c0ba819a3db6be07b196895c4a9a48428"
+metafile = true
+
+[[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
 hash = "96457268c4fc90c09faf59a9493fba4c1dac636c828d308792314bccaab111c6"
 metafile = true
