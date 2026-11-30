@@ -4,9 +4,5 @@ side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "8194ff7b476e9ca327b5583c692aa57ed8343cc1ca42ca9ff63b50de703c9106052aa7ec4d1462705325d68cc8535a90e7b9ca023d5e121bae268f3a94579a0b"
-url = "https://cdn.modrinth.com/data/PwZn5epo/versions/9Zk5jSpu/psionicutilities-1.21-1.4.jar"
-
-[update.modrinth]
-mod-id = "PwZn5epo"
-version = "9Zk5jSpu"
+hash = "583bf0f8bd7ef1bd6e7f6163c83651b3ac059d53369041dd0400dc724e92fa1328b34c28427ca26e9464ce6e5c85fde8df699975581dd0186262de06c9791d35"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/v1.0.0/psionicutilities-1.21-1.4-patched-psi108.jar"

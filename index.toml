@@ -5273,9 +5273,7 @@ hash = "4cca9b62edb87a237375c00380338b6d8d1aa526262b3c8945632b3af54ff824"
 metafile = true
 
 
-[[files]]
-file = "mods/psionic-utilities.pw.toml"
-hash = "e5b2808b795890a212efa907a928ae5627b87cbc5ceeb5390b4e94bded60569c"
+$1833b0edfda8664c336e83145d04bc8012b5c8972d9a0a52a23005369c7ed3509"
 metafile = true
 
 
