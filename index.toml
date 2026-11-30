@@ -5307,8 +5307,33 @@ hash = "b37cbac99614506fd9fc3d578c4698fe0a98980455b317e33b41eb558d7fd43a"
 metafile = true
 
 [[files]]
+file = "mods/psi-oddities.pw.toml"
+hash = "7818e0f8a5cc08e73971290723557018523fbdd4352ce7f71c2ef3dab16a2566"
+metafile = true
+
+[[files]]
+file = "mods/psi-some-addition.pw.toml"
+hash = "86c5dc2b8de586a51735b41b2cd1d771d3794cfb6d76778e20f7efaf8e03d424"
+metafile = true
+
+[[files]]
+file = "mods/psi-tweaks.pw.toml"
+hash = "4376edd89fe881cce051fd4e8da92f7c5559ee1779a2005224ecb7aa69a1779b"
+metafile = true
+
+[[files]]
 file = "mods/psi.pw.toml"
 hash = "4cca9b62edb87a237375c00380338b6d8d1aa526262b3c8945632b3af54ff824"
+metafile = true
+
+[[files]]
+file = "mods/psicosts.pw.toml"
+hash = "700b657a8d5f282d7b45e52308707e49afa42be55e90c43ee32faf9192fcbd7f"
+metafile = true
+
+[[files]]
+file = "mods/psieate.pw.toml"
+hash = "a104cbdea0d5aa50886daf400d6aee03f002a831b263d3a8126facf2b4c47d4f"
 metafile = true
 
 [[files]]

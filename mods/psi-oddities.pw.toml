@@ -1,0 +1,8 @@
+name = "Psi Oddities"
+filename = "psi_oddities-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "6a08e232d2a0a3b729226ba9935562a712d6f0d6228a448bb0a15f469ee2c44dedb0891a110ea297cb03b63542d163aaf14f64dd3a239b7b83ba07af8ff818ad"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/v1.0.0/psi_oddities-1.0.4.jar"

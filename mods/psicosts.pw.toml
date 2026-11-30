@@ -1,0 +1,8 @@
+name = "Psi Costs"
+filename = "psicosts-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "7f2ae1191e8ae0849d47dadf6fbf639e223e42e86af6337c6e89f22b657f58808b8f48b3a53384ef87514e130497ffa4b2b17696131b3417e67c55f2754b0466"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/v1.0.0/psicosts-1.0.0.jar"

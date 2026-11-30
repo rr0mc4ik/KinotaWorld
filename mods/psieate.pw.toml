@@ -1,0 +1,8 @@
+name = "Psieate"
+filename = "psieate-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "14ebc7b3468467692a4ecb6f4d05ab391cf95f6939ab63734b266f9e1099e6aa5662117e38dd8fffa395475b5c2e9b8519b7818a94d90b2607a70750c0b529ba"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/v1.0.0/psieate-1.0.jar"

@@ -1,0 +1,8 @@
+name = "Psi Some Addition"
+filename = "psi_some_addition-0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "356bb7fec2fc825f4b9b692767a2f2bc0c055aae81564079473d72e8449a0490389a40fc7588972bd6bacb791f4d1954d80c2fc6d0a948c97b508a1e7aad8a93"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/v1.0.0/psi_some_addition-0.1.jar"
