@@ -5440,3 +5440,8 @@ metafile = true
 file = "mods/mekanism-upgrade-patch.pw.toml"
 hash = "a46b45b7e6c6ff40dbde405b599094d122f1b7eadc8d2b5c69e1c01f67fdf5ff"
 metafile = true
+
+[[files]]
+file = "mods/psi-ex.pw.toml"
+hash = "b37cbac99614506fd9fc3d578c4698fe0a98980455b317e33b41eb558d7fd43a"
+metafile = true

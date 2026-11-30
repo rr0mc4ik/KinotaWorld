@@ -1,0 +1,8 @@
+name = "PsiEX"
+filename = "psi_ex-1.21.1-0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "7fb70d89ef5dde03a142f95b48eaf55814c04972e5aeed53217449fd11e2bc03132f3dc1204f383370c35e49f56979492cc4cc5be931f3182a935b84c4ceb7a7"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/v1.0.0/psi_ex-1.21.1-0.1-curios-nullfix.jar"
