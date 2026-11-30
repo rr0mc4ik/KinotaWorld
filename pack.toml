@@ -1,4 +1,4 @@
-﻿name = "KinotaWorld"
+name = "KinotaWorld"
 author = "rr0mc4ik"
 version = "1.0.0"
 pack-format = "packwiz:1.1.0"
@@ -6,7 +6,7 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "028f9b8a22f8b839fa8bc5d225d64fb6f2aea1f85be2e610124de96d3d44b3e0"
+hash = "8bb9d88c8533239a0727f8674fa6b91c537d19a533659d4850de8bf95536306d"
 
 [versions]
 minecraft = "1.21.1"
