@@ -1,6 +1,122 @@
 hash-format = "sha256"
 
 [[files]]
+file = "README.md"
+hash = "9c089264b7a5dc9fea3328f088d28e2cafe4463b2dd414969d623760186c365b"
+
+[[files]]
+file = "config/Advancedperipherals/general.toml"
+hash = "7e0aeb2ca910d573019420a7ec2b452b3ba046411a2d1c6d9ee53ba08d51678e"
+
+[[files]]
+file = "config/Advancedperipherals/metaphysics.toml"
+hash = "f815a0f04a93fad5cacca28e5db7fae1d1b006a160ff44666a854cf878e48df7"
+
+[[files]]
+file = "config/Advancedperipherals/peripherals.toml"
+hash = "9f4c7798706e0eddc741856b0c5568a2ba77f718317f1be22e550a33c3dcc2d9"
+
+[[files]]
+file = "config/Advancedperipherals/world.toml"
+hash = "d7f384a445706d453a0d392d12eb983d9417405656495c4d617f0d9dd87f1749"
+
+[[files]]
+file = "config/Mekanism/client.toml"
+hash = "fa311a5086b0cc91ad4ddd1a13d39d841675e9294c70d8366e88526520d276e9"
+
+[[files]]
+file = "config/Mekanism/common.toml"
+hash = "41850b5f863ea3463cbaf2c194849c18f25971c548bb7ab469f16a3f07e63929"
+
+[[files]]
+file = "config/Mekanism/gear.toml"
+hash = "87c1277f6d6482fe60deea64e73b3de019c65c7b4b7d0ef08c79f0ab3db95173"
+
+[[files]]
+file = "config/Mekanism/general.toml"
+hash = "6a49a2810766c272012bf72aa298364b09a963d3d613515f3a591f3d103ed95d"
+
+[[files]]
+file = "config/Mekanism/generator-storage.toml"
+hash = "cffe68411b03dd9a454f7bac2dda8a5c71a9243a02c75056d58dd0014a07ebe2"
+
+[[files]]
+file = "config/Mekanism/generators-gear.toml"
+hash = "a1cabe21624e576f52a5586c0940ebab86b5301ba5f2b318dbc4e353206e58e6"
+
+[[files]]
+file = "config/Mekanism/generators.toml"
+hash = "047feff0eb690392487a3e36adaced8849d50f3d5695deb87d8d1cfdf792a144"
+
+[[files]]
+file = "config/Mekanism/machine-storage.toml"
+hash = "029c07fbceff23b8545519a46d192f40cb18d28feea5fc91544e8f6e3e934420"
+
+[[files]]
+file = "config/Mekanism/machine-usage.toml"
+hash = "ecf9f2597282ab1c1287122de664f85eb54b6dcc611c17e70732871f8a9ba35c"
+
+[[files]]
+file = "config/Mekanism/startup.toml"
+hash = "4b1cf299c46ac8b9fb77ba9e8fe79d5594652ab4224f21b4ffc355ba1ade9b08"
+
+[[files]]
+file = "config/Mekanism/tiers.toml"
+hash = "06c76a1a1e2a70d4f56dc3dd9a3d26057ce9f4e64a7cdadf1712e05e5a2c4165"
+
+[[files]]
+file = "config/Mekanism/tools-client.toml"
+hash = "35d13264e852fee60462bbf0aa0ce3de3684906e479d4df3519b6626bc8d2fe7"
+
+[[files]]
+file = "config/Mekanism/tools-materials-startup.toml"
+hash = "07c6f2a578caa6bb71a59c0b290ba0a5af9397a4fdefc64e2bd15b229d5edc08"
+
+[[files]]
+file = "config/Mekanism/tools.toml"
+hash = "d0e129bb5c552e991f673aa841236844b0e35fcebb38e253cffe37cf5974a66c"
+
+[[files]]
+file = "config/Mekanism/world.toml"
+hash = "e4f20adff1bedc918445de3d149e5275b7cf642a49ca8bdd3480cf54f6a455a1"
+
+[[files]]
+file = "config/ProjectE/client.toml"
+hash = "d04bcbaa6c364dde41da4cd2b159f9d5c79c55838df2d2ac9ade7c8dc2b35a99"
+
+[[files]]
+file = "config/ProjectE/common.toml"
+hash = "dda23868ae73efd2b80e01b6baa0038487dd47686487cdf73225cb514d40e9c7"
+
+[[files]]
+file = "config/ProjectE/custom_emc.json"
+hash = "8b4cf277331d756010501c19a6874e1de6e56e3d6c6ee8e62690aef659c7a69e"
+
+[[files]]
+file = "config/ProjectE/mapping-1.toml.bak"
+hash = "a237f003935b32ac16d53dfa143448926355f8083547904de2bc0fd1e18e5040"
+
+[[files]]
+file = "config/ProjectE/mapping.toml"
+hash = "3c7bcb74e1aed759fabce888dd7c36939167cd0c9e22d658d43dc52fffb24446"
+
+[[files]]
+file = "config/ProjectE/server.toml"
+hash = "69c17834fd80b251c53d11fd519c9b472352d66a7b9917e7eee6f4497d255562"
+
+[[files]]
+file = "config/Revelationary.json"
+hash = "c4d503f28869c49a42938fd4ba3379657bf61cef006886478716b8e25b7f70ce"
+
+[[files]]
+file = "config/adpother-client.toml"
+hash = "c9e77e4644fc522e46e9fa44fcc4dd912d7e8e6bcba451aefdfe87191669c4df"
+
+[[files]]
+file = "config/adpother-common.toml"
+hash = "17b570a495f2f6aa2c72d6bbfbe4f390af9469e52ce28242546e57d703ab0566"
+
+[[files]]
 file = "config/adpother/Biomes/ae2$spatial_storage.cfg"
 hash = "52076a905cac89c6e4bb62975e570396cc078642a1feb664931fb2f5dddaa88e"
 
@@ -3365,30 +3481,6 @@ file = "config/adpother/Torches/unlit$wall_torch_lit.cfg"
 hash = "55eb3767ffe5b79ce02da7f57d8a98caedd0569b540616136bb23cc40689a2ce"
 
 [[files]]
-file = "config/adpother-client.toml"
-hash = "c9e77e4644fc522e46e9fa44fcc4dd912d7e8e6bcba451aefdfe87191669c4df"
-
-[[files]]
-file = "config/adpother-common.toml"
-hash = "17b570a495f2f6aa2c72d6bbfbe4f390af9469e52ce28242546e57d703ab0566"
-
-[[files]]
-file = "config/Advancedperipherals/general.toml"
-hash = "7e0aeb2ca910d573019420a7ec2b452b3ba046411a2d1c6d9ee53ba08d51678e"
-
-[[files]]
-file = "config/Advancedperipherals/metaphysics.toml"
-hash = "f815a0f04a93fad5cacca28e5db7fae1d1b006a160ff44666a854cf878e48df7"
-
-[[files]]
-file = "config/Advancedperipherals/peripherals.toml"
-hash = "9f4c7798706e0eddc741856b0c5568a2ba77f718317f1be22e550a33c3dcc2d9"
-
-[[files]]
-file = "config/Advancedperipherals/world.toml"
-hash = "d7f384a445706d453a0d392d12eb983d9417405656495c4d617f0d9dd87f1749"
-
-[[files]]
 file = "config/ae2-client.toml"
 hash = "c003fb3ac64c789cea15fd44a8f19d1f4f0c925758d376406472294f16a5b52d"
 
@@ -3435,6 +3527,22 @@ hash = "ff5824e4bafeccaf9a9d23f152be01995a9cb00637e8b1607043062bdbea4082"
 [[files]]
 file = "config/appliede-common.toml"
 hash = "d4f89e10bf04fe07e0fdc356af6779d1457185b1f97d41e4cb694ea8e79056e7"
+
+[[files]]
+file = "config/ars_nouveau-client.toml"
+hash = "442e7d4aa8f85dc37e8bfa29a71126b1757056a82cb825e606fae4470a814a56"
+
+[[files]]
+file = "config/ars_nouveau-common.toml"
+hash = "027bdab2329e2e71cc2546871f3eca724cd97a0667a623c9de7fc7c4e9dfd9b4"
+
+[[files]]
+file = "config/ars_nouveau-server.toml"
+hash = "50d87126cc3863dba54f9cbf1fa7161c4293ce4dc056275a23510a4a846df9e1"
+
+[[files]]
+file = "config/ars_nouveau-startup.toml"
+hash = "0d44fbcf1c1b361b833e1e0da847d5c5d1ca38f927a55b057e14e13e30ae85fb"
 
 [[files]]
 file = "config/ars_nouveau/doc_data.json"
@@ -3801,22 +3909,6 @@ file = "config/ars_nouveau/wololo.toml"
 hash = "d97f22e6a2dda9ad91f1dab25b2a700ed87a4d91a9420e576e9516c8476603f4"
 
 [[files]]
-file = "config/ars_nouveau-client.toml"
-hash = "442e7d4aa8f85dc37e8bfa29a71126b1757056a82cb825e606fae4470a814a56"
-
-[[files]]
-file = "config/ars_nouveau-common.toml"
-hash = "027bdab2329e2e71cc2546871f3eca724cd97a0667a623c9de7fc7c4e9dfd9b4"
-
-[[files]]
-file = "config/ars_nouveau-server.toml"
-hash = "50d87126cc3863dba54f9cbf1fa7161c4293ce4dc056275a23510a4a846df9e1"
-
-[[files]]
-file = "config/ars_nouveau-startup.toml"
-hash = "0d44fbcf1c1b361b833e1e0da847d5c5d1ca38f927a55b057e14e13e30ae85fb"
-
-[[files]]
 file = "config/ars_ocultas/base-server.toml"
 hash = "cd85630b4f7e3387557b3288d1e102deb8a7dd030e36a22696835ee9f4bd293b"
 
@@ -3993,20 +4085,20 @@ file = "config/fml.toml"
 hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
 
 [[files]]
-file = "config/forgeendertech/Biomes/ae2$spatial_storage.cfg"
-hash = "cf13614941619114af645a0cc0ea18ad201ad132c0810dad617008203fd2c1df"
+file = "config/forgeendertech-common.toml"
+hash = "f0ab7bd51d22fa7401a42279c31662cc316efe4f9446a056b4ff13b52e61208c"
 
 [[files]]
-file = "config/forgeendertech/cached.dat"
-hash = "ead140d97711da1ca8185d44cafbb49984ab3ccc530dd7e9379ea77cc1d48eeb"
+file = "config/forgeendertech/Biomes/ae2$spatial_storage.cfg"
+hash = "cf13614941619114af645a0cc0ea18ad201ad132c0810dad617008203fd2c1df"
 
 [[files]]
 file = "config/forgeendertech/Wind.cfg"
 hash = "7882ac3550b0967d81e2f68d02554dacf12a3e13a25bd86ffd190a9fbae87be3"
 
 [[files]]
-file = "config/forgeendertech-common.toml"
-hash = "f0ab7bd51d22fa7401a42279c31662cc316efe4f9446a056b4ff13b52e61208c"
+file = "config/forgeendertech/cached.dat"
+hash = "ead140d97711da1ca8185d44cafbb49984ab3ccc530dd7e9379ea77cc1d48eeb"
 
 [[files]]
 file = "config/ftblibrary-client.snbt"
@@ -4015,6 +4107,10 @@ hash = "4a98161835ae188156dbc1f1015287c0c17aa91db082a083ba6a505de99923f1"
 [[files]]
 file = "config/ftbqopt.snbt"
 hash = "e9b2aac274fca344993154713919afc40de44be68c2978e84efa6a74aa915a29"
+
+[[files]]
+file = "config/ftbquests-client.snbt"
+hash = "1032e8651b80ddc5ddc712a56ae0d5a3408e9c28d5dcac2578705cce9ea4bcd0"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -4099,10 +4195,6 @@ hash = "141a78b31d35ffb4eee5fd5f361a48ce5aacf6165da0b7bec6bf397656d81470"
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/file.snbt"
 hash = "63be32220be6e52bd5e7758ac92f812547157bd954ca6aa78ba091791e10dd52"
-
-[[files]]
-file = "config/ftbquests-client.snbt"
-hash = "1032e8651b80ddc5ddc712a56ae0d5a3408e9c28d5dcac2578705cce9ea4bcd0"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -4261,66 +4353,6 @@ file = "config/mcjtylib-server.toml"
 hash = "03449a8be28502236ea48f274ca2c6bcf443fd79c646a9ef9e5e9517376451a0"
 
 [[files]]
-file = "config/Mekanism/client.toml"
-hash = "fa311a5086b0cc91ad4ddd1a13d39d841675e9294c70d8366e88526520d276e9"
-
-[[files]]
-file = "config/Mekanism/common.toml"
-hash = "41850b5f863ea3463cbaf2c194849c18f25971c548bb7ab469f16a3f07e63929"
-
-[[files]]
-file = "config/Mekanism/gear.toml"
-hash = "87c1277f6d6482fe60deea64e73b3de019c65c7b4b7d0ef08c79f0ab3db95173"
-
-[[files]]
-file = "config/Mekanism/general.toml"
-hash = "6a49a2810766c272012bf72aa298364b09a963d3d613515f3a591f3d103ed95d"
-
-[[files]]
-file = "config/Mekanism/generator-storage.toml"
-hash = "cffe68411b03dd9a454f7bac2dda8a5c71a9243a02c75056d58dd0014a07ebe2"
-
-[[files]]
-file = "config/Mekanism/generators-gear.toml"
-hash = "a1cabe21624e576f52a5586c0940ebab86b5301ba5f2b318dbc4e353206e58e6"
-
-[[files]]
-file = "config/Mekanism/generators.toml"
-hash = "047feff0eb690392487a3e36adaced8849d50f3d5695deb87d8d1cfdf792a144"
-
-[[files]]
-file = "config/Mekanism/machine-storage.toml"
-hash = "029c07fbceff23b8545519a46d192f40cb18d28feea5fc91544e8f6e3e934420"
-
-[[files]]
-file = "config/Mekanism/machine-usage.toml"
-hash = "ecf9f2597282ab1c1287122de664f85eb54b6dcc611c17e70732871f8a9ba35c"
-
-[[files]]
-file = "config/Mekanism/startup.toml"
-hash = "4b1cf299c46ac8b9fb77ba9e8fe79d5594652ab4224f21b4ffc355ba1ade9b08"
-
-[[files]]
-file = "config/Mekanism/tiers.toml"
-hash = "06c76a1a1e2a70d4f56dc3dd9a3d26057ce9f4e64a7cdadf1712e05e5a2c4165"
-
-[[files]]
-file = "config/Mekanism/tools-client.toml"
-hash = "35d13264e852fee60462bbf0aa0ce3de3684906e479d4df3519b6626bc8d2fe7"
-
-[[files]]
-file = "config/Mekanism/tools-materials-startup.toml"
-hash = "07c6f2a578caa6bb71a59c0b290ba0a5af9397a4fdefc64e2bd15b229d5edc08"
-
-[[files]]
-file = "config/Mekanism/tools.toml"
-hash = "d0e129bb5c552e991f673aa841236844b0e35fcebb38e253cffe37cf5974a66c"
-
-[[files]]
-file = "config/Mekanism/world.toml"
-hash = "e4f20adff1bedc918445de3d149e5275b7cf642a49ca8bdd3480cf54f6a455a1"
-
-[[files]]
 file = "config/miehex_revolution/client.toml"
 hash = "c801d568c8346d14f79ba061ea64ed9814e87f57ebe55985dd5e75d70e0213cb"
 
@@ -4445,6 +4477,14 @@ file = "config/placebo.cfg"
 hash = "eb7e9906d126543f03c2257ca98efa4b845d1e7479dc8b069a12b194c86debcf"
 
 [[files]]
+file = "config/pneumaticcraft-client.toml"
+hash = "d359f839fe527c3055748cd98c9ddfa6568a6a66edc49663e7069dbe21d2495b"
+
+[[files]]
+file = "config/pneumaticcraft-common.toml"
+hash = "a95f8156d513a8f47720e87e081d7af5719d1c818f0424b818960c8c030ee73e"
+
+[[files]]
 file = "config/pneumaticcraft/ArmorFeatureStatus.cfg"
 hash = "3260c358de448f81835cefd85f2da6a53e4bdcd2be2451c04c0a163e2c0e20be"
 
@@ -4465,40 +4505,8 @@ file = "config/pneumaticcraft/thirdparty.cfg"
 hash = "1c22010588049656a1c063803be32a68ac063652d862393aa40233aa749cd8c4"
 
 [[files]]
-file = "config/pneumaticcraft-client.toml"
-hash = "d359f839fe527c3055748cd98c9ddfa6568a6a66edc49663e7069dbe21d2495b"
-
-[[files]]
-file = "config/pneumaticcraft-common.toml"
-hash = "a95f8156d513a8f47720e87e081d7af5719d1c818f0424b818960c8c030ee73e"
-
-[[files]]
 file = "config/ponder-client.toml"
 hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
-
-[[files]]
-file = "config/ProjectE/client.toml"
-hash = "d04bcbaa6c364dde41da4cd2b159f9d5c79c55838df2d2ac9ade7c8dc2b35a99"
-
-[[files]]
-file = "config/ProjectE/common.toml"
-hash = "dda23868ae73efd2b80e01b6baa0038487dd47686487cdf73225cb514d40e9c7"
-
-[[files]]
-file = "config/ProjectE/custom_emc.json"
-hash = "8b4cf277331d756010501c19a6874e1de6e56e3d6c6ee8e62690aef659c7a69e"
-
-[[files]]
-file = "config/ProjectE/mapping-1.toml.bak"
-hash = "a237f003935b32ac16d53dfa143448926355f8083547904de2bc0fd1e18e5040"
-
-[[files]]
-file = "config/ProjectE/mapping.toml"
-hash = "3c7bcb74e1aed759fabce888dd7c36939167cd0c9e22d658d43dc52fffb24446"
-
-[[files]]
-file = "config/ProjectE/server.toml"
-hash = "69c17834fd80b251c53d11fd519c9b472352d66a7b9917e7eee6f4497d255562"
 
 [[files]]
 file = "config/projectexpansion/client.toml"
@@ -4527,10 +4535,6 @@ hash = "ab9ebc5ac360a55c6e7cf45be3eea6200757ecb75e111035f78c48d45d5d9dd2"
 [[files]]
 file = "config/relics.yaml"
 hash = "4411078ac8d2107482e0f717576b1d9e1fa6c0938d11135a2541f4d8c2518278"
-
-[[files]]
-file = "config/Revelationary.json"
-hash = "c4d503f28869c49a42938fd4ba3379657bf61cef006886478716b8e25b7f70ce"
 
 [[files]]
 file = "config/rftoolsbase-server.toml"
@@ -4645,10 +4649,6 @@ file = "config/spell_power/attributes.json"
 hash = "6c1229abb5bf8774eedd8d0e88f03957fed14e557d6b2dc19ea34f0b105101f9"
 
 [[files]]
-file = "config/thaumaturge/aspect_index.json"
-hash = "9283d0414662fe8ecddb39ec58edb26ee9551231bf2056efc75f9f1887f3cc2f"
-
-[[files]]
 file = "config/thaumaturge-client.toml"
 hash = "d74c9fa11952366ad4be6300d58bb982f1afa82065dad995a324b5fd7b7b1e42"
 
@@ -4659,6 +4659,10 @@ hash = "d881a0b82114c23d993d2b34c35e46ec99b62faf67a15afded695c549337d1e3"
 [[files]]
 file = "config/thaumaturge-server.toml"
 hash = "7c30170d185f3da305eedec8be3a49709d6382e4276562e84c75c1ecf657f043"
+
+[[files]]
+file = "config/thaumaturge/aspect_index.json"
+hash = "9283d0414662fe8ecddb39ec58edb26ee9551231bf2056efc75f9f1887f3cc2f"
 
 [[files]]
 file = "config/thaumictinkerer-server.toml"
@@ -4797,6 +4801,10 @@ file = "defaultconfigs/ftbqoptimizer.snbt"
 hash = "44bfb991779a3327302e943a0ac918fe0d0484540fd6e3b918087326090e7178"
 
 [[files]]
+file = "kubejs/README.txt"
+hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 
@@ -4821,16 +4829,17 @@ file = "kubejs/config/web_server.json"
 hash = "0a539dfae934c2eb5e3c97695dc75a74b6957b8395d7e064d0e7a35d61cbabb5"
 
 [[files]]
-file = "kubejs/README.txt"
-hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
-
-[[files]]
 file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
+
+[[files]]
+file = "mods/addonapi.pw.toml"
+hash = "d62f19b52e0647a66ffd78f68817048fa77c82cba3101d39024b6d7c69967288"
+metafile = true
 
 [[files]]
 file = "mods/advancedperipherals.pw.toml"
@@ -4840,6 +4849,11 @@ metafile = true
 [[files]]
 file = "mods/ae2.pw.toml"
 hash = "c7e57cf471cef12678b71516b0b843fa974e3d83b99c4ab4692680d60cf18175"
+metafile = true
+
+[[files]]
+file = "mods/apotheosis-emc.pw.toml"
+hash = "386df120136e4164b573cafc211155fab5df42891d0f11414c2435c9959cb340"
 metafile = true
 
 [[files]]
@@ -4975,6 +4989,21 @@ metafile = true
 [[files]]
 file = "mods/dimensionaldoors.pw.toml"
 hash = "e2621cad201d0fed20651fe13f57015513448ea48c6cfef433d8c76a8072b8e6"
+metafile = true
+
+[[files]]
+file = "mods/emc-for-artifacts.pw.toml"
+hash = "b8126ce56689a3c9589364e8e5be6db3fa5c08cc6158fa4ea8e265d6a87a36eb"
+metafile = true
+
+[[files]]
+file = "mods/emc-for-irons-spellbooks.pw.toml"
+hash = "d82c2e32d89ba24da652089dcb257858a930d64befd345e0356e095c82a7b12c"
+metafile = true
+
+[[files]]
+file = "mods/emc-for-malum.pw.toml"
+hash = "57c08dc0ba00be3f23853e14161ba4b4564d5e38bc3c61063412c4479372588b"
 metafile = true
 
 [[files]]
@@ -5168,6 +5197,11 @@ hash = "cac612a1f47e9567c23815a2051301a8c86146c834bb47589865ae0723f987fd"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-upgrade-patch.pw.toml"
+hash = "a46b45b7e6c6ff40dbde405b599094d122f1b7eadc8d2b5c69e1c01f67fdf5ff"
+metafile = true
+
+[[files]]
 file = "mods/mekanism.pw.toml"
 hash = "4b02850431b7d021dbdab522cfec425e516790f1c424170c1e816ddea0559e13"
 metafile = true
@@ -5268,10 +5302,14 @@ hash = "848993f8b1cdc52e334df604cb6293a252ec718aba76e6bcbf1ff5e5c5443050"
 metafile = true
 
 [[files]]
+file = "mods/psi-ex.pw.toml"
+hash = "b37cbac99614506fd9fc3d578c4698fe0a98980455b317e33b41eb558d7fd43a"
+metafile = true
+
+[[files]]
 file = "mods/psi.pw.toml"
 hash = "4cca9b62edb87a237375c00380338b6d8d1aa526262b3c8945632b3af54ff824"
 metafile = true
-
 
 [[files]]
 file = "mods/relics-1-21-1-0-10-7-8.pw.toml"
@@ -5408,36 +5446,3 @@ file = "mods/xnet.pw.toml"
 hash = "d144dbeb55c722eaf9096d169345fa7ae22f1c209b2326902fa52d6ad9e283ea"
 metafile = true
 
-[[files]]
-file = "README.md"
-hash = "9c089264b7a5dc9fea3328f088d28e2cafe4463b2dd414969d623760186c365b"
-
-[[files]]
-file = "mods/apotheosis-emc.pw.toml"
-hash = "386df120136e4164b573cafc211155fab5df42891d0f11414c2435c9959cb340"
-metafile = true
-
-[[files]]
-file = "mods/emc-for-artifacts.pw.toml"
-hash = "b8126ce56689a3c9589364e8e5be6db3fa5c08cc6158fa4ea8e265d6a87a36eb"
-metafile = true
-
-[[files]]
-file = "mods/emc-for-irons-spellbooks.pw.toml"
-hash = "d82c2e32d89ba24da652089dcb257858a930d64befd345e0356e095c82a7b12c"
-metafile = true
-
-[[files]]
-file = "mods/emc-for-malum.pw.toml"
-hash = "57c08dc0ba00be3f23853e14161ba4b4564d5e38bc3c61063412c4479372588b"
-metafile = true
-
-[[files]]
-file = "mods/mekanism-upgrade-patch.pw.toml"
-hash = "a46b45b7e6c6ff40dbde405b599094d122f1b7eadc8d2b5c69e1c01f67fdf5ff"
-metafile = true
-
-[[files]]
-file = "mods/psi-ex.pw.toml"
-hash = "b37cbac99614506fd9fc3d578c4698fe0a98980455b317e33b41eb558d7fd43a"
-metafile = true

@@ -1,0 +1,13 @@
+name = "AddonAPI"
+filename = "addonapi-mc1.21.1-2.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "dda1798e833ac21b06e23f18dbc96154ccc7b9f0dad4a7d30702e8bf6264eb08a3a83d04c0e12b9a3692a7d41d317611533d95915eedab0238acfba47685f63a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7364937
+project-id = 1410615
