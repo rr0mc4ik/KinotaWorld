@@ -4838,7 +4838,7 @@ hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
 file = "mods/addonapi.pw.toml"
-hash = "d62f19b52e0647a66ffd78f68817048fa77c82cba3101d39024b6d7c69967288"
+hash = "bfac457646d45fed113630fe8e8d2c7dfb767675b086652014e48e3e9d354733"
 metafile = true
 
 [[files]]
