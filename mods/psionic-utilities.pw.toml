@@ -3,10 +3,6 @@ filename = "psionicutilities-1.21-1.4.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "a8a076fb7c17812dd87aa97bf288673e0f99ceec"
-url = "https://edge.forgecdn.net/files/8358/809/psionicutilities-1.21-1.4.jar"
-
-[update.curseforge]
-file-id = 8358809
-project-id = 611991
+hash-format = "sha256"
+hash = "206b025868274882a125e566546b82114220840369cd6c4fc60d2750d64774ed"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/v1.0.0/psionicutilities-1.21-1.4.jar"
