@@ -5128,6 +5128,11 @@ hash = "e1be3f4bda3d9b15ca4c962030ce44cb1e390cf0ad8d6bcfa7125af6b8ee699e"
 metafile = true
 
 [[files]]
+file = "mods/lithium.pw.toml"
+hash = "12a41144067c31e559a4c0ab1aa4f0c9072eb32000978f6b33a756976909b286"
+metafile = true
+
+[[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "75b9fb26ec95ebbcc42b79d03365645f4a6de1e229d1b00b7b79501906cbd3bb"
 metafile = true
