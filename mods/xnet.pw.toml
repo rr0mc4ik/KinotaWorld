@@ -1,6 +1,6 @@
 name = "XNet"
 filename = "xnet-1.21-7.0.9.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

@@ -1,6 +1,6 @@
 name = "Botania Backpack Upgrades Revived"
 filename = "BotaniaBackpackUpgrades-1.21.1-1.0.3-NeoForge.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

@@ -1,6 +1,6 @@
 name = "Spectrum"
 filename = "spectrum-1.12.9-1.21.1-neo.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

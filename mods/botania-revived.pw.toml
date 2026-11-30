@@ -1,6 +1,6 @@
 name = "Botania Revived"
 filename = "Botania-Revived-1.21.1-2.0.4-NeoForge.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

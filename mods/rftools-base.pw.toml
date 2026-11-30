@@ -1,6 +1,6 @@
 name = "RFTools Base"
 filename = "rftoolsbase-1.21-6.0.13.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

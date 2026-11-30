@@ -1,6 +1,6 @@
 name = "Thaumaturge Tinkerer: Port of Thaumic Tinkerer"
 filename = "thaumaturge-tinkerer-2.7-1.21.1.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

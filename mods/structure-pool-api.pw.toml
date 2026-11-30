@@ -1,6 +1,6 @@
 name = "Structure Pool API"
 filename = "structure_pool_api-neoforge-1.2.1+1.21.1.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha512"

@@ -1,6 +1,6 @@
 name = "More Relics"
 filename = "morerelics-1.8.0-1.21.1.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

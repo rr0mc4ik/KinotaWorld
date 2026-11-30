@@ -1,6 +1,6 @@
 name = "Psi"
 filename = "Psi-neoforge-1.21.1-110.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

@@ -1,6 +1,6 @@
 name = "Thaumic Aeronautics"
 filename = "thaumic_aeronautics-1.21.1-1.0.3.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

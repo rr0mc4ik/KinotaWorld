@@ -1,6 +1,6 @@
 name = "Pollution of the Realms"
 filename = "AdPother-1.21.1-9.1.16.0-NeoForge-build.1480.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

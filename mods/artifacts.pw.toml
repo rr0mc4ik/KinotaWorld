@@ -1,6 +1,6 @@
 name = "Artifacts"
 filename = "artifacts-neoforge-13.2.5.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

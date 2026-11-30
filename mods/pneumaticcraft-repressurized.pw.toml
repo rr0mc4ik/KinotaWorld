@@ -1,6 +1,6 @@
 name = "PneumaticCraft: Repressurized"
 filename = "pneumaticcraft-repressurized-8.2.24-mc1.21.1.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

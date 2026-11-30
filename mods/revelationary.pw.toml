@@ -1,6 +1,6 @@
 name = "Revelationary"
 filename = "revelationary-neoforge-1.5.2+1.21.1.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

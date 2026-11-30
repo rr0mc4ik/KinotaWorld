@@ -1,6 +1,6 @@
 name = "Create: Chromeware"
 filename = "chromeware-1.3.0.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

@@ -1,6 +1,6 @@
 name = "McJtyLib"
 filename = "mcjtylib-1.21-9.0.23.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

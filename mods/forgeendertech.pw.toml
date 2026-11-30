@@ -1,6 +1,6 @@
 name = "ForgeEndertech"
 filename = "ForgeEndertech-1.21.1-12.1.6.0-NeoForge-build.1480.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

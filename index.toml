@@ -4889,7 +4889,7 @@ metafile = true
 
 [[files]]
 file = "mods/artifacts.pw.toml"
-hash = "a770e8148d3cec0a99d0eabb70e3f9f1d43cd0c69d3caad6b779bcaccb4416fd"
+hash = "19e7847d6456e01fb29fd7da7726c4a10f4b9e939440409341defb0985d3ea3e"
 metafile = true
 
 [[files]]
@@ -4904,12 +4904,12 @@ metafile = true
 
 [[files]]
 file = "mods/botania-backpack-upgrades-revived.pw.toml"
-hash = "aeec966f9a6be3195862b61b703b6afa3a75a5d24c575b2c0efdfdc33f84d50c"
+hash = "056042f136513f49a3d03a42317d1027d246f177b17fa0fbf5a8899ab9b0a593"
 metafile = true
 
 [[files]]
 file = "mods/botania-revived.pw.toml"
-hash = "4f9c5e5c775272d4535893a5023cd6f7327fb430684c1a32d6fe9cc374fb360f"
+hash = "2b56a617817006ff62a397d0fb3ed120eaebc01657ddf6dcfbbe0ee2e5a949b0"
 metafile = true
 
 [[files]]
@@ -4969,17 +4969,17 @@ metafile = true
 
 [[files]]
 file = "mods/cyberpunk2077-mod.pw.toml"
-hash = "b7b68ca46748a0901ba1cb8d82d58b8d166e17368b2b9503462447b226128983"
+hash = "bb4c9a55133a5da8cd005716971b6c312c95fdb58d7b287e03d343e86ebda5e2"
 metafile = true
 
 [[files]]
 file = "mods/dimensionaldoors.pw.toml"
-hash = "69654477cc69a19a8c028cd1ad567110bb6897e498826e1e5099b736e633b1d7"
+hash = "e2621cad201d0fed20651fe13f57015513448ea48c6cfef433d8c76a8072b8e6"
 metafile = true
 
 [[files]]
 file = "mods/emc-for-spectrum.pw.toml"
-hash = "53a9ac8153c8f334176732c9d4c1e8eb4ea7f52d58a78eef0a45e8f96f5cc4e7"
+hash = "67901a4f8b4e9e98aec70b2f0af1aa6bf5ea83df2f27e0e3f5de23c4a57df557"
 metafile = true
 
 [[files]]
@@ -5004,7 +5004,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgeendertech.pw.toml"
-hash = "1462cf4dbdcaa10be6ecad7a9cdb9f9772f1cd2ea7bb56c62b79d848ba8397df"
+hash = "7d97ebc6229b5baaf965903e996795496586797f471bb616f6cf0fca81d2266d"
 metafile = true
 
 [[files]]
@@ -5129,7 +5129,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "ea97e1437de9853e398e4708a93248eeb3af0a10e16db6b3f5d024f0e0acf44c"
+hash = "75b9fb26ec95ebbcc42b79d03365645f4a6de1e229d1b00b7b79501906cbd3bb"
 metafile = true
 
 [[files]]
@@ -5149,7 +5149,7 @@ metafile = true
 
 [[files]]
 file = "mods/mcjtylib.pw.toml"
-hash = "7055b0b0e7fe18cf9402b37ce784dd34cdd4ef4ed1070d2de4206b94a2eae840"
+hash = "6e8d1bbcf1beee0b20f900ea6f8de2820a01a52d1b677e13a71a8aa0d3c0a44a"
 metafile = true
 
 [[files]]
@@ -5194,7 +5194,7 @@ metafile = true
 
 [[files]]
 file = "mods/more-relics.pw.toml"
-hash = "bf2f2f7ee058b0669405fed6b492610fb1e828e122b1256b0c4535ef50f3c357"
+hash = "f39989a5ca2c6982d1917be05dea91e5b810eaafa42644f41eea2a4a7629b99d"
 metafile = true
 
 [[files]]
@@ -5239,17 +5239,17 @@ metafile = true
 
 [[files]]
 file = "mods/pneumaticcraft-repressurized.pw.toml"
-hash = "173c362388947e6ee801f3eb12c60ee32d3a8ddf8832fcc0d3c011bb5b018881"
+hash = "e83ee28aecdc1d8e83b9be8f133f3c5dfe2175157feae439b5da0aad4eb98546"
 metafile = true
 
 [[files]]
 file = "mods/pollution-of-create.pw.toml"
-hash = "a61bee17d4d9e8b895b927eb5f7e28d442165ef5e08ff0146e4b87ad7c93961a"
+hash = "b8fb750b1ab673cd1551026a6039585b1a1fc85bdbc947650c7747e6db2801de"
 metafile = true
 
 [[files]]
 file = "mods/pollution-of-the-realms.pw.toml"
-hash = "1bb197a3731dc2bdb13af42fd2c74c329c42ca98aa52e52e911ef0a1be8da49f"
+hash = "6e8936fab22cf744b1d588889cb2d46b5bc205877dd5ac60c2884696bd6493cf"
 metafile = true
 
 [[files]]
@@ -5264,7 +5264,7 @@ metafile = true
 
 [[files]]
 file = "mods/psi.pw.toml"
-hash = "5db0eaf2e45d5318d198fd5e70b7eacd75899e640e6d921719cd83b4b3f2bd58"
+hash = "69c4a537f81d7c2df99355b95f02bc101264bef5a54a779a955610ea105f7edb"
 metafile = true
 
 [[files]]
@@ -5279,12 +5279,12 @@ metafile = true
 
 [[files]]
 file = "mods/revelationary.pw.toml"
-hash = "bae158293fe5430cebf7bc031be2a7ce89dc9aae38848352522fee2d50fe0eaf"
+hash = "9c1ab8b7893eb03aea62c422b667822e2aff281a84f0726d87b9d692cafa26ba"
 metafile = true
 
 [[files]]
 file = "mods/rftools-base.pw.toml"
-hash = "2b75476d56b3f13ad27d344de231247d8af644b2b380f6c9cfc2d2b9d5f3ba2d"
+hash = "339f4abbc17389502131338e87b3f9d9bddfb56599e67b3e0685758633cb648b"
 metafile = true
 
 [[files]]
@@ -5304,7 +5304,7 @@ metafile = true
 
 [[files]]
 file = "mods/rimulib.pw.toml"
-hash = "b77fb945d075ec53db77b831584832dccf7c38d0177d79a85333a354b0793951"
+hash = "0fbfbcd7e10133edef28dd7f7dd2d5ca20d9277481256677cf7a5cbcd6efa0da"
 metafile = true
 
 [[files]]
@@ -5314,7 +5314,7 @@ metafile = true
 
 [[files]]
 file = "mods/shatterbyte-lib.pw.toml"
-hash = "68bcee8f375b5e78fbddc27f33b110dc8b92f491968e0fa61f347404881ce4ea"
+hash = "68c5c54a4eb0f3064a28383d99f41ecdc34b4bb88b80fb1d15a5e8acf572268c"
 metafile = true
 
 [[files]]
@@ -5324,12 +5324,12 @@ metafile = true
 
 [[files]]
 file = "mods/smartbrainlib.pw.toml"
-hash = "f933e8431996dd988fee466211ad301c4bf219ee4b322610a09277e75c1eeba0"
+hash = "5b81dc467cdef02cb95610d3f9dde423ed694cac3b7b2f0323ee080074fdfb15"
 metafile = true
 
 [[files]]
 file = "mods/smokeleaf-industry.pw.toml"
-hash = "4945acabcb1aeb85b455fd1178f58c396c24107fd343475eaeaa69ea3e62ef85"
+hash = "7239b9a2ac3aacf1eceefd65477b6735b953955bcb1adf7b2ca763956a85877d"
 metafile = true
 
 [[files]]
@@ -5344,42 +5344,42 @@ metafile = true
 
 [[files]]
 file = "mods/spectrum.pw.toml"
-hash = "44b5a2ce9f1fef56c0a5101ecd868f6ef7e79c197bb5b162123012687b85fe8e"
+hash = "7d17210217c68e4bdbf6d81dd1a8096064bd48a8f98aba56b46a698425772567"
 metafile = true
 
 [[files]]
 file = "mods/structure-pool-api.pw.toml"
-hash = "7ee78940295ababb06e85e896fddb4adcdc41ede0e382c9df67df7c7fb6ea6fc"
+hash = "b99df527ef84a7e44631a7c27fc6fac55ed0b2006417cd14232589b753f3b97f"
 metafile = true
 
 [[files]]
 file = "mods/thaumaturge-exploration-port-of-thaumic.pw.toml"
-hash = "91ff001545a39374be228374ae9a90352818c3eac89c3b800ae626ac0ddbb328"
+hash = "113a15e18c96a116c538f0843fea8f15a93e619e70fc70ea08c82eb449f9b0ad"
 metafile = true
 
 [[files]]
 file = "mods/thaumaturge-tinkerer-port-of-thaumic-tinkerer.pw.toml"
-hash = "61892658f679f56f7cd5f532899b595409299f9e99d5cfa8211d9952a6539e76"
+hash = "dc7c5d0c5340ebf89af29570a6edf54f8f6a62332d801044999468167d3c0764"
 metafile = true
 
 [[files]]
 file = "mods/thaumaturge.pw.toml"
-hash = "204b8bfce6510c51949285f73d2bcc8cac06b1fe028c7b394756772702a8ad79"
+hash = "32985254f90136d242eb1630487ec804d6c10b608dee4983d9281d2059342f4f"
 metafile = true
 
 [[files]]
 file = "mods/thaumic-aeronautics.pw.toml"
-hash = "8ce0c98c1d413f4b307ca561f054ad8d82ec3dc2df27f2a701bd6599907eb127"
+hash = "697ba03cbd68f7a49dc01d8c75c6586c7f51514fc8aea12cfa734a941b1c2007"
 metafile = true
 
 [[files]]
 file = "mods/the-shooting-star-demo.pw.toml"
-hash = "34c0bc7aae7494af05d85bab63bae190dc6dfbef2fe199fd5e437bfc43b27cdb"
+hash = "3b6ab63662b48d3adf82af9509145bbb94e4b85ee6f92349ea95eb22c2ebf77b"
 metafile = true
 
 [[files]]
 file = "mods/worldedit.pw.toml"
-hash = "c11cfc37710c85ce4daf29bf3b824a601c74a6f89ca66632a06a6d738128256d"
+hash = "6f8401f2e4c96cc1b8d5589301868cd92444aa570574592599e84cf576517872"
 metafile = true
 
 [[files]]
@@ -5399,7 +5399,7 @@ metafile = true
 
 [[files]]
 file = "mods/xnet.pw.toml"
-hash = "de4c7bfda965c5d680010750ca9e2bd79b4c62015e2e1d4b85177d260096442f"
+hash = "d144dbeb55c722eaf9096d169345fa7ae22f1c209b2326902fa52d6ad9e283ea"
 metafile = true
 
 [[files]]

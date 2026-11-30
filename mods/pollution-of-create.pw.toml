@@ -1,6 +1,6 @@
 name = "Pollution Of Create"
 filename = "pollutionofcreate-1.21.1-0.0.4.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"

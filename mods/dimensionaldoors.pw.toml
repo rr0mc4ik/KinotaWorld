@@ -1,6 +1,6 @@
 name = "DimensionalDoors"
 filename = "dimdoors-neoforge-1.21.1-6.2.2.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha1"
