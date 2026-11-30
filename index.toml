@@ -5269,13 +5269,13 @@ metafile = true
 
 [[files]]
 file = "mods/psi.pw.toml"
-hash = "753e8ec75e93896cb3df0ee63e27b7f22122abb49525d9e31d077191d3ebe9ce"
+hash = "4cca9b62edb87a237375c00380338b6d8d1aa526262b3c8945632b3af54ff824"
 metafile = true
 
 
 [[files]]
 file = "mods/psionic-utilities.pw.toml"
-hash = "51f2aa58f5582f630bb508262e0fb3d25d2e4e2b7c970f3b35024893a1d5d8cd"
+hash = "e5b2808b795890a212efa907a928ae5627b87cbc5ceeb5390b4e94bded60569c"
 metafile = true
 
 
@@ -5420,25 +5420,25 @@ hash = "9c089264b7a5dc9fea3328f088d28e2cafe4463b2dd414969d623760186c365b"
 
 [[files]]
 file = "mods/apotheosis-emc.pw.toml"
-hash = "9a215b5d2b5ee37120555949a785cb2bc2834199f4b5ea34cf7a2c1bc677183e"
+hash = "386df120136e4164b573cafc211155fab5df42891d0f11414c2435c9959cb340"
 metafile = true
 
 [[files]]
 file = "mods/emc-for-artifacts.pw.toml"
-hash = "a8b19acb1dc70eab71a744c69e0907859be58541a24348e24390b53e054dac23"
+hash = "b8126ce56689a3c9589364e8e5be6db3fa5c08cc6158fa4ea8e265d6a87a36eb"
 metafile = true
 
 [[files]]
 file = "mods/emc-for-irons-spellbooks.pw.toml"
-hash = "b1f76decba03e365745d4300669b53429158a9562ba6c17f63896151568a1290"
+hash = "d82c2e32d89ba24da652089dcb257858a930d64befd345e0356e095c82a7b12c"
 metafile = true
 
 [[files]]
 file = "mods/emc-for-malum.pw.toml"
-hash = "25304b93f7a7abb1794a647076b3e2471cf4fa8d6bc78f0072cb0466ebb6f1e8"
+hash = "57c08dc0ba00be3f23853e14161ba4b4564d5e38bc3c61063412c4479372588b"
 metafile = true
 
 [[files]]
 file = "mods/mekanism-upgrade-patch.pw.toml"
-hash = "38f0aa3d12117a8c4c0437f7ae93a38553cf73bbbd7378cabcc5113c9cdf15e7"
+hash = "a46b45b7e6c6ff40dbde405b599094d122f1b7eadc8d2b5c69e1c01f67fdf5ff"
 metafile = true
