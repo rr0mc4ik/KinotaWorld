@@ -1,12 +1,12 @@
-name = "Immersive Portals for (Neo)Forge"
-filename = "immersive_portals-6.0.7-all.jar"
+name = "Immersive Portals - Sodium/Iris/DH Compat Fork"
+filename = "immersive-portals-neoforge-compat-fork-6.0.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "c4b5ce9f5b3f9030cf836adef613e073036b04bbe77f07978872165c142ec88fb8d726ba6e90afd8907b8f5e868b00e0a0efa7613f32c402fcb93ed082a0f828"
-url = "https://cdn.modrinth.com/data/zf4Szzx2/versions/HbBv6YVB/immersive_portals-6.0.7-all.jar"
+hash = "a1e4d26d5b21e0e74d3edc4d228cb71574d3bd6b448cf24b76ba5f506cc66077d1da6fd42696c12e9d5cb5fbbd6c2722aa3cfd94d97e05d078b5c34574c91392"
+url = "https://edge.forgecdn.net/files/8441/189/immersive-portals-neoforge-compat-fork-6.0.7.jar"
 
-[update.modrinth]
-mod-id = "zf4Szzx2"
-version = "HbBv6YVB"
+[update.curseforge]
+file-id = 8441189
+project-id = 1611989

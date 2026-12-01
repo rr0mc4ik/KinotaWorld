@@ -4258,7 +4258,7 @@ hash = "88ce738fa859b4c107c8649ad6d4708986bd2b3b9f9605ee66fe722ac955aef9"
 
 [[files]]
 file = "config/immersive_portals.json"
-hash = "c63e6205bc33b0645f92241e85faba8fdc842340e10c41e4e6be4a80611fa5be"
+hash = "275268aac0672c9e9df7d62bacd6cfe521c9271f6cc01e2a76b140d553623fe3"
 
 [[files]]
 file = "config/immersiveengineering-client.toml"
@@ -5113,7 +5113,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-portals-neoforge.pw.toml"
-hash = "bca03284717ba1de03e8213820413bc66f7b2c3c6ce2b6b164973aa730c36d26"
+hash = "44c4f73b7a7e7145a325527b3afa955a9d9673786b0d4efd91a4d3ae7946e6cf"
 metafile = true
 
 [[files]]
