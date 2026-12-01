@@ -1,0 +1,8 @@
+name = "ars_elemental-1.21.1-0.7.11.3"
+filename = "ars_elemental-1.21.1-0.7.11.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "f2cae385ccf7f84b321537dad00c41d8c4a461b66ec240fa9c1b72c18f1adc7d"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/ars_elemental-1.21.1-0.7.11.3.jar"

@@ -5471,3 +5471,28 @@ file = "mods/xnet.pw.toml"
 hash = "d144dbeb55c722eaf9096d169345fa7ae22f1c209b2326902fa52d6ad9e283ea"
 metafile = true
 
+
+[[files]]
+file = "mods/ars-elemental-1-21-1-0-7-11-3.pw.toml"
+hash = "f08cc79a69a6988b603c67957e32b0d301b4e43179314cbdae68050cb722b8b7"
+metafile = true
+
+[[files]]
+file = "mods/ars-zero-1-21-1-2-0-2.pw.toml"
+hash = "0149c8e5274b67b724e84aa389e753282d0b208b3c9a779d1e341db5625c86ef"
+metafile = true
+
+[[files]]
+file = "mods/ec-ars-plugin-1-21-1-1-0-5.pw.toml"
+hash = "65a8b38865482f163cf14ecdf5c3309fe349498faf0310184bdd93d37581ac19"
+metafile = true
+
+[[files]]
+file = "mods/expanded-combat-1-21-1-3-3-12.pw.toml"
+hash = "2d5427559565da4202f42f45a27d77dc71fc5ec49a7828ec4c7583151791b73a"
+metafile = true
+
+[[files]]
+file = "mods/terrablender-neoforge-1-21-1-4-1-0-8.pw.toml"
+hash = "5ebcc42ac5059abf8b3ee667407f8b2edd4e93ac0dc2301905c9e0c5733eaab5"
+metafile = true

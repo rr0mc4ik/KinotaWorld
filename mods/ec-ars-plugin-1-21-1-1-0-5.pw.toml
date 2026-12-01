@@ -1,0 +1,8 @@
+name = "ec_ars_plugin-1.21.1-1.0.5"
+filename = "ec_ars_plugin-1.21.1-1.0.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "2dfbfbc1542f79851a2001c0e6b2d9fcec11910e840da9cc29a87502c81c7002"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/ec_ars_plugin-1.21.1-1.0.5.jar"

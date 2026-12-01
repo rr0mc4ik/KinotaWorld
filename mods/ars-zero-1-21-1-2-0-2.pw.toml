@@ -1,0 +1,8 @@
+name = "ars_zero-1.21.1-2.0.2"
+filename = "ars_zero-1.21.1-2.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "4682b08eb150672666d82370baa8c64a9e543989b5af6f5c164834e02fcf741c"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/ars_zero-1.21.1-2.0.2.jar"

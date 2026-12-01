@@ -1,0 +1,8 @@
+name = "TerraBlender-neoforge-1.21.1-4.1.0.8"
+filename = "TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha256"
+hash = "0c49b5ef447a7f09100e9a210888a7347fbda0aa75322063991f6063b25fe3f9"
+url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/files-v1/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
