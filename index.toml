@@ -4258,7 +4258,7 @@ hash = "88ce738fa859b4c107c8649ad6d4708986bd2b3b9f9605ee66fe722ac955aef9"
 
 [[files]]
 file = "config/immersive_portals.json"
-hash = "275268aac0672c9e9df7d62bacd6cfe521c9271f6cc01e2a76b140d553623fe3"
+hash = "c63e6205bc33b0645f92241e85faba8fdc842340e10c41e4e6be4a80611fa5be"
 
 [[files]]
 file = "config/immersiveengineering-client.toml"
