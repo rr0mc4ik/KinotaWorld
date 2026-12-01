@@ -4,9 +4,5 @@ side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "$hash"
+hash = "0731a6885082eca9459bf25251fa752dfd436cac84d995df314e6e1188933b739c03c734631daa9936f81d54b23d5a7565c477801dfef01b93e0def0ea41588c"
 url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/v1.0.0/immersive-chromeware-1.0.6.2.jar"
-
-[update.modrinth]
-mod-id = "immersive-chromeware"
-version = "1.0.6.2"

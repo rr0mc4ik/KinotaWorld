@@ -1,12 +1,12 @@
 name = "KinotaWorld"
 author = "rr0mc4ik"
-version = "1.0.1"
+version = "1.1.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "7e3969efe2d714068130ac6f162e8e1728a153c9008bcec19ea66aa05620cdbf"
+hash = "380aabea250bbf08e2841173591b039cb33baf2beba58db615b49b8d990f9f6a"
 
 [versions]
 minecraft = "1.21.1"

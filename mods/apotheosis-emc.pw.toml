@@ -1,6 +1,6 @@
 name = "EMC for Apotheosis"
 filename = "apotheosis_emc-0.1.0+neoforge-1.21.1.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha512"

@@ -22,6 +22,14 @@
 - `config/`, `defaultconfigs/`, `kubejs/`, `resourcepacks/`, `shaderpacks/`, `patchouli_books/`
 - `pack.toml`, `index.toml` — индекс packwiz
 
+## Оптимизация и стабильность (v1.1.0)
+
+Моды не удалялись — только добавлены оптимизаторы и исправлены метаданные.
+
+- **Производительность:** FerriteCore, ModernFix, EntityCulling, ImmediatelyFast, BadOptimizations, Noisium, Clumps, Dynamic FPS (в дополнение к уже бывшим Sodium и Lithium)
+- **Стабильность:** Neruina (перехват падений тикающих сущностей) и его зависимость Configurable
+- **Исправлено:** `Immersive Chromeware` и `Psionic Utilities` отсутствовали в `index.toml` (не устанавливались) — добавлены; у `Immersive Chromeware` был плейсхолдер `hash = "$hash"` — проставлен реальный SHA-512; четыре EMC-аддона были `side = "server"` и не попадали на клиент — теперь `both` (как у `emc-for-spectrum`).
+
 ## Обновление сборки (для автора)
 
 - Добавить мод: `packwiz modrinth add <slug>` / `packwiz curseforge add <project>` / `packwiz url add ...`
@@ -29,4 +37,6 @@
 - Закоммитить и запушить `pack.toml`, `index.toml`, `.pw.toml`/файлы.
 - Для ручного канала: обновить `KinotaWorld-manual.zip` в GitHub Release.
 
-> Примечание: 8 jar без метаданных хостятся как ассеты релиза `files-v1`.
+> Примечание: часть jar без метаданных Modrinth/CurseForge хостится как ассеты релизов `files-v1` и `v1.0.0`.
+
+> Важно (Windows): хеши в `index.toml` считаются от содержимого в Git (LF). При `core.autocrlf=true` `packwiz refresh` может посчитать их с CRLF и сломать установку — пересоздавай индекс с LF-переводами строк.

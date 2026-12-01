@@ -1,6 +1,6 @@
 name = "EMC for Artifacts"
 filename = "emc-for-artifacts-0.1.0+neoforge-1.21.1.jar"
-side = "server"
+side = "both"
 
 [download]
 hash-format = "sha512"
