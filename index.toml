@@ -4118,11 +4118,11 @@ hash = "0062c98b4f4fa17133f6d3ab2b29d4cd32c1a67e3b21a57559372c71e3cb9d92"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch00_awakening.snbt"
-hash = "19b432b09122017cc10f1ea5a1b302627c31d37bab9d5729dbf8f54006dbb6d9"
+hash = "63a0944f23fc7b4884cbed1d5da9af6180680693957156a29470ee303833c8ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch01_weaves.snbt"
-hash = "6cd32774bedc79cd42b3f9244eda2738892d068f6e14b237b6a257627302bc70"
+hash = "9e8a83523d2d91747103bbea44f2baf1317c7c6fa439f15870070c4febffec06"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ch02_depths.snbt"
@@ -4154,19 +4154,19 @@ hash = "3a27f1c5716429dbfce7f1cd3f30f0cb09d54620c532953913c21be477cc49a6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
-hash = "f0dfdd7544ca77c142d1156af6c69bd6dcbfe76ee7da95f476ee090ebb0133d9"
+hash = "02bbdd92d32202e815e31633ccc375eefd992f42f447f20a5db25a341093ca6b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
-hash = "32edaabb382a5828299babe66fd77dc8d2d19861581fcd83d571a3affe031f2d"
+hash = "6c71c705628152323339f0bce0055586ff11b67c66ae8f4c9dda59a1926fb578"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ch00_awakening.snbt"
-hash = "80065d214f7a99cfc7c012c06a5332d8f33d7d7e46a287b476fb7ef095836096"
+hash = "ff12441ff9eaf0f63601179196eb742bfcf1ed599a41632c9602d33356513e60"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ch01_weaves.snbt"
-hash = "a367bc893cb031f604780593274164d402cb8f67d57d0820937bfd7397dae042"
+hash = "669b8ace04ddab58344451722db2a274bcab58dbeaf13ef9c90b00f26c9b4650"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ch02_depths.snbt"

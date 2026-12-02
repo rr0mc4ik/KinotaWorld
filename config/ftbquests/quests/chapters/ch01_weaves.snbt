@@ -4,7 +4,7 @@
 	filename: "ch01_weaves"
 	group: "2000000000000001"
 	icon: {
-		id: "ars_nouveau:novice_spell_book"
+		id: "minecraft:echo_shard"
 	}
 	id: "200000000000000C"
 	images: [ ]
@@ -16,13 +16,12 @@
 			id: "200000000000000D"
 			rewards: [{
 				id: "2000000000000043"
-				type: "xp_levels"
-				xp_levels: 2
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [{
 				id: "2000000000000044"
-				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 0.0d
@@ -32,12 +31,13 @@
 			id: "200000000000000E"
 			rewards: [{
 				id: "2000000000000045"
-				type: "xp_levels"
-				xp_levels: 2
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [{
+				count: 4L
 				id: "2000000000000046"
-				item: { count: 1, id: "botania:mana_pool" }
+				item: { count: 1, id: "kubejs:fabric_shard" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -53,7 +53,7 @@
 			}]
 			tasks: [{
 				id: "2000000000000048"
-				item: { count: 1, id: "hexcasting:charged_amethyst" }
+				item: { count: 1, id: "kubejs:monolith_core" }
 				type: "item"
 			}]
 			x: 4.0d
@@ -68,19 +68,15 @@
 				xp: 20
 			}]
 			tasks: [{
-				count: 16L
 				id: "200000000000004A"
-				item: { count: 1, id: "create:andesite_alloy" }
+				item: { count: 1, id: "kubejs:silencer" }
 				type: "item"
 			}]
 			x: 0.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [
-				"200000000000000F"
-				"2000000000000010"
-			]
+			dependencies: ["200000000000000F"]
 			id: "2000000000000011"
 			rewards: [{
 				id: "200000000000004B"
@@ -93,8 +89,8 @@
 				id: "200000000000004C"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: 2.0d
+			x: 6.0d
+			y: 0.0d
 		}
 	]
 }

@@ -4,7 +4,7 @@
 	filename: "ch00_awakening"
 	group: "2000000000000001"
 	icon: {
-		id: "projecte:transmutation_table"
+		id: "minecraft:amethyst_shard"
 	}
 	id: "2000000000000004"
 	images: [ ]
@@ -53,10 +53,8 @@
 				xp: 10
 			}]
 			tasks: [{
-				count: 8L
 				id: "200000000000003A"
-				item: { count: 1, id: "minecraft:iron_ingot" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 4.0d
 			y: 0.0d
@@ -67,13 +65,11 @@
 			rewards: [{
 				id: "200000000000003B"
 				type: "xp_levels"
-				xp_levels: 2
+				xp_levels: 1
 			}]
-			shape: "gear"
-			size: 2.0d
 			tasks: [{
 				id: "200000000000003C"
-				item: { count: 1, id: "projecte:philosophers_stone" }
+				item: { count: 1, id: "kubejs:tuning_fork" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -81,50 +77,52 @@
 		}
 		{
 			dependencies: ["2000000000000008"]
+			id: "200000000000000A"
+			rewards: [{
+				id: "200000000000003F"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				count: 1L
+				id: "200000000000003E"
+				item: { count: 1, id: "kubejs:fabric_shard" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2000000000000008"]
+			id: "200000000000000B"
+			rewards: [{
+				id: "2000000000000041"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "2000000000000042"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["200000000000000A"]
 			id: "2000000000000009"
 			rewards: [{
 				id: "200000000000003D"
 				type: "xp_levels"
 				xp_levels: 2
 			}]
-			tasks: [{
-				id: "200000000000003E"
-				item: { count: 1, id: "projecte:transmutation_table" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2000000000000009"]
-			id: "200000000000000A"
-			rewards: [{
-				id: "200000000000003F"
-				type: "xp_levels"
-				xp_levels: 2
-			}]
+			shape: "gear"
+			size: 2.0d
 			tasks: [{
 				id: "2000000000000040"
-				item: { count: 1, id: "projecte:klein_star_ein" }
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 10.0d
 			y: 0.0d
-		}
-		{
-			dependencies: ["2000000000000009"]
-			id: "200000000000000B"
-			rewards: [{
-				id: "2000000000000041"
-				type: "xp_levels"
-				xp_levels: 1
-			}]
-			tasks: [{
-				id: "2000000000000042"
-				type: "checkmark"
-			}]
-			x: 8.0d
-			y: 2.0d
 		}
 	]
 }
