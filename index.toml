@@ -5576,3 +5576,7 @@ hash = "ff90c547129bf22d91eec79d1d63dc8daf95e2a824b5db38a68ec34b4715ef5d"
 [[files]]
 file = "kubejs/assets/kubejs/lang/ru_ru.json"
 hash = "d14a5812be94bd5018a05b64d728c6229dc1361f322bb50f620138d391d69e06"
+
+[[files]]
+file = "STORY.md"
+hash = "d9781246352353a809ac311e351dfadc7831bf3cb7bb382812b45c85d8646a97"
