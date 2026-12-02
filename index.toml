@@ -5590,12 +5590,12 @@ hash = "a45afda4fa0e4221e37dd91dc0c651e3da482403705e7e4ce7d6c08c2c06c2a4"
 
 [[files]]
 file = "config/fancymenu/assets/kinotaworld/background.png"
-hash = "72a2ebd5a546e32553d31f0478bfa3c47690068adcbbd14d33edef9e04e1f745"
+hash = "8acc58d3a260e539b739eb2c1c6f8902b57905817fff09ec36942d0b0ab46a05"
 
 [[files]]
 file = "config/fancymenu/assets/kinotaworld/button.png"
-hash = "f7b54b5ec5f90e8701331a6eb009c3a9c084aa1b44a632c3e0ab69e99578c630"
+hash = "b762438fd0c6d7f4ff4fff4a8ae9581b5dc16ce6d6c70b2ee96772c3df9f0b23"
 
 [[files]]
 file = "config/fancymenu/assets/kinotaworld/button_hover.png"
-hash = "8b1473cc7702ed994850b412c003616a3becaa8f8f942bbebdbecf37a5c4a201"
+hash = "600bc3c325e92c397b6605c8b7c70237f762adac645f0d6e6387ccb79af23898"
