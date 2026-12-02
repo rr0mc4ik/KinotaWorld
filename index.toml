@@ -5578,7 +5578,7 @@ hash = "10f8423e3c448650e45a45c14a2a2cf7613bdd4d92c103de4e24f8906ad6188f"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
+hash = "31eafb10e6e9111354676b90eaa3bc536fcd1d52cf01638b4074041eb265df94"
 
 [[files]]
 file = "config/fancymenu/profile.json"
@@ -5590,7 +5590,7 @@ hash = "a45afda4fa0e4221e37dd91dc0c651e3da482403705e7e4ce7d6c08c2c06c2a4"
 
 [[files]]
 file = "config/fancymenu/assets/kinotaworld/background.png"
-hash = "8acc58d3a260e539b739eb2c1c6f8902b57905817fff09ec36942d0b0ab46a05"
+hash = "fd1b625e711f484fea9b12ae4e41d4b36b40378f67745105cf5ea4c82ab6e8e4"
 
 [[files]]
 file = "config/fancymenu/assets/kinotaworld/button.png"
@@ -5599,3 +5599,11 @@ hash = "b762438fd0c6d7f4ff4fff4a8ae9581b5dc16ce6d6c70b2ee96772c3df9f0b23"
 [[files]]
 file = "config/fancymenu/assets/kinotaworld/button_hover.png"
 hash = "600bc3c325e92c397b6605c8b7c70237f762adac645f0d6e6387ccb79af23898"
+
+[[files]]
+file = "config/fancymenu/assets/kinotaworld/background_plain.png"
+hash = "3c52c64270afb0b226b5eb7a488924b435676eeeef8fa56133c34c86629f8b68"
+
+[[files]]
+file = "config/fancymenu/customization/mod_list_screen.txt"
+hash = "fc093f32cddd57e5e4cb76b4cf13115eac59c45dfbc732f62cf9b9ff642016c5"
