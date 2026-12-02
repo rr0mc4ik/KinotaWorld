@@ -1,5 +1,0 @@
-##[tutorial]
-
-B:show_welcome_screen = 'false';
-
-B:modpack_mode = 'true';

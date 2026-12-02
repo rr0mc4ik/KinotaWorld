@@ -1,7 +1,0 @@
-type = customizablemenus
-
-net.minecraft.client.gui.screens.TitleScreen {
-}
-
-net.neoforged.neoforge.client.gui.ModListScreen {
-}
