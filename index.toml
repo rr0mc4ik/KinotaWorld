@@ -5559,7 +5559,7 @@ metafile = true
 
 [[files]]
 file = "kubejs/startup_scripts/kinotaworld_items.js"
-hash = "935465ba209e1908175c3299d89f959fc5ce2275a257a3936fd9b2f0ba0e9da3"
+hash = "cb0b923ff4048329a117828bb0e960587c2b349aeb40e2e779c13b4114fe5ba2"
 
 [[files]]
 file = "kubejs/server_scripts/kinotaworld_recipes.js"
