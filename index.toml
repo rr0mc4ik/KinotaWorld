@@ -5556,3 +5556,46 @@ metafile = true
 file = "mods/psionic-utilities.pw.toml"
 hash = "833b0edfda8664c336e83145d04bc8012b5c8972d9a0a52a23005369c7ed3509"
 metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "ecf021872a87b721aa5883a528c47c2db6f8b079b900117bcc7076e64325dfbe"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "d3d44062ef24eecad9b578bacad14ef000daaef232aeabdfffcfd9a26f0a001a"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "bef9b2915f5c6431b0c3995b8852d094a04119ab4d55677544697d565cd0f03b"
+metafile = true
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "10f8423e3c448650e45a45c14a2a2cf7613bdd4d92c103de4e24f8906ad6188f"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "4c68ab99c906dd487952f61bf33c0635039a8bbff3f02099e3cd8272fe51b4aa"
+
+[[files]]
+file = "config/fancymenu/profile.json"
+hash = "6ebaf821d57fc6e73f5a39327213ae07fa33edc9dbca75948556f2d61cd077d4"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen.txt"
+hash = "a45afda4fa0e4221e37dd91dc0c651e3da482403705e7e4ce7d6c08c2c06c2a4"
+
+[[files]]
+file = "config/fancymenu/assets/kinotaworld/background.png"
+hash = "72a2ebd5a546e32553d31f0478bfa3c47690068adcbbd14d33edef9e04e1f745"
+
+[[files]]
+file = "config/fancymenu/assets/kinotaworld/button.png"
+hash = "f7b54b5ec5f90e8701331a6eb009c3a9c084aa1b44a632c3e0ab69e99578c630"
+
+[[files]]
+file = "config/fancymenu/assets/kinotaworld/button_hover.png"
+hash = "8b1473cc7702ed994850b412c003616a3becaa8f8f942bbebdbecf37a5c4a201"
