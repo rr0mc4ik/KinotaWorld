@@ -5580,3 +5580,43 @@ hash = "d14a5812be94bd5018a05b64d728c6229dc1361f322bb50f620138d391d69e06"
 [[files]]
 file = "STORY.md"
 hash = "d9781246352353a809ac311e351dfadc7831bf3cb7bb382812b45c85d8646a97"
+
+[[files]]
+file = "mods/all-the-arcanist-gear.pw.toml"
+hash = "85244c6b8149bca62bf39550628203d94433ba5f0b483f4e18117fb9db111869"
+metafile = true
+
+[[files]]
+file = "mods/ars-elemancy.pw.toml"
+hash = "6a251bfa3269d939433e68d6c6c27ee0f2b13b1a1c563ce56fd524d33d6e4ce0"
+metafile = true
+
+[[files]]
+file = "mods/astral-sorcery.pw.toml"
+hash = "2dcf4ba3a72181a88b87aae8d02faa80d33dccb2b9ff9f62c7f08e3bdee46d61"
+metafile = true
+
+[[files]]
+file = "mods/astral-sorcery-kubejs.pw.toml"
+hash = "5bfbdf18763dacca45db4b5addbdf40fb70646cdd8e3fbb486d33a129f6cba60"
+metafile = true
+
+[[files]]
+file = "mods/copycats.pw.toml"
+hash = "b16b9b0fbdc60e6ec4d29f9a032576c48f2ac200e43c3f5f34585c933f46a10d"
+metafile = true
+
+[[files]]
+file = "mods/create-connected.pw.toml"
+hash = "0301582facec8f4fb95c0436c7fbd3ebe41b6290c63128e4ddc9dd8d699fb72c"
+metafile = true
+
+[[files]]
+file = "mods/observerlib.pw.toml"
+hash = "aa9381cf942c66722cd763f0d7457fbc71f716e54f85e5d8c20e9c8663bf4b8b"
+metafile = true
+
+[[files]]
+file = "mods/pipez.pw.toml"
+hash = "785f3314aa277451fe790cfe50fe5045ca6b74d391b599aa56ca4f46ed613e1b"
+metafile = true

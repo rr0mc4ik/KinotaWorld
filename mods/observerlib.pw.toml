@@ -1,0 +1,12 @@
+name = "ObserverLib"
+filename = "observerlib-1.10.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f8b357513c22b62f0cdbe0259305620541a45fa2"
+url = "https://edge.forgecdn.net/files/8726/128/observerlib-1.10.3.jar"
+
+[update.curseforge]
+file-id = 8726128
+project-id = 316833

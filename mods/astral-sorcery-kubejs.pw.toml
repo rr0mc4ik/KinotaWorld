@@ -1,0 +1,13 @@
+name = "Astral Sorcery KubeJS Addon"
+filename = "AstralSorceryKJS-2101.1.1-NeoForge.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "c319c072ee4412fc41a830a898bc24a64837c69a9ada9e668e5c167bb413839086827b897bc3419438c44598f8d8c4c6b06bcf21f794876ed238be8c4f982c37"
+url = "https://github.com/NadienDevMC/KubeJS-Astral-Sorcery/releases/download/v2101.1.1-build.7/AstralSorceryKJS-2101.1.1-NeoForge.jar"
+
+[update.github]
+slug = "NadienDevMC/KubeJS-Astral-Sorcery"
+tag = "v2101.1.1-build.7"
+regex = '^.+(?<!-api|-dev|-dev-preshadow|-sources)\.jar$'
