@@ -1,0 +1,46 @@
+#Global multiplier applied to all PSI spell costs after the CAD efficiency formula runs.
+#1.0 = vanilla cost, 2.0 = double, 0.5 = half.
+# Default: 1.0
+# Range: 0.0 ~ 100.0
+costMultiplier = 1.0
+
+[xpConversion]
+	#When true, picking up XP orbs while PSI is not full will convert a portion of
+	#that XP into PSI instead. If PSI is full, all XP is kept normally.
+	#Be careful disabling this: it could lock new players out of Psi entirely!
+	enabled = true
+	#Fraction of each XP orb's value consumed for PSI (0.0–1.0). 0.75 = 75% taken.
+	# Default: 0.75
+	# Range: 0.0 ~ 1.0
+	ratio = 0.75
+	#PSI gained per XP point consumed.
+	# Default: 150.0
+	# Range: 1.0 ~ 100000.0
+	multiplier = 150.0
+
+[unstableCell]
+	#PSI capacity of a single unstable cell.
+	#Unstable cells are drawn before regular cells and destroyed when empty.
+	#Each cell in the player's inventory expands their effective PSI pool by this amount.
+	# Default: 5000
+	# Range: > 1
+	capacity = 5000
+
+[cellCapacities]
+	#PSI cell capacities require a restart to take effect.
+	#PSI capacity of a tier-1 cell (PSI Cell).
+	# Default: 80000
+	# Range: > 1
+	tier1 = 80000
+	#PSI capacity of a tier-2 cell (PSI-O Cell).
+	# Default: 240000
+	# Range: > 1
+	tier2 = 240000
+	#PSI capacity of a tier-3 cell (PSI-Dyne Cell).
+	# Default: 720000
+	# Range: > 1
+	tier3 = 720000
+	#PSI capacity of a tier-4 cell (PSI-Force Cell).
+	# Default: 2560000
+	# Range: > 1
+	tier4 = 2560000

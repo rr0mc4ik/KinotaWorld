@@ -35,6 +35,17 @@ ServerEvents.recipes(event => {
     W: 'minecraft:white_wool'
   })
 
+  event.shaped(Item.of('kubejs:measurer'), [
+    ' G ',
+    'RAR',
+    ' C '
+  ], {
+    G: 'minecraft:glass',
+    R: 'minecraft:redstone',
+    A: 'minecraft:amethyst_shard',
+    C: 'minecraft:copper_ingot'
+  })
+
   event.shaped(Item.of('kubejs:fabric_piercer'), [
     'DCD',
     ' S ',

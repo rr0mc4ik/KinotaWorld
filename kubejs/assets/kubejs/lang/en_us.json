@@ -3,5 +3,6 @@
   "item.kubejs.fabric_shard": "Fabric Shard",
   "item.kubejs.monolith_core": "Monolith Core",
   "item.kubejs.silencer": "Silencer",
-  "item.kubejs.fabric_piercer": "Fabric Piercer"
+  "item.kubejs.fabric_piercer": "Fabric Piercer",
+  "item.kubejs.measurer": "Noise Measurer"
 }

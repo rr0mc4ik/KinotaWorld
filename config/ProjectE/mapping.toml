@@ -155,6 +155,16 @@ logFoundExploits = true
 			#Determines whether this Recipe Type Mapper is enabled.
 			enabled = true
 
+		#Extreme Crafting Mapper.
+		[mappers.Crafting-Mapper.Extreme-Mapper]
+			#Determines whether this Recipe Type Mapper is enabled.
+			enabled = true
+
+		#Neutronium Compressor Mapper.
+		[mappers.Crafting-Mapper.Compressor-Mapper]
+			#Determines whether this Recipe Type Mapper is enabled.
+			enabled = true
+
 	#Set EMC=0 for everything in the c:raw_materials tag.
 	[mappers.Raw-Ore-Blacklist-Mapper]
 		#Determines whether this EMC Mapper is enabled.
@@ -177,6 +187,11 @@ logFoundExploits = true
 
 	#Adds back and forth conversions of objects and their Tag variant. (EMC values assigned to tags will not behave properly if this mapper is disabled)
 	[mappers.Tag-Mapper]
+		#Determines whether this EMC Mapper is enabled.
+		enabled = true
+
+	#Avaritia EMC Mapper.
+	[mappers.Avaritia-EMC-Mapper]
 		#Determines whether this EMC Mapper is enabled.
 		enabled = true
 

@@ -2,98 +2,191 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ch05_reality"
-	group: "2000000000000002"
+	group: "2000000000000003"
 	icon: {
-		components: {
-			"ftbquests:missing_item": "hexcasting:staff"
-		}
-		id: "ftbquests:missing_item"
+		id: "minecraft:totem_of_undying"
 	}
-	id: "2000000000000024"
+	id: "3000000000000189"
 	images: [ ]
-	order_index: 2
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["2000000000000023"]
-			id: "2000000000000025"
+			dependencies: ["3000000000000266"]
+			id: "3000000000000271"
 			rewards: [{
-				id: "200000000000006B"
-				type: "xp_levels"
-				xp_levels: 2
+				id: "3000000000000471"
+				type: "xp"
+				xp: 30
 			}]
 			tasks: [{
-				id: "200000000000006C"
-				item: { components: { "ftbquests:missing_item": "hexcasting:staff" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
+				id: "3000000000000371"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000000025"]
-			id: "2000000000000026"
-			rewards: [{
-				id: "200000000000006D"
-				type: "xp_levels"
-				xp_levels: 2
-			}]
+			dependencies: ["3000000000000271"]
+			id: "3000000000000272"
+			rewards: [
+				{
+					id: "3000000000000472"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "3000000000000473"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
-				id: "200000000000006E"
-				item: { count: 1, id: "hexcasting:focus" }
-				type: "item"
+				id: "3000000000000372"
+				type: "checkmark"
 			}]
 			x: 2.0d
-			y: 0.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["2000000000000026"]
-			id: "2000000000000027"
-			rewards: [{
-				id: "200000000000006F"
-				type: "xp_levels"
-				xp_levels: 2
-			}]
+			dependencies: ["3000000000000271"]
+			id: "3000000000000273"
+			rewards: [
+				{
+					id: "3000000000000474"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "3000000000000475"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
-				id: "2000000000000070"
-				item: { count: 1, id: "hexcasting:scroll" }
-				type: "item"
+				id: "3000000000000373"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000271"]
+			id: "3000000000000274"
+			optional: true
+			rewards: [{
+				id: "3000000000000476"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "3000000000000374"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000271"]
+			id: "3000000000000275"
+			rewards: [
+				{
+					id: "3000000000000477"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "3000000000000478"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "3000000000000375"
+				type: "checkmark"
 			}]
 			x: 4.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000000027"]
-			id: "2000000000000028"
+			dependencies: ["3000000000000271"]
+			id: "3000000000000276"
+			optional: true
 			rewards: [{
-				id: "2000000000000071"
-				type: "xp_levels"
-				xp_levels: 3
-			}]
-			tasks: [{
-				id: "2000000000000072"
-				item: { count: 1, id: "dimdoors:rift_pearl" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2000000000000028"]
-			id: "2000000000000029"
-			rewards: [{
-				id: "2000000000000073"
-				type: "xp_levels"
-				xp_levels: 3
+				id: "3000000000000479"
+				type: "xp"
+				xp: 30
 			}]
 			shape: "gear"
-			size: 2.0d
+			size: 1.0d
 			tasks: [{
-				id: "2000000000000074"
+				id: "3000000000000376"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000272"]
+			id: "3000000000000277"
+			optional: true
+			rewards: [{
+				id: "300000000000047A"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "3000000000000377"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000273"]
+			id: "3000000000000278"
+			optional: true
+			rewards: [{
+				id: "300000000000047B"
+				type: "xp"
+				xp: 40
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "3000000000000378"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000274"]
+			id: "3000000000000279"
+			optional: true
+			rewards: [{
+				id: "300000000000047C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "3000000000000379"
 				type: "checkmark"
 			}]
 			x: 6.0d
-			y: 2.0d
+			y: 0.0d
 		}
 	]
 }

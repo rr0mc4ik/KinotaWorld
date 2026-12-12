@@ -2,25 +2,25 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ch04_logic"
-	group: "2000000000000002"
+	group: "2000000000000003"
 	icon: {
 		id: "computercraft:computer_normal"
 	}
-	id: "200000000000001E"
+	id: "300000000000018E"
 	images: [ ]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["200000000000001D"]
-			id: "200000000000001F"
+			dependencies: ["3000000000000259"]
+			id: "3000000000000292"
 			rewards: [{
-				id: "2000000000000061"
-				type: "xp_levels"
-				xp_levels: 2
+				id: "3000000000000492"
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [{
-				id: "2000000000000062"
+				id: "3000000000000392"
 				item: { count: 1, id: "computercraft:computer_normal" }
 				type: "item"
 			}]
@@ -28,68 +28,56 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["200000000000001F"]
-			id: "2000000000000020"
+			dependencies: ["3000000000000292"]
+			id: "3000000000000293"
+			optional: true
 			rewards: [{
-				id: "2000000000000063"
-				type: "xp_levels"
-				xp_levels: 2
+				id: "3000000000000493"
+				type: "xp"
+				xp: 20
 			}]
+			shape: "gear"
+			size: 1.0d
 			tasks: [{
-				id: "2000000000000064"
-				item: { count: 1, id: "computercraft:disk_drive" }
+				id: "3000000000000393"
+				item: { count: 1, id: "ae2:controller" }
 				type: "item"
 			}]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000000020"]
-			id: "2000000000000021"
+			dependencies: ["3000000000000292"]
+			id: "3000000000000294"
+			optional: true
 			rewards: [{
-				id: "2000000000000065"
-				type: "xp_levels"
-				xp_levels: 3
-			}]
-			tasks: [{
-				id: "2000000000000066"
-				item: { count: 1, id: "ae2:controller" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2000000000000021"]
-			id: "2000000000000022"
-			rewards: [{
-				id: "2000000000000067"
-				type: "xp_levels"
-				xp_levels: 2
-			}]
-			tasks: [{
-				id: "2000000000000068"
-				item: { count: 1, id: "ae2:pattern_provider" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2000000000000022"]
-			id: "2000000000000023"
-			rewards: [{
-				id: "2000000000000069"
-				type: "xp_levels"
-				xp_levels: 3
+				id: "3000000000000494"
+				type: "xp"
+				xp: 20
 			}]
 			shape: "gear"
-			size: 2.0d
+			size: 1.0d
 			tasks: [{
-				id: "200000000000006A"
+				id: "3000000000000394"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000292"]
+			id: "3000000000000295"
+			rewards: [{
+				id: "3000000000000495"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3000000000000395"
 				type: "checkmark"
 			}]
-			x: 6.0d
+			x: 2.0d
 			y: 2.0d
 		}
 	]

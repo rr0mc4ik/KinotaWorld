@@ -1,0 +1,7 @@
+[common]
+	#Determines whether the boss is immune to Psi spells.
+	bossImmuneSpell = false
+	#Set the maximum casting radius for the spell.
+	# Default: -1.0
+	# Range: -1.0 ~ 1.7976931348623157E308
+	maxCastRadius = -1.0

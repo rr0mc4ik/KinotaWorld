@@ -1,0 +1,12 @@
+name = "Create: Capsule Corp."
+filename = "capsulecorp-0.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "eda9e13af2b33b478d921043150d1b4a39c2f49cb778c9fec9e9ffe6df6c01daca94f5ec8930e8b845487690989349912d2fdd1b1052e076bdb3b6c0bbf63f65"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 8068459
+project-id = 1539282

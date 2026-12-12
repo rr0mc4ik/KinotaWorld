@@ -3,5 +3,6 @@
   "item.kubejs.fabric_shard": "Осколок Ткани",
   "item.kubejs.monolith_core": "Ядро Монолита",
   "item.kubejs.silencer": "Глушитель",
-  "item.kubejs.fabric_piercer": "Пробойник Ткани"
+  "item.kubejs.fabric_piercer": "Пробойник Ткани",
+  "item.kubejs.measurer": "Измеритель Шума"
 }

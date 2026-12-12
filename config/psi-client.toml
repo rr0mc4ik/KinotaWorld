@@ -7,3 +7,9 @@
 	pauseGameInProgrammer = true
 	#Controls whether or not the Programmer will display the coordinates as a pair of two numbers or as a letter and a number
 	changeGridCoordinatesToLetterNumber = false
+	#Controls whether Psi's shaders are used. If you're using the GLSL Shaders mod and are having graphical troubles with Psi stuff, you may want to turn this off.
+	useShaders = true
+	#The maximum scale your Psi bar can be. This prevents it from being too large on a bigger GUI scale. This is maximum amount of \"on screen pixels\" each actual pixel can take.
+	# Default: 3
+	# Range: 1 ~ 5
+	maxPsiBarScale = 3

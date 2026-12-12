@@ -1,0 +1,190 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch01_ordinary"
+	group: "2000000000000001"
+	icon: {
+		id: "minecraft:oak_log"
+	}
+	id: "3000000000000181"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3000000000000201"
+			rewards: [{
+				id: "3000000000000401"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				count: 8L
+				id: "3000000000000301"
+				item: { count: 1, id: "minecraft:oak_log" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000201"]
+			id: "3000000000000202"
+			rewards: [{
+				id: "3000000000000402"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3000000000000302"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000202"]
+			id: "3000000000000203"
+			rewards: [{
+				id: "3000000000000403"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "3000000000000303"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000203"]
+			id: "3000000000000204"
+			rewards: [{
+				id: "3000000000000404"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3000000000000304"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000203"]
+			id: "3000000000000205"
+			optional: true
+			rewards: [{
+				id: "3000000000000405"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "3000000000000305"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000204"]
+			id: "3000000000000206"
+			rewards: [{
+				id: "3000000000000406"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				count: 2L
+				id: "3000000000000306"
+				item: { count: 1, id: "minecraft:amethyst_shard" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000206"]
+			id: "3000000000000207"
+			rewards: [
+				{
+					id: "3000000000000407"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3000000000000408"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "3000000000000307"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "3000000000000208"
+			optional: true
+			rewards: [{
+				id: "3000000000000409"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "3000000000000308"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000203"]
+			id: "3000000000000209"
+			optional: true
+			rewards: [{
+				id: "300000000000040A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				count: 8L
+				id: "3000000000000309"
+				item: { count: 1, id: "minecraft:charcoal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000206"]
+			id: "300000000000020A"
+			optional: true
+			rewards: [{
+				id: "300000000000040B"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "300000000000030A"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+	]
+}

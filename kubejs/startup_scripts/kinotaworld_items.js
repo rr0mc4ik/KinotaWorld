@@ -25,6 +25,12 @@ StartupEvents.registry('item', event => {
     .tooltip('§7Глушитель Шума')
     .tooltip('§8Подавляет локальные колебания')
 
+  event.create('measurer')
+    .texture('minecraft:item/spyglass')
+    .maxStackSize(1)
+    .tooltip('§7Измеритель Шума и Натяжения')
+    .tooltip('§8Акт I · показывает состояние слоя')
+
   event.create('fabric_piercer')
     .texture('minecraft:item/trident')
     .maxStackSize(1)

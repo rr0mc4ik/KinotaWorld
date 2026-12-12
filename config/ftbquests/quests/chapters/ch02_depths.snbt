@@ -2,95 +2,77 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "ch02_depths"
-	group: "2000000000000001"
+	group: "2000000000000002"
 	icon: {
-		id: "spectrum:citrine_shard"
+		id: "minecraft:deepslate"
 	}
-	id: "2000000000000012"
+	id: "300000000000018C"
 	images: [ ]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["2000000000000011"]
-			id: "2000000000000013"
+			dependencies: ["3000000000000225"]
+			id: "300000000000028A"
 			rewards: [{
-				id: "200000000000004D"
-				type: "xp_levels"
-				xp_levels: 2
+				id: "300000000000048A"
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [{
-				dimension: "spectrum:deeper_down"
-				id: "200000000000004E"
-				type: "dimension"
+				id: "300000000000038A"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000000013"]
-			id: "2000000000000014"
+			dependencies: ["300000000000028A"]
+			id: "300000000000028B"
 			rewards: [{
-				id: "200000000000004F"
-				type: "xp_levels"
-				xp_levels: 2
+				id: "300000000000048B"
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [{
-				id: "2000000000000050"
-				item: { count: 1, id: "spectrum:topaz_shard" }
-				type: "item"
+				id: "300000000000038B"
+				type: "checkmark"
 			}]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000000014"]
-			id: "2000000000000015"
+			dependencies: ["300000000000028A"]
+			id: "300000000000028C"
+			optional: true
 			rewards: [{
-				id: "2000000000000051"
-				type: "xp_levels"
-				xp_levels: 2
+				id: "300000000000048C"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "300000000000038C"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["300000000000028B"]
+			id: "300000000000028D"
+			rewards: [{
+				id: "300000000000048D"
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [{
-				id: "2000000000000052"
-				item: { count: 1, id: "spectrum:onyx_shard" }
-				type: "item"
+				id: "300000000000038D"
+				type: "checkmark"
 			}]
 			x: 4.0d
 			y: 0.0d
-		}
-		{
-			dependencies: ["2000000000000015"]
-			id: "2000000000000016"
-			rewards: [{
-				id: "2000000000000053"
-				type: "xp_levels"
-				xp_levels: 3
-			}]
-			shape: "gear"
-			size: 2.0d
-			tasks: [{
-				id: "2000000000000054"
-				item: { components: { "ftbquests:missing_item": "dimdoors:unstable_dimensional_door" }, count: 1, id: "ftbquests:missing_item" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2000000000000016"]
-			id: "2000000000000017"
-			rewards: [{
-				id: "2000000000000055"
-				type: "xp_levels"
-				xp_levels: 3
-			}]
-			tasks: [{
-				id: "2000000000000056"
-				type: "checkmark"
-			}]
-			x: 6.0d
-			y: 2.0d
 		}
 	]
 }

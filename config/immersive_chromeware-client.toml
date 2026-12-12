@@ -1,0 +1,20 @@
+#Анимация включения Сандевистана
+[sandevistan]
+	#Удлинённая анимация включения (импульс по экрану, скрытые руки/тело/HUD).
+	#false = короткий импульс как в Create: Chromeware, ничего не скрывается.
+	sandevistanAnimation = true
+	#Длина анимации включения в тиках (в Create: Chromeware 7).
+	# Default: 13.0
+	# Range: 1.0 ~ 60.0
+	sandevistanAnimTicks = 13.0
+	#Прятать интерфейс (HUD) во время анимации.
+	sandevistanHideHud = true
+	#Прятать руки и предмет в руке во время анимации.
+	sandevistanHideHands = true
+	#Прятать тело от первого лица во время анимации.
+	sandevistanHideBody = true
+
+#Душегуб и биочип
+[soulkiller_client]
+	#Помехи на экране (в Микоши и при симптомах носителя).
+	relicScreenGlitch = true

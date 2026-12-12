@@ -4,125 +4,94 @@
 	filename: "ch00_awakening"
 	group: "2000000000000001"
 	icon: {
-		id: "minecraft:amethyst_shard"
+		id: "minecraft:bread"
 	}
-	id: "2000000000000004"
+	id: "300000000000018A"
 	images: [ ]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			id: "2000000000000005"
+			id: "3000000000000281"
 			rewards: [{
-				id: "2000000000000035"
+				id: "3000000000000481"
 				type: "xp"
-				xp: 5
+				xp: 10
 			}]
 			tasks: [{
-				count: 8L
-				id: "2000000000000036"
-				item: { count: 1, id: "minecraft:oak_log" }
-				type: "item"
+				id: "3000000000000381"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000000005"]
-			id: "2000000000000006"
+			dependencies: ["3000000000000281"]
+			id: "3000000000000282"
 			rewards: [{
-				id: "2000000000000037"
+				id: "3000000000000482"
 				type: "xp"
-				xp: 5
+				xp: 10
 			}]
 			tasks: [{
 				count: 8L
-				id: "2000000000000038"
-				item: { count: 1, id: "minecraft:coal" }
+				id: "3000000000000382"
+				item: { count: 1, id: "minecraft:wheat" }
 				type: "item"
 			}]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000000006"]
-			id: "2000000000000007"
+			dependencies: ["3000000000000281"]
+			id: "3000000000000283"
 			rewards: [{
-				id: "2000000000000039"
+				id: "3000000000000483"
 				type: "xp"
 				xp: 10
 			}]
 			tasks: [{
-				id: "200000000000003A"
-				type: "checkmark"
+				count: 8L
+				id: "3000000000000383"
+				item: { count: 1, id: "minecraft:leather" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000282"]
+			id: "3000000000000284"
+			rewards: [{
+				id: "3000000000000484"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "3000000000000384"
+				item: { count: 1, id: "minecraft:compass" }
+				type: "item"
 			}]
 			x: 4.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000000007"]
-			id: "2000000000000008"
+			dependencies: ["3000000000000281"]
+			id: "3000000000000285"
+			optional: true
 			rewards: [{
-				id: "200000000000003B"
-				type: "xp_levels"
-				xp_levels: 1
-			}]
-			tasks: [{
-				id: "200000000000003C"
-				item: { count: 1, id: "kubejs:tuning_fork" }
-				type: "item"
-			}]
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2000000000000008"]
-			id: "200000000000000A"
-			rewards: [{
-				id: "200000000000003F"
+				id: "3000000000000485"
 				type: "xp"
-				xp: 20
-			}]
-			tasks: [{
-				count: 1L
-				id: "200000000000003E"
-				item: { count: 1, id: "kubejs:fabric_shard" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2000000000000008"]
-			id: "200000000000000B"
-			rewards: [{
-				id: "2000000000000041"
-				type: "xp"
-				xp: 10
-			}]
-			tasks: [{
-				id: "2000000000000042"
-				type: "checkmark"
-			}]
-			x: 6.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["200000000000000A"]
-			id: "2000000000000009"
-			rewards: [{
-				id: "200000000000003D"
-				type: "xp_levels"
-				xp_levels: 2
+				xp: 15
 			}]
 			shape: "gear"
-			size: 2.0d
+			size: 1.0d
 			tasks: [{
-				id: "2000000000000040"
+				id: "3000000000000385"
 				type: "checkmark"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 0.0d
+			y: 2.0d
 		}
 	]
 }

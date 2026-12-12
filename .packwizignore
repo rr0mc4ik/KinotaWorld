@@ -7,3 +7,10 @@ KinotaWorld-manual.zip
 *.exe
 *.bat
 .packwizignore
+
+# machine-local / generated artefacts (never ship to clients)
+*.bak
+*.etag
+sodium-fingerprint.json
+chromeware-ignored-update.txt
+config/ars_nouveau/search_index/**

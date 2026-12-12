@@ -1,0 +1,217 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ch03_ritual"
+	group: "2000000000000002"
+	icon: {
+		id: "spectrum:resonance_shard"
+	}
+	id: "3000000000000183"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3000000000000219"]
+			id: "3000000000000221"
+			rewards: [{
+				id: "3000000000000421"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "3000000000000321"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000221"]
+			id: "3000000000000222"
+			rewards: [{
+				id: "3000000000000422"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [
+				{
+					id: "3000000000000322"
+					item: { count: 1, id: "spectrum:citrine_shard" }
+					type: "item"
+				}
+				{
+					id: "3000000000000323"
+					item: { count: 1, id: "spectrum:topaz_shard" }
+					type: "item"
+				}
+				{
+					id: "3000000000000324"
+					item: { count: 1, id: "spectrum:onyx_shard" }
+					type: "item"
+				}
+				{
+					id: "3000000000000325"
+					item: { count: 1, id: "spectrum:moonstone_shard" }
+					type: "item"
+				}
+				{
+					id: "3000000000000326"
+					item: { count: 1, id: "spectrum:resonance_shard" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000222"]
+			id: "3000000000000223"
+			rewards: [{
+				id: "3000000000000423"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "3000000000000327"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000223"]
+			id: "3000000000000224"
+			optional: true
+			rewards: [{
+				id: "3000000000000424"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [
+				{
+					dimension: "spectrum:the_conservatory"
+					id: "3000000000000328"
+					type: "dimension"
+				}
+				{
+					dimension: "spectrum:deeper_down"
+					id: "3000000000000329"
+					type: "dimension"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000223"]
+			id: "3000000000000225"
+			rewards: [{
+				id: "3000000000000425"
+				type: "xp_levels"
+				xp_levels: 1
+			}]
+			tasks: [{
+				id: "300000000000032A"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000225"]
+			id: "3000000000000226"
+			optional: true
+			rewards: [{
+				id: "3000000000000426"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "300000000000032B"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000225"]
+			id: "3000000000000227"
+			rewards: [
+				{
+					id: "3000000000000427"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3000000000000428"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "300000000000032C"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3000000000000221"]
+			id: "3000000000000228"
+			optional: true
+			rewards: [{
+				id: "3000000000000429"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "300000000000032D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000222"]
+			id: "3000000000000229"
+			rewards: [{
+				id: "300000000000042A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "300000000000032E"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000225"]
+			id: "300000000000022A"
+			optional: true
+			rewards: [{
+				id: "300000000000042B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "300000000000032F"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

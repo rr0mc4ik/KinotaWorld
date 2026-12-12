@@ -4,77 +4,105 @@
 	filename: "ch06_sky"
 	group: "2000000000000003"
 	icon: {
-		id: "immersiveengineering:hammer"
+		id: "minecraft:bell"
 	}
-	id: "200000000000002A"
+	id: "3000000000000188"
 	images: [ ]
-	order_index: 0
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["2000000000000029"]
-			id: "200000000000002B"
+			dependencies: ["3000000000000262"]
+			id: "3000000000000265"
 			rewards: [{
-				id: "2000000000000075"
-				type: "xp_levels"
-				xp_levels: 2
+				id: "3000000000000465"
+				type: "xp"
+				xp: 25
 			}]
 			tasks: [{
-				id: "2000000000000076"
-				item: { count: 1, id: "immersiveengineering:hammer" }
-				type: "item"
+				id: "3000000000000365"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["200000000000002B"]
-			id: "200000000000002C"
-			rewards: [{
-				id: "2000000000000077"
-				type: "xp_levels"
-				xp_levels: 2
-			}]
+			dependencies: ["3000000000000265"]
+			id: "3000000000000266"
+			rewards: [
+				{
+					id: "3000000000000466"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3000000000000467"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
 			tasks: [{
-				id: "2000000000000078"
-				item: { count: 1, id: "immersiveengineering:coke_oven" }
-				type: "item"
+				id: "3000000000000366"
+				type: "checkmark"
 			}]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["200000000000002C"]
-			id: "200000000000002D"
+			dependencies: ["3000000000000267"]
+			id: "3000000000000268"
+			optional: true
 			rewards: [{
-				id: "2000000000000079"
-				type: "xp_levels"
-				xp_levels: 2
+				id: "3000000000000469"
+				type: "xp"
+				xp: 25
 			}]
+			shape: "gear"
+			size: 1.0d
 			tasks: [{
-				id: "200000000000007A"
-				item: { count: 1, id: "create:mechanical_press" }
-				type: "item"
+				id: "3000000000000368"
+				type: "checkmark"
 			}]
 			x: 4.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["200000000000002D"]
-			id: "200000000000002E"
+			dependencies: ["3000000000000267"]
+			id: "3000000000000269"
+			optional: true
 			rewards: [{
-				id: "200000000000007B"
-				type: "xp_levels"
-				xp_levels: 3
+				id: "300000000000046A"
+				type: "xp"
+				xp: 25
 			}]
 			shape: "gear"
-			size: 2.0d
+			size: 1.0d
 			tasks: [{
-				id: "200000000000007C"
+				id: "3000000000000369"
 				type: "checkmark"
 			}]
 			x: 4.0d
 			y: 2.0d
+		}
+		{
+			dependencies: ["3000000000000267"]
+			id: "300000000000026A"
+			optional: true
+			rewards: [{
+				id: "300000000000046B"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.0d
+			tasks: [{
+				id: "300000000000036A"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -2.0d
 		}
 	]
 }

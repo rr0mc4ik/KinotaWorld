@@ -4,94 +4,93 @@
 	filename: "ch07_echo"
 	group: "2000000000000003"
 	icon: {
-		id: "projecte:red_matter"
+		id: "minecraft:cracked_stone_bricks"
 	}
-	id: "200000000000002F"
+	id: "3000000000000187"
 	images: [ ]
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["200000000000002E"]
-			id: "2000000000000030"
+			dependencies: ["3000000000000257"]
+			id: "3000000000000261"
 			rewards: [{
-				id: "200000000000007D"
-				type: "xp_levels"
-				xp_levels: 3
+				id: "3000000000000461"
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [{
-				id: "200000000000007E"
-				item: { count: 1, id: "projecte:red_matter" }
-				type: "item"
+				id: "3000000000000361"
+				type: "checkmark"
 			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000000030"]
-			id: "2000000000000031"
+			dependencies: ["3000000000000261"]
+			id: "3000000000000262"
 			rewards: [{
-				id: "200000000000007F"
-				type: "xp_levels"
-				xp_levels: 4
+				id: "3000000000000462"
+				type: "xp"
+				xp: 20
 			}]
 			tasks: [{
-				id: "2000000000000080"
-				item: { count: 1, id: "projectexpansion:magnum_star_ein" }
-				type: "item"
+				id: "3000000000000362"
+				type: "checkmark"
 			}]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["2000000000000031"]
-			id: "2000000000000032"
+			dependencies: ["3000000000000261"]
+			id: "3000000000000263"
+			optional: true
 			rewards: [{
-				id: "2000000000000081"
-				type: "xp_levels"
-				xp_levels: 4
-			}]
-			tasks: [{
-				id: "2000000000000082"
-				item: { count: 1, id: "projecte:condenser_mk2" }
-				type: "item"
-			}]
-			x: 4.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["2000000000000032"]
-			id: "2000000000000033"
-			rewards: [{
-				id: "2000000000000083"
-				type: "xp_levels"
-				xp_levels: 5
+				id: "3000000000000463"
+				type: "xp"
+				xp: 15
 			}]
 			shape: "gear"
-			size: 2.0d
+			size: 1.0d
 			tasks: [{
-				id: "2000000000000084"
+				id: "3000000000000363"
 				type: "checkmark"
 			}]
-			x: 4.0d
+			x: 0.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["2000000000000033"]
-			id: "2000000000000034"
+			dependencies: ["3000000000000262"]
+			id: "3000000000000264"
+			optional: true
 			rewards: [{
-				id: "2000000000000085"
-				type: "xp_levels"
-				xp_levels: 5
+				id: "3000000000000464"
+				type: "xp"
+				xp: 15
 			}]
-			shape: "hexagon"
-			size: 3.0d
+			shape: "gear"
+			size: 1.0d
 			tasks: [{
-				id: "2000000000000086"
+				id: "3000000000000364"
 				type: "checkmark"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3000000000000262"]
+			id: "3000000000000267"
+			rewards: [{
+				id: "3000000000000468"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [{
+				id: "3000000000000367"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.0d
 		}
 	]
 }

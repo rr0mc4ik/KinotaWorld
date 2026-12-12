@@ -1,0 +1,486 @@
+[
+  {
+    "enchantment": "expanded_combat:agility",
+    "weight": 3
+  },
+  {
+    "enchantment": "projectexpansion:alchemical_collection",
+    "weight": 6
+  },
+  {
+    "enchantment": "malum:animated",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:aqua_affinity",
+    "weight": 2
+  },
+  {
+    "enchantment": "malum:ascension",
+    "weight": 1
+  },
+  {
+    "enchantment": "thaumictinkerer:ascent_boost",
+    "weight": 1
+  },
+  {
+    "enchantment": "thaumictinkerer:auto_smelt",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:bane_of_arthropods",
+    "weight": 5
+  },
+  {
+    "enchantment": "spectrum:big_catch",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:blast_protection",
+    "weight": 2
+  },
+  {
+    "enchantment": "expanded_combat:blocking",
+    "weight": 2
+  },
+  {
+    "enchantment": "apothic_enchanting:boon_of_the_earth",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:breach",
+    "weight": 2
+  },
+  {
+    "enchantment": "malum:capacitor",
+    "weight": 1
+  },
+  {
+    "enchantment": "create:capacity",
+    "weight": 10
+  },
+  {
+    "enchantment": "apothic_spawners:capturing",
+    "weight": 2
+  },
+  {
+    "enchantment": "apothic_enchanting:chainsaw",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:channeling",
+    "weight": 1
+  },
+  {
+    "enchantment": "apothic_enchanting:chromatic",
+    "weight": 5
+  },
+  {
+    "enchantment": "spectrum:clovers_favor",
+    "weight": 2
+  },
+  {
+    "enchantment": "apothic_enchanting:crescendo_of_bolts",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:density",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:depth_strider",
+    "weight": 2
+  },
+  {
+    "enchantment": "thaumictinkerer:desintegrate",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:disarming",
+    "weight": 1
+  },
+  {
+    "enchantment": "thaumictinkerer:dispersed_strike",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:efficiency",
+    "weight": 10
+  },
+  {
+    "enchantment": "chromeware:electric",
+    "weight": 2
+  },
+  {
+    "enchantment": "apothic_enchanting:endless_quiver",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:exuberance",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:feather_falling",
+    "weight": 5
+  },
+  {
+    "enchantment": "thaumictinkerer:final_strike",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:fire_aspect",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:fire_protection",
+    "weight": 5
+  },
+  {
+    "enchantment": "spectrum:first_strike",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:flame",
+    "weight": 2
+  },
+  {
+    "enchantment": "thaumictinkerer:focused_strike",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:fortune",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:foundry",
+    "weight": 2
+  },
+  {
+    "enchantment": "occultism:fracture_soul",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:frost_walker",
+    "weight": 2
+  },
+  {
+    "enchantment": "expanded_combat:ground_slam",
+    "weight": 3
+  },
+  {
+    "enchantment": "apothic_enchanting:growth_serum",
+    "weight": 1
+  },
+  {
+    "enchantment": "malum:haunted",
+    "weight": 2
+  },
+  {
+    "enchantment": "apothic_enchanting:icy_thorns",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:impaling",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:improved_critical",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:indestructible",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:inertia",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:inexorable",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:infinity",
+    "weight": 1
+  },
+  {
+    "enchantment": "apothic_enchanting:infusion",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:inventory_insertion",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:knockback",
+    "weight": 5
+  },
+  {
+    "enchantment": "expanded_combat:knockback_resistance",
+    "weight": 3
+  },
+  {
+    "enchantment": "apothic_enchanting:knowledge_of_the_ages",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:looting",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:loyalty",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:luck_of_the_sea",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:lure",
+    "weight": 2
+  },
+  {
+    "enchantment": "ars_nouveau:mana_boost",
+    "weight": 5
+  },
+  {
+    "enchantment": "ars_nouveau:mana_regen",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:mending",
+    "weight": 2
+  },
+  {
+    "enchantment": "apothic_enchanting:miners_fervor",
+    "weight": 2
+  },
+  {
+    "enchantment": "ars_elemental:mirror_shield",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:multishot",
+    "weight": 2
+  },
+  {
+    "enchantment": "apothic_enchanting:natures_blessing",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:pest_control",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:piercing",
+    "weight": 10
+  },
+  {
+    "enchantment": "create:potato_recovery",
+    "weight": 10
+  },
+  {
+    "enchantment": "thaumictinkerer:pounce",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:power",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:projectile_protection",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:protection",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:punch",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:quick_charge",
+    "weight": 5
+  },
+  {
+    "enchantment": "thaumictinkerer:quick_draw",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:razing",
+    "weight": 5
+  },
+  {
+    "enchantment": "ars_nouveau:reactive",
+    "weight": 1
+  },
+  {
+    "enchantment": "malum:rebound",
+    "weight": 1
+  },
+  {
+    "enchantment": "apothic_enchanting:rebounding",
+    "weight": 2
+  },
+  {
+    "enchantment": "apothic_enchanting:reflective_defenses",
+    "weight": 2
+  },
+  {
+    "enchantment": "dimdoors:rending",
+    "weight": 2
+  },
+  {
+    "enchantment": "malum:replenishing",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:resonance",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:respiration",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:riptide",
+    "weight": 2
+  },
+  {
+    "enchantment": "apothic_enchanting:scavenger",
+    "weight": 1
+  },
+  {
+    "enchantment": "astralsorcery:scorching_heat",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:serendipity_reel",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:sharpness",
+    "weight": 10
+  },
+  {
+    "enchantment": "thaumictinkerer:shatter",
+    "weight": 1
+  },
+  {
+    "enchantment": "apothic_enchanting:shield_bash",
+    "weight": 2
+  },
+  {
+    "enchantment": "thaumictinkerer:shockwave",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:silk_touch",
+    "weight": 1
+  },
+  {
+    "enchantment": "thaumictinkerer:slow_fall",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:smite",
+    "weight": 5
+  },
+  {
+    "enchantment": "spectrum:sniping",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:soul_speed",
+    "weight": 1
+  },
+  {
+    "enchantment": "ars_elemental:soulbound",
+    "weight": 5
+  },
+  {
+    "enchantment": "malum:spirit_plunder",
+    "weight": 1
+  },
+  {
+    "enchantment": "apothic_enchanting:stable_footing",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:steadfast",
+    "weight": 10
+  },
+  {
+    "enchantment": "dimdoors:string_theory",
+    "weight": 10
+  },
+  {
+    "enchantment": "minecraft:sweeping_edge",
+    "weight": 2
+  },
+  {
+    "enchantment": "minecraft:swift_sneak",
+    "weight": 1
+  },
+  {
+    "enchantment": "apothic_enchanting:tempting",
+    "weight": 5
+  },
+  {
+    "enchantment": "minecraft:thorns",
+    "weight": 1
+  },
+  {
+    "enchantment": "spectrum:tight_grip",
+    "weight": 2
+  },
+  {
+    "enchantment": "dimdoors:transcendent",
+    "weight": 2
+  },
+  {
+    "enchantment": "spectrum:treasure_hunter",
+    "weight": 2
+  },
+  {
+    "enchantment": "dimdoors:trepidation",
+    "weight": 2
+  },
+  {
+    "enchantment": "thaumictinkerer:tunnel",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:unbreaking",
+    "weight": 5
+  },
+  {
+    "enchantment": "thaumictinkerer:valiance",
+    "weight": 1
+  },
+  {
+    "enchantment": "thaumictinkerer:vampirism",
+    "weight": 1
+  },
+  {
+    "enchantment": "chromeware:venomous",
+    "weight": 2
+  },
+  {
+    "enchantment": "malum:weavers_haste",
+    "weight": 1
+  },
+  {
+    "enchantment": "malum:weavers_propagation",
+    "weight": 1
+  },
+  {
+    "enchantment": "minecraft:wind_burst",
+    "weight": 2
+  },
+  {
+    "enchantment": "apothic_enchanting:worker_exploitation",
+    "weight": 2
+  }
+]

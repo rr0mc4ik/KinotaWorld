@@ -55,12 +55,12 @@
   "apothic_spawners": {
     "spawner": true
   },
-  "jade_access": {
-    "held_item": true,
-    "sign": true,
-    "block": true,
-    "entity": true,
-    "entity_variant": true
+  "astralsorcery": {
+    "lumen": true
+  },
+  "avaritia": {
+    "collector": true,
+    "compressor": true
   },
   "thaumaturge": {
     "display.everfull_urns": "GOGGLES",
@@ -97,14 +97,6 @@
     "display.deconstruction_tables": "GOGGLES",
     "machine_icon": true
   },
-  "pneumaticcraft": {
-    "pneumatic": true,
-    "tube_module": true,
-    "entity": true,
-    "redstone": true,
-    "camo": true,
-    "semiblock": true
-  },
   "immersiveengineering": {
     "multiblock_icon": true
   },
@@ -118,16 +110,6 @@
     "registry_name": "OFF",
     "block_properties": false,
     "mod_name": true
-  },
-  "apotheosis": {
-    "adventure": true
-  },
-  "occultism": {
-    "foliot": true,
-    "sacrificial": true
-  },
-  "apothic_enchanting": {
-    "ench": true
   },
   "ae2": {
     "part_icon": true,
@@ -164,18 +146,8 @@
     "functional_flower": true,
     "mana_bar_color": "#0095FF"
   },
-  "ars_nouveau": {
-    "mob_jar": true
-  },
-  "exposure": {
-    "lightroom": true,
-    "photograph_frame": true
-  },
   "enderio": {
     "soul_bound": true
-  },
-  "thaumic_aeronautics": {
-    "block_details": true
   },
   "projecte": {
     "emc_provider": true
@@ -190,12 +162,53 @@
   "projectexpansion": {
     "provider": true
   },
+  "pipez": {
+    "pipe": true
+  },
   "smokeleafindustries": {
     "drying_rack": true,
     "reflector": true,
     "grow_pot_jade": true,
     "weed_crop_jade": true,
     "unidentified_crop_name": true
+  },
+  "jade_access": {
+    "held_item": true,
+    "sign": true,
+    "block": true,
+    "entity": true,
+    "entity_variant": true
+  },
+  "pneumaticcraft": {
+    "pneumatic": true,
+    "tube_module": true,
+    "entity": true,
+    "redstone": true,
+    "camo": true,
+    "semiblock": true
+  },
+  "apotheosis": {
+    "adventure": true
+  },
+  "ars_zero": {
+    "entity_mana": true
+  },
+  "occultism": {
+    "foliot": true,
+    "sacrificial": true
+  },
+  "apothic_enchanting": {
+    "ench": true
+  },
+  "ars_nouveau": {
+    "mob_jar": true
+  },
+  "exposure": {
+    "lightroom": true,
+    "photograph_frame": true
+  },
+  "thaumic_aeronautics": {
+    "block_details": true
   },
   "corpse": {
     "corpse": true
