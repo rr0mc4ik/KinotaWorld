@@ -5982,16 +5982,6 @@ hash = "848993f8b1cdc52e334df604cb6293a252ec718aba76e6bcbf1ff5e5c5443050"
 metafile = true
 
 [[files]]
-file = "mods/psi-ex.pw.toml"
-hash = "b37cbac99614506fd9fc3d578c4698fe0a98980455b317e33b41eb558d7fd43a"
-metafile = true
-
-[[files]]
-file = "mods/psi-oddities.pw.toml"
-hash = "7818e0f8a5cc08e73971290723557018523fbdd4352ce7f71c2ef3dab16a2566"
-metafile = true
-
-[[files]]
 file = "mods/psi-some-addition.pw.toml"
 hash = "86c5dc2b8de586a51735b41b2cd1d771d3794cfb6d76778e20f7efaf8e03d424"
 metafile = true
