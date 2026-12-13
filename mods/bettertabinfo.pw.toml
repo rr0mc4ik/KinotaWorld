@@ -1,0 +1,12 @@
+name = "Better Tab Info"
+filename = "better_tab-2.2.1+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "9d3ad191c78780e89112d4567307a996d0ac1503fc31c1e267384e674d0ab3f217a0d363c93ada23180f46bde3ed589d0640510b5448e32fc64a3099783059da"
+url = "https://cdn.modrinth.com/data/LS20Llnw/versions/DnF5IgN7/better_tab-2.2.1%2B1.21.1-neoforge.jar"
+
+[update.modrinth]
+mod-id = "LS20Llnw"
+version = "DnF5IgN7"

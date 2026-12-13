@@ -5492,6 +5492,11 @@ hash = "da472c1010617e39fbc220fc2fbf23ba6abf42c1d567f8dff97fe38cd33c5ff2"
 metafile = true
 
 [[files]]
+file = "mods/bettertabinfo.pw.toml"
+hash = "72fab68220cfb90a82f7b75fe48ae69fa94444a60f7341da81e9526772dbf8b1"
+metafile = true
+
+[[files]]
 file = "mods/botania-backpack-upgrades-revived.pw.toml"
 hash = "056042f136513f49a3d03a42317d1027d246f177b17fa0fbf5a8899ab9b0a593"
 metafile = true
@@ -5554,6 +5559,11 @@ metafile = true
 [[files]]
 file = "mods/corpse.pw.toml"
 hash = "d6adab6b3b0ca9c82f4de932029f31de2dc1e8298265b92ddecd97224ac7d01d"
+metafile = true
+
+[[files]]
+file = "mods/craft-config.pw.toml"
+hash = "ffc70a6b97628122769f5d347df2e8a635394b19aaccc31c3a546c0e155845bf"
 metafile = true
 
 [[files]]

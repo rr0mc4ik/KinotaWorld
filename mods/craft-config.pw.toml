@@ -1,0 +1,12 @@
+name = "Craft Config Lib"
+filename = "craft_config-1.1.12+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "40a8a0559f6bb586ad0a44fc5f5d0522ba186f70cd11d5b442f692ab71d320e61635c39733482543a1f757c4987f462a858d13b696318110b37b72024dba14b8"
+url = "https://cdn.modrinth.com/data/pqvUbuK1/versions/JJAHhzfZ/craft_config-1.1.12%2B1.21.1-neoforge.jar"
+
+[update.modrinth]
+mod-id = "pqvUbuK1"
+version = "JJAHhzfZ"
