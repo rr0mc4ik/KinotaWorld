@@ -5,10 +5,6 @@ file = "README.md"
 hash = "cd0c8e4a829aafa3b3ced46974d5c65598761e72d71eca84271d3e318f4bc441"
 
 [[files]]
-file = "STORY.md"
-hash = "d9781246352353a809ac311e351dfadc7831bf3cb7bb382812b45c85d8646a97"
-
-[[files]]
 file = "config/Advancedperipherals/general.toml"
 hash = "7e0aeb2ca910d573019420a7ec2b452b3ba046411a2d1c6d9ee53ba08d51678e"
 
@@ -4502,143 +4498,11 @@ hash = "1032e8651b80ddc5ddc712a56ae0d5a3408e9c28d5dcac2578705cce9ea4bcd0"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "0062c98b4f4fa17133f6d3ab2b29d4cd32c1a67e3b21a57559372c71e3cb9d92"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch00_awakening.snbt"
-hash = "99222dc6ba69505bd63ab5cf543724eaf3893d777ab7ac32fdb721e640c061ab"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch01_ordinary.snbt"
-hash = "25669d3b921b0a053da1b665dfa1d3ccccaafa2df4a818924c1a9c5d6036bec6"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch01_weaves.snbt"
-hash = "8cd6a30a5b232ee591d668694ef2ef5753e2a15fe687314026150d245841ed8d"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch02_depths.snbt"
-hash = "bcd0d0f981b1fa24ff44db60cee64d1dfaa0b11cb77c7335d021585efadfb627"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch02_observations.snbt"
-hash = "dad3ff9792af3b912f4eb52bf2ae24f519d0f6088caca1252adb43bbe2596a2d"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch03_ritual.snbt"
-hash = "99470072554959bb168ad4255f104971d464642b8d83f9a51b935d3eed806f96"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch03_souls.snbt"
-hash = "7fc2a9f6075f7baa76e801f315a017a7e4d073ae394578b4e468392698fb42ff"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch04_logic.snbt"
-hash = "3409cc1294e1bad290ebefc3c1283ca28294eb401574034a419d464824013be0"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch04_quarantine.snbt"
-hash = "128cda492e7790f2e52203b3de368b4a0e6f24db79e16d0458e7910ab89e1c5d"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch05_membrane.snbt"
-hash = "84bccd04cbfc3756f5cfa00195c36b77cd87d95aeaf74b49ccd42882de641b47"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch05_reality.snbt"
-hash = "d16881e4c82fa64e797d9284c98655c1552a1a79531031c5bdf9b8a41efaac64"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch06_cores.snbt"
-hash = "6879ce1f8a6a920e865a7fe6a73c9435d96e8db9a4da919679c53293556fd23a"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch06_sky.snbt"
-hash = "f178b50492793d12a1784b603e4eff498ee8ef85ad50b601609306af9b3e8c4c"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/ch07_echo.snbt"
-hash = "315ac50d75824a26a0b3e296ea034bc748465813caaf4edc8397c86dfd976c28"
+hash = "739539b4146abfddb28d18027abc040e62af3634552c3c8092d021545f0c08fe"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "3a27f1c5716429dbfce7f1cd3f30f0cb09d54620c532953913c21be477cc49a6"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fa48f41b31dbf0857e20877955d572f238a0eadf0782b326caf30d450407c4dc"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
-hash = "e7d03dd716523bae7c92ad005b97e69560902cfb97032d326f5b61ac4f2c6f9a"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
-hash = "fbcc5eecc6a64f92def751e9c3f11f0fdbe135c5bff09cfc74b7733e1d3311b4"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch00_awakening.snbt"
-hash = "b8b485ca651825a869c342fe929230ede73d4406c01aa85ebeb6688d2b4c3505"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch01_ordinary.snbt"
-hash = "d61505b633063efe4ce775571347711856edc6a4d9859bf49207d6a86c12dcd0"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch01_weaves.snbt"
-hash = "522946f37c0fb2b16ab9a8e5d9044281316f5ad56d47808148630c56e1342119"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch02_depths.snbt"
-hash = "ebd753e839a64783e94daea2aa087fff3c160764d81b7b200ab41df0063dd43b"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch02_observations.snbt"
-hash = "cf054daaa960d2990bcb953a58aa0878eaad6cdbef4a152d83b6ea2301883b14"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch03_ritual.snbt"
-hash = "b185de6739b6007b63e45737503886804843174ed5284dd01def6e2d86277481"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch03_souls.snbt"
-hash = "89c83064161e8c3457ca75d51f2b468a8edd9ad90cc09fbaa8f89a947aa43e13"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch04_logic.snbt"
-hash = "a94a957d1a0d584166113e2d4f774f07aa248ede575b039e4612d99aac0f7d6f"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch04_quarantine.snbt"
-hash = "592d50ca4641fb3903af0d73630398fd436b7c006587458332c87d24c196666e"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch05_membrane.snbt"
-hash = "afa6c5fae09ed22f94ab5eafdd167fa515f042b1d18eaaea98e6e5cc369750e3"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch05_reality.snbt"
-hash = "92248d85cf8bf7db5c028f3cf921603cd771fbc0337fd1fc4efd51a651a42597"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch06_cores.snbt"
-hash = "737713c70e689c20b738c1260ce77ba389ddc1986f3e97c9dfc575155fa63e17"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch06_sky.snbt"
-hash = "97ac610a0b34bf56cc5d150ca326648aa1e987d5bc2b0a2451ee4bd9b9565094"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/chapters/ch07_echo.snbt"
-hash = "d2093f0ee7cda918e6024b158854dbaed4b11a6727019df4fe3a20c4cd47edd1"
-
-[[files]]
-file = "config/ftbquests/quests/lang/en_us/file.snbt"
-hash = "5f4b8a3ab24cab6f979fbfdc3102d2036fb5f25b76d5ffe6e57a92c8e2208173"
-
-[[files]]
-file = "config/ftbquests/quests/lang/ru_ru.snbt"
-hash = "fa48f41b31dbf0857e20877955d572f238a0eadf0782b326caf30d450407c4dc"
+hash = "f25ffae58689cc14ed0a262b7c5c33be289b7296550b90fc381e24f360bc9dca"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -5173,10 +5037,6 @@ file = "config/thaumaturge-server.toml"
 hash = "7c30170d185f3da305eedec8be3a49709d6382e4276562e84c75c1ecf657f043"
 
 [[files]]
-file = "config/thaumaturge/aspect_index.json"
-hash = "d71613799e8c89579b2f1cac2cd7d844298a191eb30dcf7f1f7fc67f810c3b7b"
-
-[[files]]
 file = "config/thaumictinkerer-server.toml"
 hash = "1c4ab015ef672114a2ac033be66d9f2032c65e8cc55a7604bf7d357bb79a4fc2"
 
@@ -5325,14 +5185,6 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
-file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "de1066fbead0ad90c4f8fd6916ddef07597d5508951f4b726e0857be4dd7161d"
-
-[[files]]
-file = "kubejs/assets/kubejs/lang/ru_ru.json"
-hash = "6d0a49eba79011ee15bfb28ecb87a476175c75dfb8846cef4f1533c07dc7a7f9"
-
-[[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 
@@ -5357,20 +5209,8 @@ file = "kubejs/config/web_server.json"
 hash = "0a539dfae934c2eb5e3c97695dc75a74b6957b8395d7e064d0e7a35d61cbabb5"
 
 [[files]]
-file = "kubejs/server_scripts/kinotaworld_core.js"
-hash = "6174b0fa824d4191af292cd592d73e2542c4267ca3052f03671a2c66cda5cb87"
-
-[[files]]
-file = "kubejs/server_scripts/kinotaworld_recipes.js"
-hash = "0189ffd7dc68c4f74afef02683571ce00d187cd327dba7d1bc7c1794345857cb"
-
-[[files]]
 file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
-
-[[files]]
-file = "kubejs/startup_scripts/kinotaworld_items.js"
-hash = "0bb76a42ee605bd5b2d775dc2563920ea10d22f8e3d565da0588b34a2afb3741"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -5532,6 +5372,11 @@ hash = "e315a3e2e3003519563b8c8fbc17a40129a9122f5784f471e4468acc2fe52e05"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "0c3b90462bf59418dcfa3b57764c5d63bdeaf589fe7cf41337a9934287411757"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "a4a414939a45905bba4ebd58b03bf354d8a5b400951c362d2e4a1693b87f5801"
 metafile = true
@@ -5609,6 +5454,11 @@ metafile = true
 [[files]]
 file = "mods/dimensionaldoors.pw.toml"
 hash = "e2621cad201d0fed20651fe13f57015513448ea48c6cfef433d8c76a8072b8e6"
+metafile = true
+
+[[files]]
+file = "mods/directauth.pw.toml"
+hash = "a017f04c3c4f875498c4a8bde833d8a446851a1782e866bcfd9503105068f9a2"
 metafile = true
 
 [[files]]
@@ -5769,11 +5619,6 @@ metafile = true
 [[files]]
 file = "mods/immersive-chromeware.pw.toml"
 hash = "483a94217a3f71f3d1daf321d0612b91ba12d9d1f5972d4c3eee0e666fb63301"
-metafile = true
-
-[[files]]
-file = "mods/immersive-portals-neoforge.pw.toml"
-hash = "44c4f73b7a7e7145a325527b3afa955a9d9673786b0d4efd91a4d3ae7946e6cf"
 metafile = true
 
 [[files]]
@@ -6072,6 +5917,11 @@ hash = "44c99aacfd8bd597ea13e23535f18642e38c65c49b96edb88c8b43c933cdd11d"
 metafile = true
 
 [[files]]
+file = "mods/servercore.pw.toml"
+hash = "01064ffc60f55c864aa88ad3cc50251cf0faabfdb78fca124a94e043d399dd25"
+metafile = true
+
+[[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "68c5c54a4eb0f3064a28383d99f41ecdc34b4bb88b80fb1d15a5e8acf572268c"
 metafile = true
@@ -6104,6 +5954,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "e27293db98324923e592f9ad3ec53b763a37999a9c317fe9ce075b5f0808f0df"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "fb1f199eb4a6625fded882b1fdf106e6b6c4c37f82bc469255e2950ba702f00c"
 metafile = true
 
 [[files]]

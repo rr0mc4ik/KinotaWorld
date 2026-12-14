@@ -1,0 +1,12 @@
+name = "DirectAuth"
+filename = "directauth-neoforge-1.21.1-1.3.3.jar"
+side = "server"
+
+[download]
+hash-format = "sha512"
+hash = "90ffbc202eec2d78ffe9ce4a7d0dc4bc57a5de0107015cd4f8650acd61d136bca46a93a9ac75e0b47d0a0eab0842c386d9e79f027af0845df983879d5f30390e"
+url = "https://cdn.modrinth.com/data/JpIrtAMW/versions/xeWBdt5i/directauth-neoforge-1.21.1-1.3.3.jar"
+
+[update.modrinth]
+mod-id = "JpIrtAMW"
+version = "xeWBdt5i"
