@@ -5417,6 +5417,16 @@ hash = "c252b762e94865a25cb413ea6efae148ca4c097175c1030f8301ff4058e03662"
 metafile = true
 
 [[files]]
+file = "mods/create-aeroworks.pw.toml"
+hash = "9e6f2fafc8417e6a7a8d1277f1e76a26b69e7a3c0e8f7c050c777a9dbebe83a3"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons.pw.toml"
+hash = "287f260903e064fc2e7561c74fa7465525a517bb0da603b9b1155ea5218f9112"
+metafile = true
+
+[[files]]
 file = "mods/create-broken-bad-fabric.pw.toml"
 hash = "9974c787ec5e54f1adc6b3afb79b40748552a47823069305f0244d5de6d684d4"
 metafile = true
@@ -5429,6 +5439,16 @@ metafile = true
 [[files]]
 file = "mods/create-connected.pw.toml"
 hash = "0301582facec8f4fb95c0436c7fbd3ebe41b6290c63128e4ddc9dd8d699fb72c"
+metafile = true
+
+[[files]]
+file = "mods/create-new-age.pw.toml"
+hash = "9f42d15fd767db38c48466df0958d71ac6d0a51f8484283d88369981d59e769a"
+metafile = true
+
+[[files]]
+file = "mods/create-radars.pw.toml"
+hash = "205ec787d0d5fba5af721ffafcb0439e1019d43b982e6d8db5175e261681d33c"
 metafile = true
 
 [[files]]
@@ -5827,6 +5847,11 @@ hash = "6e8936fab22cf744b1d588889cb2d46b5bc205877dd5ac60c2884696bd6493cf"
 metafile = true
 
 [[files]]
+file = "mods/power-grid.pw.toml"
+hash = "295697a6480933011f4777108cfff8af6aaa6df1481ee420fbdd866c27281d4d"
+metafile = true
+
+[[files]]
 file = "mods/project-expansion.pw.toml"
 hash = "f14488102f723b42fac77b476076c7a14e35fe5e70a614421f2a542fe2da0d0d"
 metafile = true
@@ -5899,6 +5924,11 @@ metafile = true
 [[files]]
 file = "mods/rimulib.pw.toml"
 hash = "0fbfbcd7e10133edef28dd7f7dd2d5ca20d9277481256677cf7a5cbcd6efa0da"
+metafile = true
+
+[[files]]
+file = "mods/rpl.pw.toml"
+hash = "9e18bb82e0054db06f1d9017b72caba2784811af5d3e8cb2e0982dc2c8d00857"
 metafile = true
 
 [[files]]
