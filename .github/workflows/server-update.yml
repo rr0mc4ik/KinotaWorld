@@ -1,0 +1,98 @@
+name: Update KinotaWorld server
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "plan: check only; deploy: upload to server"
+        type: choice
+        options: [plan, deploy]
+        default: plan
+        required: true
+      server_stopped_and_backed_up:
+        description: "I stopped the server and made a backup (required for deploy)"
+        type: boolean
+        default: false
+      archive_extra_mods:
+        description: "Move extra JARs not in this server pack to backup"
+        type: boolean
+        default: false
+      previous_pack_commit:
+        description: "Optional first sync: commit currently installed on server (for old config cleanup)"
+        type: string
+        default: ""
+      replace_modified_configs:
+        description: "Overwrite locally modified pack configs (backup originals)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kinotaworld-server-deploy
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check deployment confirmation
+        env:
+          MODE: ${{ inputs.mode }}
+          CONFIRMED: ${{ inputs.server_stopped_and_backed_up }}
+        run: |
+          if [[ "$MODE" == "deploy" && "$CONFIRMED" != "true" ]]; then
+            echo "::error::Stop the server, make a backup, and confirm before deploying."
+            exit 1
+          fi
+
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Restore Packwiz downloads
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/kinotaworld-server-pack
+          key: kinotaworld-server-${{ hashFiles('index.toml') }}
+          restore-keys: kinotaworld-server-
+
+      - name: Build server pack from this exact commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/kinotaworld-server-pack"
+          unzip -p KinotaWorld-Prism-bootstrap.zip minecraft/packwiz-installer-bootstrap.jar > "$RUNNER_TEMP/kinotaworld-server-pack/packwiz-installer-bootstrap.jar"
+          cd "$RUNNER_TEMP/kinotaworld-server-pack"
+          java -jar packwiz-installer-bootstrap.jar -g -s server "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$GITHUB_SHA/pack.toml"
+
+      - name: Install SFTP client
+        run: python -m pip install "paramiko==4.0.0"
+
+      - name: "Plan / deploy verified files over SFTP"
+        env:
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+          SFTP_PORT: ${{ secrets.SFTP_PORT }}
+          SFTP_USER: ${{ secrets.SFTP_USER }}
+          SFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+          SFTP_HOST_FINGERPRINT: ${{ secrets.SFTP_HOST_FINGERPRINT }}
+          SFTP_REMOTE_DIR: ${{ vars.SFTP_REMOTE_DIR }}
+          MODE: ${{ inputs.mode }}
+          CONFIRMED: ${{ inputs.server_stopped_and_backed_up }}
+          ARCHIVE_EXTRA_MODS: ${{ inputs.archive_extra_mods }}
+          PREVIOUS_PACK_COMMIT: ${{ inputs.previous_pack_commit }}
+          REPLACE_MODIFIED_CONFIGS: ${{ inputs.replace_modified_configs }}
+        run: python .github/scripts/deploy_server.py --repo . --pack "$RUNNER_TEMP/kinotaworld-server-pack"

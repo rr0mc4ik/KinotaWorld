@@ -1,0 +1,401 @@
+"""Manual, verified Packwiz-to-SFTP deployment. No shell access to host required."""
+from __future__ import annotations
+
+import argparse
+import base64
+import hashlib
+import hmac
+import io
+import json
+import os
+import posixpath
+import re
+import stat
+import subprocess
+import sys
+import time
+import tomllib
+from dataclasses import dataclass
+from pathlib import Path, PurePosixPath
+
+ROOTS = {"mods", "config", "defaultconfigs", "kubejs", "patchouli_books"}
+STATE = ".kinotaworld-update"
+MANIFEST = STATE + "/manifest.json"
+
+
+def clean_path(value: str) -> str:
+    p = PurePosixPath(value)
+    if not value or p.is_absolute() or ".." in p.parts or "\\" in value or str(p) != value:
+        raise ValueError(f"Unsafe relative path: {value!r}")
+    return value
+
+
+def managed(path: str) -> bool:
+    p = PurePosixPath(clean_path(path))
+    return len(p.parts) >= 2 and p.parts[0] in ROOTS
+
+
+def hash_stream(stream, algorithm="sha256"):
+    h = hashlib.new(algorithm)
+    for b in iter(lambda: stream.read(1024 * 1024), b""):
+        h.update(b)
+    return h.hexdigest()
+
+
+def hash_file(path, algorithm="sha256"):
+    with path.open("rb") as f:
+        return hash_stream(f, algorithm)
+
+
+@dataclass(frozen=True)
+class Target:
+    path: Path
+    digest: str
+    size: int
+
+
+def load_targets(repo: Path, pack: Path) -> dict[str, Target]:
+    """Check exact index + metafiles + every file actually downloaded by Packwiz."""
+    info = tomllib.loads((repo / "pack.toml").read_text("utf-8"))
+    if info["index"]["file"] != "index.toml" or info["index"]["hash-format"] != "sha256":
+        raise ValueError("Unexpected Packwiz index format")
+    index = repo / "index.toml"
+    if hash_file(index) != info["index"]["hash"]:
+        raise ValueError("Packwiz index hash mismatch")
+    data = tomllib.loads(index.read_text("utf-8"))
+    if data["hash-format"] != "sha256":
+        raise ValueError("Unexpected index hash algorithm")
+    result = {}
+    for entry in data["files"]:
+        name = clean_path(entry["file"])
+        if not managed(name):
+            continue
+        meta_path = repo / name
+        if hash_file(meta_path) != entry["hash"]:
+            raise ValueError(f"Index hash mismatch: {name}")
+        algo, expected = "sha256", entry["hash"]
+        if entry.get("metafile"):
+            meta = tomllib.loads(meta_path.read_text("utf-8"))
+            if meta["side"] == "client":
+                continue
+            if meta["side"] not in {"both", "server"}:
+                raise ValueError(f"Unknown side: {name}")
+            filename = clean_path(meta["filename"])
+            if "/" in filename:
+                raise ValueError(f"Invalid mod filename: {filename}")
+            name = str(PurePosixPath(name).parent / filename)
+            algo, expected = meta["download"]["hash-format"], meta["download"]["hash"]
+        source = pack / name
+        if not source.is_file() or source.is_symlink():
+            raise ValueError(f"Missing Packwiz output: {name}")
+        if hash_file(source, algo) != expected.lower():
+            raise ValueError(f"Downloaded file hash mismatch: {name}")
+        if name in result:
+            raise ValueError(f"Duplicate deployment path: {name}")
+        result[name] = Target(source, hash_file(source), source.stat().st_size)
+    if not any(n.startswith("mods/") for n in result):
+        raise ValueError("No server mods found; refusing to continue")
+    return result
+
+
+class Remote:
+    def __init__(self, sftp, root):
+        self.sftp = sftp
+        self.root = root
+
+    def path(self, name):
+        return posixpath.join(self.root, clean_path(name))
+
+    def attrs(self, name):
+        try:
+            return self.sftp.lstat(self.path(name))
+        except FileNotFoundError:
+            return None
+
+    def check_parents(self, name, create=False):
+        parts = PurePosixPath(clean_path(name)).parts[:-1]
+        for i in range(1, len(parts) + 1):
+            parent = "/".join(parts[:i])
+            a = self.attrs(parent)
+            if a is None:
+                if not create:
+                    return
+                self.sftp.mkdir(self.path(parent))
+                a = self.attrs(parent)
+            if not stat.S_ISDIR(a.st_mode):
+                raise ValueError(f"Non-directory/symlink in remote path: {parent}")
+
+    def file_attrs(self, name):
+        self.check_parents(name)
+        a = self.attrs(name)
+        if a is not None and not stat.S_ISREG(a.st_mode):
+            raise ValueError(f"Not a regular remote file: {name}")
+        return a
+
+    def digest(self, name, attrs=None):
+        a = attrs if attrs is not None else self.file_attrs(name)
+        if a is None:
+            return None
+        with self.sftp.open(self.path(name), "rb") as f:
+            if a.st_size:
+                f.prefetch(file_size=a.st_size, max_concurrent_requests=16)
+            return hash_stream(f)
+
+    def read_json(self, name):
+        a = self.file_attrs(name)
+        if a is None:
+            return None
+        if a.st_size > 8 * 1024 * 1024:
+            raise ValueError("Unusually large deployment manifest")
+        with self.sftp.open(self.path(name), "rb") as f:
+            return json.load(f)
+
+    def upload(self, source, name, expected):
+        self.check_parents(name, create=True)
+        if self.attrs(name) is not None:
+            raise ValueError(f"Staging path already exists: {name}")
+        self.sftp.put(str(source), self.path(name), confirm=True)
+        if self.digest(name) != expected:
+            raise IOError(f"Upload verification failed: {name}")
+
+    def upload_bytes(self, raw, name):
+        self.check_parents(name, create=True)
+        if self.attrs(name) is not None:
+            raise ValueError(f"Staging path already exists: {name}")
+        self.sftp.putfo(io.BytesIO(raw), self.path(name), file_size=len(raw), confirm=True)
+        if self.digest(name) != hashlib.sha256(raw).hexdigest():
+            raise IOError("Manifest upload checksum mismatch")
+
+    def rename(self, src, dst):
+        self.check_parents(dst, create=True)
+        if self.attrs(dst) is not None:
+            raise ValueError(f"Destination already exists: {dst}")
+        self.sftp.rename(self.path(src), self.path(dst))
+
+
+def historical_configs(repo, commit):
+    """Read an optional earlier pack index; only exact matches may be retired."""
+    if not re.fullmatch(r"[0-9a-fA-F]{7,40}", commit):
+        raise ValueError("previous_pack_commit must be a Git commit SHA")
+    def read(path):
+        return subprocess.check_output(["git", "-C", str(repo), "show", f"{commit}:{path}"])
+    old_pack = tomllib.loads(read("pack.toml").decode("utf-8"))
+    raw = read("index.toml")
+    if old_pack["index"]["hash-format"] != "sha256" or old_pack["index"]["hash"] != hashlib.sha256(raw).hexdigest():
+        raise ValueError("Previous pack index checksum mismatch")
+    index = tomllib.loads(raw.decode("utf-8"))
+    if index["hash-format"] != "sha256":
+        raise ValueError("Unsupported previous pack hash format")
+    return {
+        entry["file"]: entry["hash"]
+        for entry in index["files"]
+        if managed(entry["file"]) and not entry.get("metafile") and not entry["file"].startswith("mods/")
+    }
+
+
+def read_manifest(remote):
+    d = remote.read_json(MANIFEST)
+    if d is None:
+        return {}
+    if not isinstance(d, dict) or d.get("format") != 1 or not isinstance(d.get("files"), dict):
+        raise ValueError("Invalid deployment manifest")
+    for name, digest in d["files"].items():
+        if not managed(name) or not re.fullmatch(r"[0-9a-f]{64}", digest):
+            raise ValueError("Invalid managed file in manifest")
+    return d["files"]
+
+
+@dataclass(frozen=True)
+class Change:
+    name: str
+    action: str
+    before: str | None
+
+
+def build_plan(remote, targets, previous, archive_extra=False, replace_configs=False):
+    changes, preserved, extras = [], [], []
+    new_manifest = {}
+    for name, t in sorted(targets.items()):
+        a = remote.file_attrs(name)
+        before = remote.digest(name, a) if a is not None else None
+        if before == t.digest:
+            new_manifest[name] = t.digest
+        elif before is None:
+            changes.append(Change(name, "install", before))
+            new_manifest[name] = t.digest
+        elif name.startswith("mods/") or previous.get(name) == before or replace_configs:
+            changes.append(Change(name, "replace", before))
+            new_manifest[name] = t.digest
+        else:
+            preserved.append(name)
+            if name in previous:
+                new_manifest[name] = previous[name]
+
+    for name in sorted(previous.keys() - targets.keys()):
+        before = remote.digest(name)
+        if before is None:
+            continue
+        if name.startswith("mods/") or before == previous[name]:
+            changes.append(Change(name, "archive", before))
+        else:
+            preserved.append(name)
+            new_manifest[name] = previous[name]
+
+    a = remote.attrs("mods")
+    if a is not None:
+        if not stat.S_ISDIR(a.st_mode):
+            raise ValueError("Remote mods path is not a directory")
+        for f in remote.sftp.listdir_attr(remote.path("mods")):
+            name = "mods/" + clean_path(f.filename)
+            if not f.filename.lower().endswith(".jar") or name in targets or name in previous:
+                continue
+            if not stat.S_ISREG(f.st_mode):
+                raise ValueError(f"Unexpected non-regular JAR: {name}")
+            extras.append(name)
+            if archive_extra:
+                changes.append(Change(name, "archive", remote.digest(name, f)))
+    return changes, preserved, extras, new_manifest
+
+
+def report(mode, targets, changes, preserved, extras, archive_extra):
+    lines = [
+        f"## KinotaWorld server update: {mode}",
+        f"- Server mods in pack: {sum(n.startswith('mods/') for n in targets)}",
+        f"- Install: {sum(c.action == 'install' for c in changes)}",
+        f"- Replace (archive original): {sum(c.action == 'replace' for c in changes)}",
+        f"- Archive: {sum(c.action == 'archive' for c in changes)}",
+        f"- Preserved modified configs: {len(preserved)}",
+        f"- Extra JARs: {len(extras)} ({'archive selected' if archive_extra else 'left unchanged'})",
+    ]
+    for title, items in [("Planned changes", [f"{c.action}: {c.name}" for c in changes]), ("Preserved configurations", preserved), ("Extra JARs", extras)]:
+        if items:
+            lines += ["", f"### {title}", *[f"- `{n}`" for n in items]]
+    output = "\n".join(lines) + "\n"
+    print(output, flush=True)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write(output)
+
+
+def deploy(remote, targets, changes, new_manifest, run_id):
+    # Stage ALL new bytes before changing any live paths.
+    stage = f"{STATE}/staging/{run_id}"
+    backup = f"{STATE}/backups/{run_id}"
+    for c in changes:
+        if c.action != "archive":
+            t = targets[c.name]
+            remote.upload(t.path, f"{stage}/{c.name}", t.digest)
+
+    manifest_raw = json.dumps({"format": 1, "files": new_manifest}, indent=2, sort_keys=True).encode() + b"\n"
+    remote.upload_bytes(manifest_raw, f"{stage}/manifest.json")
+
+    # Make sure files did not change during staging. This is not a substitute for stopping the server.
+    for c in changes:
+        if remote.digest(c.name) != c.before:
+            raise IOError(f"Remote changed after planning; stop the server and retry: {c.name}")
+
+    moves = []
+    def move(src, dst):
+        remote.rename(src, dst)
+        moves.append((src, dst))
+
+    try:
+        for c in changes:
+            if c.before is not None:
+                move(c.name, f"{backup}/{c.name}")
+            if c.action != "archive":
+                move(f"{stage}/{c.name}", c.name)
+        if remote.file_attrs(MANIFEST) is not None:
+            move(MANIFEST, f"{backup}/previous-manifest.json")
+        move(f"{stage}/manifest.json", MANIFEST)
+    except Exception:
+        print("Deployment failed; attempting to restore original files.", file=sys.stderr)
+        for src, dst in reversed(moves):
+            try:
+                remote.rename(dst, src)
+            except Exception as e:
+                print(f"Rollback failed for {src}: {e}", file=sys.stderr)
+        raise
+    print(f"Deployment complete. Changed/removed originals are under {backup}.", flush=True)
+
+
+def required(name):
+    value = os.environ.get(name, "")
+    if name != "SFTP_PASSWORD":
+        value = value.strip()
+    if not value:
+        raise ValueError(f"Missing GitHub secret: {name}")
+    return value
+
+
+def connect():
+    import paramiko
+    expected = required("SFTP_HOST_FINGERPRINT")
+    if not re.fullmatch(r"SHA256:[A-Za-z0-9+/]{43}=?", expected):
+        raise ValueError("SFTP_HOST_FINGERPRINT must be the verified SHA256:... host key fingerprint")
+    expected = expected.rstrip("=")
+    class VerifyHostKey(paramiko.MissingHostKeyPolicy):
+        def missing_host_key(self, client, hostname, key):
+            actual = "SHA256:" + base64.b64encode(hashlib.sha256(key.asbytes()).digest()).decode().rstrip("=")
+            if not hmac.compare_digest(actual, expected):
+                raise paramiko.SSHException(f"Server host key does not match configured fingerprint. Observed {actual}; verify with hosting support.")
+    client = paramiko.SSHClient()
+    client.set_missing_host_key_policy(VerifyHostKey())
+    client.connect(
+        hostname=required("SFTP_HOST"),
+        port=int(required("SFTP_PORT")),
+        username=required("SFTP_USER"),
+        password=required("SFTP_PASSWORD"),
+        allow_agent=False, look_for_keys=False,
+        timeout=30, banner_timeout=30, auth_timeout=30,
+    )
+    return client
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--repo", type=Path, required=True)
+    parser.add_argument("--pack", type=Path, required=True)
+    args = parser.parse_args()
+    mode = os.environ.get("MODE", "plan")
+    if mode not in {"plan", "deploy"}:
+        raise ValueError("Unknown mode")
+    if mode == "deploy" and os.environ.get("CONFIRMED") != "true":
+        raise ValueError("Deploy requires the stopped + backed up confirmation")
+    archive_extra = os.environ.get("ARCHIVE_EXTRA_MODS") == "true"
+    replace_configs = os.environ.get("REPLACE_MODIFIED_CONFIGS") == "true"
+    root = os.environ.get("SFTP_REMOTE_DIR") or "/"
+    if not root.startswith("/") or "\\" in root or ".." in PurePosixPath(root).parts:
+        raise ValueError("SFTP_REMOTE_DIR must be an absolute path, normally /")
+    root = posixpath.normpath(root)
+    targets = load_targets(args.repo, args.pack)
+    print(f"Verified {len(targets)} server pack files.", flush=True)
+    client = connect()
+    try:
+        with client.open_sftp() as sftp:
+            sftp.get_channel().settimeout(120)
+            remote = Remote(sftp, root)
+            if remote.file_attrs("server.properties") is None:
+                raise ValueError("Target is not an initialized Minecraft server directory (missing server.properties). Check SFTP_REMOTE_DIR.")
+            previous = read_manifest(remote)
+            baseline = os.environ.get("PREVIOUS_PACK_COMMIT", "").strip()
+            if baseline and remote.file_attrs(MANIFEST) is None:
+                previous.update(historical_configs(args.repo, baseline))
+                print("First sync: loaded exact hashes of previous pack configs.")
+            elif baseline:
+                print("Existing deployment manifest found; previous_pack_commit ignored.")
+            changes, preserved, extras, new_manifest = build_plan(remote, targets, previous, archive_extra, replace_configs)
+            report(mode, targets, changes, preserved, extras, archive_extra)
+            if mode == "plan":
+                print("Read-only plan: no remote files changed.")
+                return
+            run_id = f"{os.environ.get('GITHUB_RUN_ID', int(time.time()))}-{os.environ.get('GITHUB_RUN_ATTEMPT', '1')}"
+            if not re.fullmatch(r"[0-9]+-[0-9]+", run_id):
+                raise ValueError("Invalid run ID")
+            deploy(remote, targets, changes, new_manifest, run_id)
+    finally:
+        client.close()
+
+
+if __name__ == "__main__":
+    main()
