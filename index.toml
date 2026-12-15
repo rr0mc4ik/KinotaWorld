@@ -5417,6 +5417,10 @@ file = "kubejs/data/thaumictinkerer/recipe/arcane_workbench/mob_magnet.json"
 hash = "18825f9730715165321e2e323f346a8dbcf483c8da4bc3137efa03733e436f3f"
 
 [[files]]
+file = "kubejs/server_scripts/kinotaworld_emc_flint.js"
+hash = "5fc6340a2fd5264e6785c149329413a50ea7b996803cd14fdbfb1fde4674436b"
+
+[[files]]
 file = "kubejs/server_scripts/main.js"
 hash = "dae099ae3be7f033c0c190ee8c3b023b42f6b235d9d0591be5926e8435dbd67f"
 
