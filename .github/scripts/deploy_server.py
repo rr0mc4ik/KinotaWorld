@@ -363,6 +363,95 @@ def add_compat_config_changes(remote, targets, changes, preserved, new_manifest,
         print(f"Applying only the compatibility setting in {name}", flush=True)
 
 
+EMC_CONFIG = "config/ProjectE/custom_emc.json"
+EMC_OVERLAY = "kubejs/data/projecte/pe_custom_conversions/defaults.json"
+EMC_RECIPE = "kubejs/data/botania/recipe/mana_infusion/flint_to_gunpowder.json"
+
+
+def emc_caps(overlay):
+    """Read only the price caps from the verified, pack-owned conversion resource."""
+    caps = {}
+    for entry in overlay["values"]["before"]:
+        fields = set(entry) - {"type", "emc_value"}
+        if entry.get("type") != "projecte:item" or fields not in ({"id"}, {"tag"}):
+            raise ValueError("Invalid EMC cap key")
+        field = fields.pop()
+        name, value = entry[field], entry["emc_value"]
+        if not isinstance(name, str) or not re.fullmatch(r"[a-z0-9_.-]+:[a-z0-9_./-]+", name):
+            raise ValueError("Invalid EMC resource ID")
+        if type(value) is not int or value <= 0 or (field, name) in caps:
+            raise ValueError("Invalid or duplicate EMC cap")
+        caps[field, name] = value
+    if not caps:
+        raise ValueError("Empty EMC caps")
+    return caps
+
+
+def edit_emc_config(data, caps):
+    """Cap identified item/tag prices only; preserve all other entries and metadata."""
+    entries = data["entries"]
+    if not isinstance(entries, list) or not all(isinstance(x, dict) for x in entries):
+        raise ValueError("Unexpected ProjectE custom_emc.json format")
+    seen = set()
+    for entry in entries:
+        keys = set(entry)
+        if keys not in ({"id", "emc"}, {"tag", "emc"}):
+            # Component-specific or unrelated entry: leave it alone.
+            continue
+        field = "id" if "id" in entry else "tag"
+        key = (field, entry[field])
+        if key not in caps:
+            continue
+        if key in seen or type(entry["emc"]) is not int or entry["emc"] < 0:
+            raise ValueError(f"Invalid or duplicate local EMC entry: {key}")
+        seen.add(key)
+        entry["emc"] = min(entry["emc"], caps[key])
+    for key, value in caps.items():
+        if key not in seen:
+            entries.append({key[0]: key[1], "emc": value})
+
+
+def add_emc_balance_changes(remote, targets, changes, preserved, new_manifest, scratch):
+    """Merge only selected EMC caps into live config, with the usual archive/rollback."""
+    if any(name not in targets for name in (EMC_CONFIG, EMC_OVERLAY, EMC_RECIPE)):
+        raise ValueError("EMC balance resources missing from verified pack")
+    overlay_target = targets[EMC_OVERLAY]
+    caps = emc_caps(json.loads(overlay_target.path.read_text("utf-8")))
+    for name in (EMC_OVERLAY, EMC_RECIPE):
+        attrs = remote.file_attrs(name)
+        if attrs is not None and remote.digest(name, attrs) != targets[name].digest:
+            raise ValueError(f"Local balance resource differs from pack; review before applying: {name}")
+    attrs = remote.file_attrs(EMC_CONFIG)
+    if attrs is None:
+        # Normal plan installs the fixed pack config and overlay.
+        return
+    if attrs.st_size > 4 * 1024 * 1024:
+        raise ValueError("Unexpectedly large ProjectE configuration")
+    with remote.sftp.open(remote.path(EMC_CONFIG), "rb") as f:
+        raw = f.read()
+    before = hashlib.sha256(raw).hexdigest()
+    try:
+        data = json.loads(raw)
+        original = json.loads(raw)
+        edit_emc_config(data, caps)
+    except (ValueError, KeyError, TypeError, AttributeError) as exc:
+        raise ValueError(f"Cannot safely merge live ProjectE settings: {exc}") from exc
+    if data == original:
+        print("ProjectE EMC caps already present.", flush=True)
+        return
+    output = (json.dumps(data, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    path = scratch / EMC_CONFIG
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(output)
+    digest = hashlib.sha256(output).hexdigest()
+    targets[EMC_CONFIG] = Target(path, digest, len(output))
+    changes.append(Change(EMC_CONFIG, "replace", before))
+    if EMC_CONFIG in preserved:
+        preserved.remove(EMC_CONFIG)
+    new_manifest[EMC_CONFIG] = digest
+    print(f"Applying {len(caps)} targeted EMC caps, preserving other custom entries.", flush=True)
+
+
 LEGACY_PORTALS = "mods/immersive-portals-neoforge-compat-fork-6.0.7.jar"
 LEGACY_PORTALS_SHA256 = "f500d62e2eb43327bac1f92327bd4f2fbe4980f47ae63924462a6a4f7d129c1b"
 AERONAUTICS_PORTALS = "mods/Immersive-Aeronautics1.1.4-1.21.1-NeoForge.jar"
@@ -525,6 +614,9 @@ def main():
     cleanup_retired = os.environ.get("CLEANUP_RETIRED_CONFIGS") == "true"
     replace_configs = os.environ.get("REPLACE_MODIFIED_CONFIGS") == "true"
     compat_configs = os.environ.get("APPLY_COMPATIBILITY_FIXES") == "true"
+    emc_balance = os.environ.get("APPLY_EMC_BALANCE") == "true"
+    if emc_balance and (cleanup_retired or sync_existing_configs or replace_configs or archive_extra):
+        raise ValueError("EMC balance requires normal preservation mode; uncheck other archive/config modification options")
     if compat_configs and (cleanup_retired or sync_existing_configs or replace_configs or archive_extra):
         raise ValueError("Compatibility fixes require normal preservation mode; uncheck other archive/config modification options")
     if cleanup_retired and (archive_extra or sync_existing_configs or replace_configs):
@@ -561,6 +653,15 @@ def main():
                 if compat_configs:
                     add_compat_config_changes(remote, targets, changes, preserved, new_manifest, Path(scratch))
                     add_legacy_portals_archive(remote, targets, changes, extras, new_manifest)
+                if emc_balance:
+                    add_emc_balance_changes(remote, targets, changes, preserved, new_manifest, Path(scratch))
+                elif not sync_existing_configs:
+                    # Keep both new resources paired with the opt-in EMC migration.
+                    for name in (EMC_OVERLAY, EMC_RECIPE):
+                        if any(c.name == name and c.action == "install" for c in changes):
+                            changes[:] = [c for c in changes if c.name != name]
+                            new_manifest.pop(name, None)
+                            print(f"EMC resource is pending apply_emc_balance: {name}", flush=True)
             report(mode + (" (retired configs only)" if cleanup_retired else ""), targets, changes, preserved, extras, archive_extra)
             if mode == "plan":
                 print("Read-only plan: no remote files changed.")

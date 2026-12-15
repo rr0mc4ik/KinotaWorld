@@ -29,6 +29,10 @@ on:
         description: "Fix two config settings and archive the exact retired Immersive Portals JAR"
         type: boolean
         default: false
+      apply_emc_balance:
+        description: "Apply targeted ProjectE price caps while preserving unrelated custom settings"
+        type: boolean
+        default: false
       sync_existing_configs:
         description: "Allow updating existing pack configs and scripts (OFF keeps them unchanged)"
         type: boolean
@@ -108,6 +112,7 @@ jobs:
           PREVIOUS_PACK_COMMIT: ${{ inputs.previous_pack_commit }}
           CLEANUP_RETIRED_CONFIGS: ${{ inputs.cleanup_retired_configs }}
           APPLY_COMPATIBILITY_FIXES: ${{ inputs.apply_compatibility_fixes }}
+          APPLY_EMC_BALANCE: ${{ inputs.apply_emc_balance }}
           SYNC_EXISTING_CONFIGS: ${{ inputs.sync_existing_configs }}
           REPLACE_MODIFIED_CONFIGS: ${{ inputs.replace_modified_configs }}
         run: python .github/scripts/deploy_server.py --repo . --pack "$RUNNER_TEMP/kinotaworld-server-pack"

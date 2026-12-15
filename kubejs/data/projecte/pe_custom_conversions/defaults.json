@@ -1,0 +1,217 @@
+{
+  "comment": "KinotaWorld EMC balance: targeted fixed values, based on verified conversion warnings.",
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "id": "minecraft:gravel",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:blackstone",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:cobbled_deepslate",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:flint",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:gunpowder",
+        "emc_value": 180
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:coal",
+        "emc_value": 32
+      },
+      {
+        "type": "projecte:item",
+        "tag": "minecraft:creeper_drop_music_discs",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:tube_coral",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:tube_coral_fan",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:tube_coral_block",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:brain_coral",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:brain_coral_fan",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:brain_coral_block",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:bubble_coral",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:bubble_coral_fan",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:bubble_coral_block",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:fire_coral",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:fire_coral_fan",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:fire_coral_block",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:horn_coral",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:horn_coral_fan",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:horn_coral_block",
+        "emc_value": 4
+      },
+      {
+        "type": "projecte:item",
+        "id": "create_connected:music_disc_elevator",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "create_connected:music_disc_interlude",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_11",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_13",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_blocks",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_cat",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_chirp",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_creator",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_creator_music_box",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_far",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_mall",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_mellohi",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_otherside",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_pigstep",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_precipice",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_relic",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_stal",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_strad",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_wait",
+        "emc_value": 1728
+      },
+      {
+        "type": "projecte:item",
+        "id": "minecraft:music_disc_ward",
+        "emc_value": 1728
+      }
+    ]
+  }
+}

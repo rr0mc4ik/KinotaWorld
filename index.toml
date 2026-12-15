@@ -90,7 +90,7 @@ hash = "dda23868ae73efd2b80e01b6baa0038487dd47686487cdf73225cb514d40e9c7"
 
 [[files]]
 file = "config/ProjectE/custom_emc.json"
-hash = "8b4cf277331d756010501c19a6874e1de6e56e3d6c6ee8e62690aef659c7a69e"
+hash = "1a74a9f59e6ba32b58dd8bdb46010c4a174b1c8c101abdbaf1d4f740f82532f9"
 
 [[files]]
 file = "config/ProjectE/mapping.toml"
@@ -5233,6 +5233,10 @@ file = "kubejs/data/botania/recipe/creative/infrangible_platform_extreme.json"
 hash = "6a6cb85aad0ea3ae824ea8ce1180c58967a502b44c6a662a091bb3be8457e66e"
 
 [[files]]
+file = "kubejs/data/botania/recipe/mana_infusion/flint_to_gunpowder.json"
+hash = "72507bee2ee34608ad0e271a88620a8cd2c80a6098d25e39d1c82929569ce540"
+
+[[files]]
 file = "kubejs/data/copycats/physics_block_properties/copycat_catwalk.json"
 hash = "bf2938684a8c144e7fa1f73dc912d8904a97e90cd809d865c797bf2a740ff130"
 
@@ -5395,6 +5399,10 @@ hash = "c993aa8f51cb4ce97d0218cbec253576e54d4d76a6150a163f932868469ced7e"
 [[files]]
 file = "kubejs/data/malum/recipe/spirit_repair/netherite_restoration.json"
 hash = "58eccc834a38bfcbb4e4e4e6e2535266ce5b5074e35e336c5f5446a187b9cf03"
+
+[[files]]
+file = "kubejs/data/projecte/pe_custom_conversions/defaults.json"
+hash = "9d92175a173c3ed54e16fecbae8e659b89abe1a0b70996b3c4d96bc97113df2b"
 
 [[files]]
 file = "kubejs/data/smokeleafindustries/tags/worldgen/biome/has_structure/smokeleaf_house_biomes.json"
