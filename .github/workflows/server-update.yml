@@ -18,9 +18,13 @@ on:
         type: boolean
         default: false
       previous_pack_commit:
-        description: "Optional first sync: commit currently installed on server (for old config cleanup)"
+        description: "Previous pack commit (required for cleanup_retired_configs)"
         type: string
         default: ""
+      cleanup_retired_configs:
+        description: "Cleanup ONLY files removed from previous pack, if original checksum still matches"
+        type: boolean
+        default: false
       sync_existing_configs:
         description: "Allow updating existing pack configs and scripts (OFF keeps them unchanged)"
         type: boolean
@@ -98,6 +102,7 @@ jobs:
           CONFIRMED: ${{ inputs.server_stopped_and_backed_up }}
           ARCHIVE_EXTRA_MODS: ${{ inputs.archive_extra_mods }}
           PREVIOUS_PACK_COMMIT: ${{ inputs.previous_pack_commit }}
+          CLEANUP_RETIRED_CONFIGS: ${{ inputs.cleanup_retired_configs }}
           SYNC_EXISTING_CONFIGS: ${{ inputs.sync_existing_configs }}
           REPLACE_MODIFIED_CONFIGS: ${{ inputs.replace_modified_configs }}
         run: python .github/scripts/deploy_server.py --repo . --pack "$RUNNER_TEMP/kinotaworld-server-pack"

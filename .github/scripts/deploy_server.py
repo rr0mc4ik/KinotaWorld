@@ -296,6 +296,30 @@ def build_plan(remote, targets, previous, archive_extra=False, replace_configs=F
     return changes, preserved, extras, new_manifest
 
 
+def build_retired_cleanup_plan(remote, targets, previous, historical):
+    """Archive only retired non-mod files identical to the selected previous pack."""
+    remote._directory_snapshot.clear()
+    retired = {name: digest for name, digest in historical.items() if name not in targets}
+    changes, preserved = [], []
+    new_manifest = dict(previous)
+    print(f"Checking {len(retired)} retired pack configuration/script paths; no other files will change.", flush=True)
+    for name, expected in sorted(retired.items()):
+        if not managed(name) or name.startswith("mods/"):
+            raise ValueError(f"Unexpected retired configuration path: {name}")
+        a = remote.snapshot_file_attrs(name)
+        if a is None:
+            new_manifest.pop(name, None)
+            continue
+        actual = remote.digest(name, a)
+        if actual == expected:
+            changes.append(Change(name, "archive", actual))
+            new_manifest.pop(name, None)
+        else:
+            preserved.append(name)
+            print(f"Retired file has local edits; preserved: {name}", flush=True)
+    return changes, preserved, [], new_manifest
+
+
 def report(mode, targets, changes, preserved, extras, archive_extra):
     lines = [
         f"## KinotaWorld server update: {mode}",
@@ -406,7 +430,10 @@ def main():
         raise ValueError("Deploy requires the stopped + backed up confirmation")
     archive_extra = os.environ.get("ARCHIVE_EXTRA_MODS") == "true"
     sync_existing_configs = os.environ.get("SYNC_EXISTING_CONFIGS") == "true"
+    cleanup_retired = os.environ.get("CLEANUP_RETIRED_CONFIGS") == "true"
     replace_configs = os.environ.get("REPLACE_MODIFIED_CONFIGS") == "true"
+    if cleanup_retired and (archive_extra or sync_existing_configs or replace_configs):
+        raise ValueError("cleanup_retired_configs runs alone: uncheck the other modification options")
     if replace_configs and not sync_existing_configs:
         raise ValueError("replace_modified_configs requires sync_existing_configs")
     root = os.environ.get("SFTP_REMOTE_DIR") or "/"
@@ -424,13 +451,19 @@ def main():
                 raise ValueError("Target is not an initialized Minecraft server directory (missing server.properties). Check SFTP_REMOTE_DIR.")
             previous = read_manifest(remote)
             baseline = os.environ.get("PREVIOUS_PACK_COMMIT", "").strip()
-            if baseline and remote.file_attrs(MANIFEST) is None:
-                previous.update(historical_configs(args.repo, baseline))
-                print("First sync: loaded exact hashes of previous pack configs.")
-            elif baseline:
-                print("Existing deployment manifest found; previous_pack_commit ignored.")
-            changes, preserved, extras, new_manifest = build_plan(remote, targets, previous, archive_extra, replace_configs, sync_existing_configs)
-            report(mode, targets, changes, preserved, extras, archive_extra)
+            if cleanup_retired:
+                if not baseline:
+                    raise ValueError("cleanup_retired_configs requires previous_pack_commit")
+                historical = historical_configs(args.repo, baseline)
+                changes, preserved, extras, new_manifest = build_retired_cleanup_plan(remote, targets, previous, historical)
+            else:
+                if baseline and remote.file_attrs(MANIFEST) is None:
+                    previous.update(historical_configs(args.repo, baseline))
+                    print("First sync: loaded exact hashes of previous pack configs.")
+                elif baseline:
+                    print("Existing deployment manifest found; previous_pack_commit ignored for normal sync.")
+                changes, preserved, extras, new_manifest = build_plan(remote, targets, previous, archive_extra, replace_configs, sync_existing_configs)
+            report(mode + (" (retired configs only)" if cleanup_retired else ""), targets, changes, preserved, extras, archive_extra)
             if mode == "plan":
                 print("Read-only plan: no remote files changed.")
                 return
