@@ -21,8 +21,12 @@ on:
         description: "Optional first sync: commit currently installed on server (for old config cleanup)"
         type: string
         default: ""
+      sync_existing_configs:
+        description: "Allow updating existing pack configs and scripts (OFF keeps them unchanged)"
+        type: boolean
+        default: false
       replace_modified_configs:
-        description: "Overwrite locally modified pack configs (backup originals)"
+        description: "Only with sync_existing_configs: overwrite locally modified files (backup originals)"
         type: boolean
         default: false
 
@@ -94,5 +98,6 @@ jobs:
           CONFIRMED: ${{ inputs.server_stopped_and_backed_up }}
           ARCHIVE_EXTRA_MODS: ${{ inputs.archive_extra_mods }}
           PREVIOUS_PACK_COMMIT: ${{ inputs.previous_pack_commit }}
+          SYNC_EXISTING_CONFIGS: ${{ inputs.sync_existing_configs }}
           REPLACE_MODIFIED_CONFIGS: ${{ inputs.replace_modified_configs }}
         run: python .github/scripts/deploy_server.py --repo . --pack "$RUNNER_TEMP/kinotaworld-server-pack"

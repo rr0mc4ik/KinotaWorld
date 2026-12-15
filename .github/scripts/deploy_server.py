@@ -212,7 +212,7 @@ class Change:
     before: str | None
 
 
-def build_plan(remote, targets, previous, archive_extra=False, replace_configs=False):
+def build_plan(remote, targets, previous, archive_extra=False, replace_configs=False, sync_existing_configs=False):
     changes, preserved, extras = [], [], []
     new_manifest = {}
     for name, t in sorted(targets.items()):
@@ -223,7 +223,7 @@ def build_plan(remote, targets, previous, archive_extra=False, replace_configs=F
         elif before is None:
             changes.append(Change(name, "install", before))
             new_manifest[name] = t.digest
-        elif name.startswith("mods/") or previous.get(name) == before or replace_configs:
+        elif name.startswith("mods/") or (sync_existing_configs and (previous.get(name) == before or replace_configs)):
             changes.append(Change(name, "replace", before))
             new_manifest[name] = t.digest
         else:
@@ -235,7 +235,7 @@ def build_plan(remote, targets, previous, archive_extra=False, replace_configs=F
         before = remote.digest(name)
         if before is None:
             continue
-        if name.startswith("mods/") or before == previous[name]:
+        if name.startswith("mods/") or (sync_existing_configs and before == previous[name]):
             changes.append(Change(name, "archive", before))
         else:
             preserved.append(name)
@@ -264,7 +264,7 @@ def report(mode, targets, changes, preserved, extras, archive_extra):
         f"- Install: {sum(c.action == 'install' for c in changes)}",
         f"- Replace (archive original): {sum(c.action == 'replace' for c in changes)}",
         f"- Archive: {sum(c.action == 'archive' for c in changes)}",
-        f"- Preserved modified configs: {len(preserved)}",
+        f"- Preserved existing configs/scripts: {len(preserved)}",
         f"- Extra JARs: {len(extras)} ({'archive selected' if archive_extra else 'left unchanged'})",
     ]
     for title, items in [("Planned changes", [f"{c.action}: {c.name}" for c in changes]), ("Preserved configurations", preserved), ("Extra JARs", extras)]:
@@ -363,7 +363,10 @@ def main():
     if mode == "deploy" and os.environ.get("CONFIRMED") != "true":
         raise ValueError("Deploy requires the stopped + backed up confirmation")
     archive_extra = os.environ.get("ARCHIVE_EXTRA_MODS") == "true"
+    sync_existing_configs = os.environ.get("SYNC_EXISTING_CONFIGS") == "true"
     replace_configs = os.environ.get("REPLACE_MODIFIED_CONFIGS") == "true"
+    if replace_configs and not sync_existing_configs:
+        raise ValueError("replace_modified_configs requires sync_existing_configs")
     root = os.environ.get("SFTP_REMOTE_DIR") or "/"
     if not root.startswith("/") or "\\" in root or ".." in PurePosixPath(root).parts:
         raise ValueError("SFTP_REMOTE_DIR must be an absolute path, normally /")
@@ -384,7 +387,7 @@ def main():
                 print("First sync: loaded exact hashes of previous pack configs.")
             elif baseline:
                 print("Existing deployment manifest found; previous_pack_commit ignored.")
-            changes, preserved, extras, new_manifest = build_plan(remote, targets, previous, archive_extra, replace_configs)
+            changes, preserved, extras, new_manifest = build_plan(remote, targets, previous, archive_extra, replace_configs, sync_existing_configs)
             report(mode, targets, changes, preserved, extras, archive_extra)
             if mode == "plan":
                 print("Read-only plan: no remote files changed.")
