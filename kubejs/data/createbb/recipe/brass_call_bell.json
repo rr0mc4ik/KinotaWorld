@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "###"
+  ],
+  "key": {
+    "S": {
+      "tag": "forge:plates/brass"
+    },
+    "#": {
+      "tag": "forge:ingots/brass"
+    }
+  },
+  "result": {
+    "id": "createbb:brass_call_bell",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "createbb:brass_call_bell"
+    }
+  ]
+}

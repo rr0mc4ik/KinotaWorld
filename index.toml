@@ -4362,7 +4362,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/dimdoors-config.json5"
-hash = "22fcbba3f46f1a7659a74e932ff82bde157a81871d180827fb47cd621b2a337b"
+hash = "ef6bd2f8aab350453c24dfec093d716e7ccd5c593b84b860c669d4f6eb1cac61"
 
 [[files]]
 file = "config/dimdoors-config.json5.bak2"
@@ -4838,7 +4838,7 @@ hash = "a00060b0a6d0f9acbd77d6d2f2aeccbb72202d4e7a42121b97307e44681ae7ea"
 
 [[files]]
 file = "config/pneumaticcraft/thirdparty.cfg"
-hash = "1c22010588049656a1c063803be32a68ac063652d862393aa40233aa749cd8c4"
+hash = "8f62ab4228e001f2d5846252b3e89a2adfa692a76ec916888571d83e44ebb231"
 
 [[files]]
 file = "config/ponder-client.toml"
@@ -5207,6 +5207,206 @@ hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 [[files]]
 file = "kubejs/config/web_server.json"
 hash = "0a539dfae934c2eb5e3c97695dc75a74b6957b8395d7e064d0e7a35d61cbabb5"
+
+[[files]]
+file = "kubejs/data/botania/recipe/asg/extreme/asgardandelion.json"
+hash = "c5d25943a034645363f5d93eca8beac403204e6347b840d551e07c9ef082a2ca"
+
+[[files]]
+file = "kubejs/data/botania/recipe/asg/mechanical/asgardandelion.json"
+hash = "38a84d96d9c0b0466310a2b1e81b8b04170700ae6086f14649856d5af27f4033"
+
+[[files]]
+file = "kubejs/data/botania/recipe/creative/creative_corporea_spark_extreme.json"
+hash = "fc86651177bfd9a60739202e64d8e948b0d8f3bf7deaa672ed86d91f7a4aa34c"
+
+[[files]]
+file = "kubejs/data/botania/recipe/creative/creative_mana_tablet_extreme.json"
+hash = "b12d33d0a101069eb94b0de5032e3ec1f406545eda19648f6d87a92a45b6fc5e"
+
+[[files]]
+file = "kubejs/data/botania/recipe/creative/creative_pool_extreme.json"
+hash = "5719b62c7efff11bcbd0fbbe5aaf40b83ca59e164110480403786fa8dc8ee034"
+
+[[files]]
+file = "kubejs/data/botania/recipe/creative/infrangible_platform_extreme.json"
+hash = "6a6cb85aad0ea3ae824ea8ce1180c58967a502b44c6a662a091bb3be8457e66e"
+
+[[files]]
+file = "kubejs/data/copycats/physics_block_properties/copycat_catwalk.json"
+hash = "bf2938684a8c144e7fa1f73dc912d8904a97e90cd809d865c797bf2a740ff130"
+
+[[files]]
+file = "kubejs/data/create/tags/block/wrench_pickup.json"
+hash = "50d26254ca3d5183041153ca467b17ce23b032f79bc5011cdca075725eb5dab3"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_amber_fan_dyeing_catalyst.json"
+hash = "43436ddf44d82a95ea60a180de6b0b2ae1c818674f86e2e935f759cd95b4fbe6"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_aqua_fan_dyeing_catalyst.json"
+hash = "04b8d46456c2ed52689d1f7061fe06f7180f8508a0dba570ed9b7e49381b85ec"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_beige_fan_dyeing_catalyst.json"
+hash = "9fd3c28c4eaa6792f2e0a43571c95e8fb6e5c6596d8c25bfaa6342e6f4a9d275"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_coral_fan_dyeing_catalyst.json"
+hash = "ef432e27165d09ab47958ac092fde4e27096fbe7afa9c9a8f76f326781ac0f89"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_forest_fan_dyeing_catalyst.json"
+hash = "c6cc8eca2ec89221f8a5063f32728e6207a4b2661e045737462dcbac0ec4fa37"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_ginger_fan_dyeing_catalyst.json"
+hash = "715c7f8493bc9b3979d4191202f1d37d199df4cd6ec67f6fe7d82b2eb3d1d07b"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_indigo_fan_dyeing_catalyst.json"
+hash = "dcbe2f2384baf7cf5fd02fe05df2612af0aec53186762acd238fe9a94be03b35"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_maroon_fan_dyeing_catalyst.json"
+hash = "8b3703373fd13eb45d9cf01b1a3f01ba33bd41d0bb5a84f79f445ab10ded0f5c"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_mint_fan_dyeing_catalyst.json"
+hash = "8bf5d177dce9475104bd625bef6ad56dba1afa2eff1da2db494a96588016cebf"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_navy_fan_dyeing_catalyst.json"
+hash = "260ee76a49067fb49aa3d136aa3558a78c96f00d60dd2e70af6c7e951cd28315"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_olive_fan_dyeing_catalyst.json"
+hash = "a61d0f6fbff00c2d983846fd07e1309b1bb5aef0eed58c56b446dbe85aec8f3a"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_rose_fan_dyeing_catalyst.json"
+hash = "46c8d5ac251ebf1b1e77fe70684b02c1832e8ae6028f1f9a13b119a8af566b5c"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_slate_fan_dyeing_catalyst.json"
+hash = "5695b5330818143b1563a8027ca540757208c5ac43c0e0a31739e3604eef1d0e"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_tan_fan_dyeing_catalyst.json"
+hash = "eefcc6ec99a529606bda87c7d904fca169f7efe6ca546d19b5c98d8c785402fc"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_teal_fan_dyeing_catalyst.json"
+hash = "d98d56fcab901e3f6cf2a401c33924e8844031250eac8829191753d05abb4b01"
+
+[[files]]
+file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_verdant_fan_dyeing_catalyst.json"
+hash = "0c4119d65eef8830d1953c1d55ea4e61e2fef9549023e734bb6a1b12387c4c26"
+
+[[files]]
+file = "kubejs/data/createbb/loot_table/blocks/brass_call_bell.json"
+hash = "16962052c399634022e52aaca575794f25b9c06422012be78b76c0fe13f4d958"
+
+[[files]]
+file = "kubejs/data/createbb/loot_table/blocks/trapped_brass_call_bell.json"
+hash = "2ca44f8bf2a894fd893cbba0e517ea40dd24027756b477839b865fc50e6fafbf"
+
+[[files]]
+file = "kubejs/data/createbb/recipe/brass_call_bell.json"
+hash = "bdf948a10f995d12ffec585f40eb22e9a507549a4469ab4815c3f6b9af5c35ec"
+
+[[files]]
+file = "kubejs/data/createbb/recipe/brass_call_bell_stonecutting.json"
+hash = "3bec8760ee76441c4eb77cc1d315fb2964466ca64ce78fc0ebf0c8b34b4bf522"
+
+[[files]]
+file = "kubejs/data/createbb/recipe/match.json"
+hash = "fa1baa70f1c38746e47b1a087a28139a4aebf002ffda069f0742a33d205cece7"
+
+[[files]]
+file = "kubejs/data/createbb/recipe/smelt_copper_dust.json"
+hash = "adcee54ecb91238fdd3adcc6bce398848466a96b7106bfe247fc166bac15a55a"
+
+[[files]]
+file = "kubejs/data/createbb/recipe/smelt_zinc_dust.json"
+hash = "403e8f54611db593a4ae878cf6cc4c0b9da02e53ba848c80e42319a1cf6665fd"
+
+[[files]]
+file = "kubejs/data/createbb/recipe/trapped_brass_call_bell.json"
+hash = "844fb9879e0d87d59f68e039e37108ee3405993da865b624944208bc4f5078c0"
+
+[[files]]
+file = "kubejs/data/hexautomata/recipe/brainsweep/focus_bundle_alt.json"
+hash = "bb85333622804ca7d173831a7f93a95266ccead54eb66126e9f43191dc50318b"
+
+[[files]]
+file = "kubejs/data/kinotaworld/tags/block/optional_copycat_catwalk.json"
+hash = "b60320c61d9b19c421029b1f3c84f1c4f5dbc8d00dfa312bf412c37fb99e44ed"
+
+[[files]]
+file = "kubejs/data/malum/recipe/create/milling/grim_talc.json"
+hash = "acbb1c2283c72577b7fd24ce3f1801031313366850f58592db2bc257ecbd4a28"
+
+[[files]]
+file = "kubejs/data/malum/recipe/malum/spirit_repair/botania/elementium.json"
+hash = "b58fd8eded1e652a00ef52dc795a105798bc964d28f98e46d4c02d821d6c2b49"
+
+[[files]]
+file = "kubejs/data/malum/recipe/malum/spirit_repair/botania/manasteel.json"
+hash = "ea1c2358b22b5055b2d15622f585865cead94369a23e25ea94ae5267e3b220b5"
+
+[[files]]
+file = "kubejs/data/malum/recipe/malum/spirit_repair/botania/terrasteel.json"
+hash = "53358652d58d03cc26f7c3f73186cd5d52ebd9079340a790e665a81a88ff52fd"
+
+[[files]]
+file = "kubejs/data/malum/recipe/malum/spirit_repair/occultism/gold_chalk.json"
+hash = "ebcb8c9b6e43544494d3579d00ced5ee168d6e37540315e7434d2ff4dd4b87fb"
+
+[[files]]
+file = "kubejs/data/malum/recipe/malum/spirit_repair/occultism/purple_chalk.json"
+hash = "67adfb75a44ba672021765859d2a9a738ccb2f228eeb13fa68cedc032df323d0"
+
+[[files]]
+file = "kubejs/data/malum/recipe/malum/spirit_repair/occultism/red_chalk.json"
+hash = "4c9d893b1afab6d919daee9f9136b5cea3d8d6cbacecb4b51212f83ba6ff6c8e"
+
+[[files]]
+file = "kubejs/data/malum/recipe/malum/spirit_repair/occultism/white_chalk.json"
+hash = "0b69d329cd5e55053a94b8f0efb3f11818198d9d5a798deee9ab207cce33628a"
+
+[[files]]
+file = "kubejs/data/malum/recipe/spirit_repair/diamond_restoration.json"
+hash = "6d7543cfe76f3a58f7c604f53d80faa6e19c03ea5928c2e1f81118197b3af09b"
+
+[[files]]
+file = "kubejs/data/malum/recipe/spirit_repair/flint_restoration.json"
+hash = "cd6b2a29ff874a749cfd5c0ad5be50f6d008b7319db021121e45e3497343bca1"
+
+[[files]]
+file = "kubejs/data/malum/recipe/spirit_repair/gold_restoration.json"
+hash = "7373ea0860182824bb7ed04db33e849342e2856cf02bd29e036dca6012f9c2ae"
+
+[[files]]
+file = "kubejs/data/malum/recipe/spirit_repair/iron_restoration.json"
+hash = "c993aa8f51cb4ce97d0218cbec253576e54d4d76a6150a163f932868469ced7e"
+
+[[files]]
+file = "kubejs/data/malum/recipe/spirit_repair/netherite_restoration.json"
+hash = "58eccc834a38bfcbb4e4e4e6e2535266ce5b5074e35e336c5f5446a187b9cf03"
+
+[[files]]
+file = "kubejs/data/smokeleafindustries/tags/worldgen/biome/has_structure/smokeleaf_house_biomes.json"
+hash = "3b5f1a7ed9627a2393fad5c7950896e05db76cf94db094ef7f2684efebbf1bf3"
+
+[[files]]
+file = "kubejs/data/spectrum/recipe/mod_integration/hexcasting/fusion_shrine/charged_amethyst_from_amethyst_shard_fusion.json"
+hash = "d70acbef6b9408802a00bae83348f24f77a2d1767e7894be264c3eef2aac4762"
+
+[[files]]
+file = "kubejs/data/thaumictinkerer/recipe/arcane_workbench/mob_magnet.json"
+hash = "18825f9730715165321e2e323f346a8dbcf483c8da4bc3137efa03733e436f3f"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"

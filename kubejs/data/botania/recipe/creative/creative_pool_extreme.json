@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:and",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "avaritia"
+        },
+        {
+          "type": "botania:module_enabled",
+          "module": "creative"
+        }
+      ]
+    }
+  ],
+  "type": "avaritia:extreme_shaped",
+  "key": {
+    "C": {
+      "item": "botania:mana_pool"
+    },
+    "E": {
+      "item": "botania:dragonstone_block"
+    },
+    "F": {
+      "item": "botania:mana_tablet"
+    },
+    "N": {
+      "item": "botania:terrasteel_block"
+    },
+    "X": {
+      "item": "botania:life_essence"
+    },
+    "Y": {
+      "item": "botania:fabulous_pool"
+    }
+  },
+  "pattern": [
+    "NNNNNNNNN",
+    "NXCXYXCXN",
+    "NCXEYEXCN",
+    "NXEEYEEXN",
+    "YYYYFYYYY",
+    "NXEEYEEXN",
+    "NCXEYEXCN",
+    "NXCXYXCXN",
+    "NNNNNNNNN"
+  ],
+  "result": {
+    "count": 1,
+    "id": "botania:creative_pool"
+  }
+}

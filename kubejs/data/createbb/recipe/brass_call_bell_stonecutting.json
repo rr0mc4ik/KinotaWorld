@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "tag": "forge:storage_blocks/brass"
+  },
+  "result": {
+    "id": "createbb:brass_call_bell",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "createbb:brass_call_bell"
+    }
+  ]
+}

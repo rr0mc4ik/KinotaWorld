@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "remove": [
+    "createbb:brass_call_bell",
+    "createbb:trapped_brass_call_bell"
+  ],
+  "values": [
+    {
+      "id": "createbb:brass_call_bell",
+      "required": false
+    },
+    {
+      "id": "createbb:trapped_brass_call_bell",
+      "required": false
+    }
+  ]
+}

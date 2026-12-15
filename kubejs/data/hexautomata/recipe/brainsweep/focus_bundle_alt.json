@@ -1,0 +1,15 @@
+{
+  "type": "hexcasting:brainsweep",
+  "blockIn": {
+    "type": "hexcasting:block",
+    "block": "beacon"
+  },
+  "cost": 100000,
+  "entityIn": {
+    "type": "hexcasting:entity_tag",
+    "tag": "#hexautomata:multi_threaded"
+  },
+  "result": {
+    "Name": "hexautomata:focus_bundle"
+  }
+}

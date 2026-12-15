@@ -1,0 +1,66 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "vis": 4,
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 20
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 15
+    }
+  ],
+  "pattern": [
+    " A ",
+    "BCD",
+    "EFG"
+  ],
+  "key": {
+    "A": [
+      {
+        "item": "minecraft:gold_ingot"
+      },
+      {
+        "tag": "c:ingots/copper"
+      }
+    ],
+    "B": {
+      "item": "thaumaturge:crystal_aer"
+    },
+    "C": [
+      {
+        "item": "minecraft:gold_ingot"
+      },
+      {
+        "tag": "c:ingots/copper"
+      }
+    ],
+    "D": {
+      "item": "thaumaturge:crystal_terra"
+    },
+    "E": {
+      "item": "thaumaturge:log_greatwood"
+    },
+    "F": {
+      "item": "thaumictinkerer:focus_telekinesis"
+    },
+    "G": {
+      "item": "thaumaturge:log_greatwood"
+    }
+  },
+  "result": {
+    "id": "thaumictinkerer:corporeal_attractor"
+  },
+  "research": {
+    "entry": "thaumictinkerer:magnets"
+  }
+}

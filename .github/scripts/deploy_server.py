@@ -14,6 +14,7 @@ import stat
 import subprocess
 import sys
 import time
+import tempfile
 import tomllib
 from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
@@ -296,6 +297,97 @@ def build_plan(remote, targets, previous, archive_extra=False, replace_configs=F
     return changes, preserved, extras, new_manifest
 
 
+COMPAT_CONFIGS = (
+    "config/dimdoors-config.json5",
+    "config/pneumaticcraft/thirdparty.cfg",
+)
+DIMENSIONAL_DOORS = (
+    "minecraft:oak_door", "minecraft:spruce_door", "minecraft:jungle_door",
+    "minecraft:dark_oak_door", "minecraft:mangrove_door",
+)
+
+
+def edit_compat_config(name, data):
+    """Change only the identified settings, leaving every other setting intact."""
+    if name == COMPAT_CONFIGS[0]:
+        door_list = data["doors"]["doorList"]
+        if door_list["mode"] != "ENABLE":
+            raise ValueError("Door list is not in ENABLE mode; inspect manually")
+        doors = door_list["doors"]
+        if not isinstance(doors, list) or not all(isinstance(x, str) for x in doors):
+            raise ValueError("Unexpected door list format")
+        doors.extend(x for x in DIMENSIONAL_DOORS if x not in doors)
+    elif name == COMPAT_CONFIGS[1]:
+        enabled = data["enabled_mods"]
+        if type(enabled["botania"]) is not bool:
+            raise ValueError("Unexpected Botania integration setting")
+        enabled["botania"] = False
+    else:
+        raise ValueError("Unexpected compatibility config")
+
+
+def add_compat_config_changes(remote, targets, changes, preserved, new_manifest, scratch):
+    """Use exact live bytes as the starting point. Never replace other config settings."""
+    for name in COMPAT_CONFIGS:
+        if name not in targets:
+            raise ValueError(f"Missing compatibility config from pack: {name}")
+        attrs = remote.file_attrs(name)
+        if attrs is None:
+            # Normal deployment already plans installing the fixed pack version.
+            continue
+        if attrs.st_size > 1024 * 1024:
+            raise ValueError(f"Unexpectedly large config: {name}")
+        with remote.sftp.open(remote.path(name), "rb") as f:
+            raw = f.read()
+        before = hashlib.sha256(raw).hexdigest()
+        try:
+            data = json.loads(raw)
+            original = json.loads(raw)
+            edit_compat_config(name, data)
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
+            print(f"Compatibility config preserved (manual edit needed): {name}: {exc}", flush=True)
+            continue
+        if data == original:
+            print(f"Compatibility config already fixed: {name}", flush=True)
+            continue
+        output = (json.dumps(data, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+        path = scratch / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(output)
+        digest = hashlib.sha256(output).hexdigest()
+        targets[name] = Target(path, digest, len(output))
+        changes.append(Change(name, "replace", before))
+        if name in preserved:
+            preserved.remove(name)
+        new_manifest[name] = digest
+        print(f"Applying only the compatibility setting in {name}", flush=True)
+
+
+LEGACY_PORTALS = "mods/immersive-portals-neoforge-compat-fork-6.0.7.jar"
+LEGACY_PORTALS_SHA256 = "f500d62e2eb43327bac1f92327bd4f2fbe4980f47ae63924462a6a4f7d129c1b"
+AERONAUTICS_PORTALS = "mods/Immersive-Aeronautics1.1.4-1.21.1-NeoForge.jar"
+
+
+def add_legacy_portals_archive(remote, targets, changes, extras, new_manifest):
+    """Archive only the exact retired JAR if its replacement is in the verified pack."""
+    if LEGACY_PORTALS in targets or AERONAUTICS_PORTALS not in targets:
+        return
+    if any(c.name == LEGACY_PORTALS for c in changes):
+        return
+    attrs = remote.file_attrs(LEGACY_PORTALS)
+    if attrs is None:
+        return
+    actual = remote.digest(LEGACY_PORTALS, attrs)
+    if actual != LEGACY_PORTALS_SHA256:
+        print("Legacy portals JAR has a different checksum; preserved for manual review.", flush=True)
+        return
+    changes.append(Change(LEGACY_PORTALS, "archive", actual))
+    if LEGACY_PORTALS in extras:
+        extras.remove(LEGACY_PORTALS)
+    new_manifest.pop(LEGACY_PORTALS, None)
+    print("Archiving exact previously retired Immersive Portals JAR; other extra mods preserved.", flush=True)
+
+
 def build_retired_cleanup_plan(remote, targets, previous, historical):
     """Archive only retired non-mod files identical to the selected previous pack."""
     remote._directory_snapshot.clear()
@@ -432,6 +524,9 @@ def main():
     sync_existing_configs = os.environ.get("SYNC_EXISTING_CONFIGS") == "true"
     cleanup_retired = os.environ.get("CLEANUP_RETIRED_CONFIGS") == "true"
     replace_configs = os.environ.get("REPLACE_MODIFIED_CONFIGS") == "true"
+    compat_configs = os.environ.get("APPLY_COMPATIBILITY_FIXES") == "true"
+    if compat_configs and (cleanup_retired or sync_existing_configs or replace_configs or archive_extra):
+        raise ValueError("Compatibility fixes require normal preservation mode; uncheck other archive/config modification options")
     if cleanup_retired and (archive_extra or sync_existing_configs or replace_configs):
         raise ValueError("cleanup_retired_configs runs alone: uncheck the other modification options")
     if replace_configs and not sync_existing_configs:
@@ -444,7 +539,7 @@ def main():
     print(f"Verified {len(targets)} server pack files.", flush=True)
     client = connect()
     try:
-        with client.open_sftp() as sftp:
+        with client.open_sftp() as sftp, tempfile.TemporaryDirectory() as scratch:
             sftp.get_channel().settimeout(120)
             remote = Remote(sftp, root)
             if remote.file_attrs("server.properties") is None:
@@ -463,6 +558,9 @@ def main():
                 elif baseline:
                     print("Existing deployment manifest found; previous_pack_commit ignored for normal sync.")
                 changes, preserved, extras, new_manifest = build_plan(remote, targets, previous, archive_extra, replace_configs, sync_existing_configs)
+                if compat_configs:
+                    add_compat_config_changes(remote, targets, changes, preserved, new_manifest, Path(scratch))
+                    add_legacy_portals_archive(remote, targets, changes, extras, new_manifest)
             report(mode + (" (retired configs only)" if cleanup_retired else ""), targets, changes, preserved, extras, archive_extra)
             if mode == "plan":
                 print("Read-only plan: no remote files changed.")

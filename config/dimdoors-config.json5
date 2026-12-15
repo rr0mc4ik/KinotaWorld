@@ -6,7 +6,7 @@
     "riftGrowthSpeed": 1.0,
     "enableRiftDecay": true,
     "depthSpreadFactor": 20,
-    "endermanSpawnChance": 5.0E-5,
+    "endermanSpawnChance": 5e-05,
     "endermanAggressiveChance": 0.5,
     "enableDebugMessages": false
   },
@@ -57,7 +57,12 @@
       "doors": [
         "dimdoors:gold_door",
         "dimdoors:quartz_door",
-        "minecraft:iron_door"
+        "minecraft:iron_door",
+        "minecraft:oak_door",
+        "minecraft:spruce_door",
+        "minecraft:jungle_door",
+        "minecraft:dark_oak_door",
+        "minecraft:mangrove_door"
       ]
     },
     "placeRiftsInCreativeMode": true

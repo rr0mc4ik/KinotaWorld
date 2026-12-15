@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "B",
+    "R"
+  ],
+  "key": {
+    "B": {
+      "item": "createbb:brass_call_bell"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "id": "createbb:trapped_brass_call_bell",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "createbb:brass_call_bell"
+    },
+    {
+      "type": "neoforge:item_exists",
+      "item": "createbb:trapped_brass_call_bell"
+    }
+  ]
+}
