@@ -102,6 +102,7 @@ class Remote:
     def __init__(self, sftp, root):
         self.sftp = sftp
         self.root = root
+        self._directory_snapshot = {}
 
     def path(self, name):
         return posixpath.join(self.root, clean_path(name))
@@ -111,6 +112,30 @@ class Remote:
             return self.sftp.lstat(self.path(name))
         except FileNotFoundError:
             return None
+
+    def snapshot_dir(self, name=""):
+        """Cache directory attributes only during the read-only planning phase."""
+        if name in self._directory_snapshot:
+            return self._directory_snapshot[name]
+        if name:
+            parent, leaf = posixpath.split(clean_path(name))
+            a = self.snapshot_dir(parent).get(leaf)
+            if a is None:
+                self._directory_snapshot[name] = {}
+                return {}
+            if not stat.S_ISDIR(a.st_mode):
+                raise ValueError(f"Non-directory/symlink in remote path: {name}")
+        listing = self.sftp.listdir_attr(self.path(name) if name else self.root)
+        entries = {a.filename: a for a in listing}
+        self._directory_snapshot[name] = entries
+        return entries
+
+    def snapshot_file_attrs(self, name):
+        parent, leaf = posixpath.split(clean_path(name))
+        a = self.snapshot_dir(parent).get(leaf)
+        if a is not None and not stat.S_ISREG(a.st_mode):
+            raise ValueError(f"Not a regular remote file: {name}")
+        return a
 
     def check_parents(self, name, create=False):
         parts = PurePosixPath(clean_path(name)).parts[:-1]
@@ -138,7 +163,7 @@ class Remote:
             return None
         with self.sftp.open(self.path(name), "rb") as f:
             if a.st_size:
-                f.prefetch(file_size=a.st_size, max_concurrent_requests=16)
+                f.prefetch(file_size=a.st_size, max_concurrent_requests=32)
             return hash_stream(f)
 
     def read_json(self, name):
@@ -213,10 +238,23 @@ class Change:
 
 
 def build_plan(remote, targets, previous, archive_extra=False, replace_configs=False, sync_existing_configs=False):
+    remote._directory_snapshot.clear()
     changes, preserved, extras = [], [], []
     new_manifest = {}
-    for name, t in sorted(targets.items()):
-        a = remote.file_attrs(name)
+    total = len(targets)
+    for i, (name, t) in enumerate(sorted(targets.items()), 1):
+        if i == 1 or i % 50 == 0 or i == total:
+            print(f"Checking {i}/{total}: {name}", flush=True)
+        a = remote.snapshot_file_attrs(name)
+        # In preservation mode there is no reason to download existing configuration
+        # files: they will never be changed or deleted, irrespective of their hash.
+        if a is not None and not name.startswith("mods/") and not sync_existing_configs:
+            preserved.append(name)
+            if name in previous:
+                new_manifest[name] = previous[name]
+            continue
+        if a is not None and name.startswith("mods/"):
+            print(f"Verifying JAR {name} ({a.st_size / 1048576:.1f} MiB)", flush=True)
         before = remote.digest(name, a) if a is not None else None
         if before == t.digest:
             new_manifest[name] = t.digest
@@ -232,28 +270,29 @@ def build_plan(remote, targets, previous, archive_extra=False, replace_configs=F
                 new_manifest[name] = previous[name]
 
     for name in sorted(previous.keys() - targets.keys()):
-        before = remote.digest(name)
-        if before is None:
+        a = remote.snapshot_file_attrs(name)
+        if a is None:
             continue
+        if not name.startswith("mods/") and not sync_existing_configs:
+            preserved.append(name)
+            new_manifest[name] = previous[name]
+            continue
+        before = remote.digest(name, a)
         if name.startswith("mods/") or (sync_existing_configs and before == previous[name]):
             changes.append(Change(name, "archive", before))
         else:
             preserved.append(name)
             new_manifest[name] = previous[name]
 
-    a = remote.attrs("mods")
-    if a is not None:
-        if not stat.S_ISDIR(a.st_mode):
-            raise ValueError("Remote mods path is not a directory")
-        for f in remote.sftp.listdir_attr(remote.path("mods")):
-            name = "mods/" + clean_path(f.filename)
-            if not f.filename.lower().endswith(".jar") or name in targets or name in previous:
-                continue
-            if not stat.S_ISREG(f.st_mode):
-                raise ValueError(f"Unexpected non-regular JAR: {name}")
-            extras.append(name)
-            if archive_extra:
-                changes.append(Change(name, "archive", remote.digest(name, f)))
+    for f in remote.snapshot_dir("mods").values():
+        name = "mods/" + clean_path(f.filename)
+        if not f.filename.lower().endswith(".jar") or name in targets or name in previous:
+            continue
+        if not stat.S_ISREG(f.st_mode):
+            raise ValueError(f"Unexpected non-regular JAR: {name}")
+        extras.append(name)
+        if archive_extra:
+            changes.append(Change(name, "archive", remote.digest(name, f)))
     return changes, preserved, extras, new_manifest
 
 
@@ -269,7 +308,10 @@ def report(mode, targets, changes, preserved, extras, archive_extra):
     ]
     for title, items in [("Planned changes", [f"{c.action}: {c.name}" for c in changes]), ("Preserved configurations", preserved), ("Extra JARs", extras)]:
         if items:
-            lines += ["", f"### {title}", *[f"- `{n}`" for n in items]]
+            shown = items[:40] if title == "Preserved configurations" else items
+            lines += ["", f"### {title}", *[f"- `{n}`" for n in shown]]
+            if len(shown) < len(items):
+                lines.append(f"- ... and {len(items) - len(shown)} more preserved files.")
     output = "\n".join(lines) + "\n"
     print(output, flush=True)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
