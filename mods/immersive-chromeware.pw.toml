@@ -1,8 +1,12 @@
 name = "Immersive Chromeware"
-filename = "immersive-chromeware-1.0.6.2.jar"
+filename = "immersive-chromeware-3.0.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha512"
-hash = "0731a6885082eca9459bf25251fa752dfd436cac84d995df314e6e1188933b739c03c734631daa9936f81d54b23d5a7565c477801dfef01b93e0def0ea41588c"
-url = "https://github.com/rr0mc4ik/KinotaWorld/releases/download/v1.0.0/immersive-chromeware-1.0.6.2.jar"
+hash-format = "sha1"
+hash = "343b245dfa6d9b15993a2c566b33d6a846866143"
+url = "https://edge.forgecdn.net/files/10147/324/immersive-chromeware-3.0.0.jar"
+
+[update.curseforge]
+file-id = 10147324
+project-id = 1814397

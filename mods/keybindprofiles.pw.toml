@@ -1,0 +1,12 @@
+name = "KeyBindProfiles"
+filename = "keybindprofiles-1.1.1+neoforge-mc1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "01660ad5e145cbc0759973cdceac33cc331ab3a9d911ab40f34c50f90447b323dae8eaa01fc5c510bac1d6c43b44ef0a2c498954289a629444e13fb6a299fe3d"
+url = "https://cdn.modrinth.com/data/6g9J441m/versions/3IKpp5E4/keybindprofiles-1.1.1%2Bneoforge-mc1.21.1.jar"
+
+[update.modrinth]
+mod-id = "6g9J441m"
+version = "3IKpp5E4"

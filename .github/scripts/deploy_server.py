@@ -477,6 +477,141 @@ def add_legacy_portals_archive(remote, targets, changes, extras, new_manifest):
     print("Archiving exact previously retired Immersive Portals JAR; other extra mods preserved.", flush=True)
 
 
+
+def add_launch_fixes(remote, targets, changes, preserved, new_manifest, scratch):
+    """Merge selected live settings, keeping the ordinary config preservation policy."""
+    from launch_fixes import DIMDOORS, edit_auth, edit_dimdoors, world_directory
+
+    def read_small(name):
+        attrs = remote.file_attrs(name)
+        if attrs is None:
+            return None
+        if attrs.st_size > 1024 * 1024:
+            raise ValueError(f"Unexpectedly large configuration: {name}")
+        with remote.sftp.open(remote.path(name), "rb") as f:
+            return f.read()
+
+    properties = read_small("server.properties")
+    if properties is None:
+        raise ValueError("Missing server.properties")
+    auth_name = world_directory(properties) + "/serverconfig/DirectAuth-config.json"
+    if DIMDOORS not in targets:
+        raise ValueError("DimDoors config missing from verified pack")
+    for name, edit in ((auth_name, edit_auth), (DIMDOORS, edit_dimdoors)):
+        raw = read_small(name)
+        if raw is None:
+            if name == DIMDOORS and any(c.name == name and c.action == "install" for c in changes):
+                continue
+            raise ValueError(f"Missing {name}; start the server once or edit it manually")
+        try:
+            output = edit(raw)
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
+            raise ValueError(f"Cannot safely merge {name}: {exc}") from exc
+        if raw == output:
+            print(f"Launch setting already correct: {name}", flush=True)
+            continue
+        if any(c.name == name for c in changes):
+            raise ValueError(f"Conflicting planned change: {name}")
+        path = scratch / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(output)
+        digest = hashlib.sha256(output).hexdigest()
+        targets[name] = Target(path, digest, len(output))
+        changes.append(Change(name, "replace", hashlib.sha256(raw).hexdigest()))
+        if name in preserved:
+            preserved.remove(name)
+        if name == DIMDOORS:
+            new_manifest[name] = digest
+        # The world configuration is deliberately excluded from the pack manifest.
+        print(f"Applying targeted launch setting: {name}", flush=True)
+
+
+def archive_legacy_pack_jars(remote, targets, changes, extras, new_manifest):
+    """Retire exact known old JARs even if they predate the deployment manifest."""
+    legacy = (
+        ("mods/chromeware-1.3.0.jar", "mods/chromeware-1.4.3.jar",
+         "sha1", "d5a72c1d3f0a121e93da10cd6d7149fee0a9af9f"),
+        ("mods/immersive-chromeware-1.0.6.2.jar", "mods/immersive-chromeware-3.0.0.jar",
+         "sha512", "0731a6885082eca9459bf25251fa752dfd436cac84d995df314e6e1188933b739c03c734631daa9936f81d54b23d5a7565c477801dfef01b93e0def0ea41588c"),
+    )
+    legacy += (
+        ("mods/mekanismupgradepatch-1.0.0.jar", "mods/Mekanism-1.21.1-10.7.19.85.jar",
+         "sha512", "72ba5aa4d04a7a901dc136ef9499cd534b3b179768b33dc9510264f527047c5f727ebb993d85c48abcbe6495c147623a699e95d4b1891844480864282f4c0041"),
+    )
+    for old, replacement, algorithm, expected in legacy:
+        if replacement not in targets or old in targets:
+            continue
+        planned = next((c for c in changes if c.name == old), None)
+        if planned is not None:
+            if old == "mods/mekanismupgradepatch-1.0.0.jar" and (
+                planned.action != "archive" or planned.before != "89dd4f5c2176e298bebd7f43ddf7c3033d982e2d823768ec8f696612ca83a317"
+            ):
+                raise ValueError(f"Retired Mekanism patch differs from pack; review manually: {old}")
+            continue
+        attrs = remote.file_attrs(old)
+        if attrs is None:
+            continue
+        with remote.sftp.open(remote.path(old), "rb") as f:
+            h_old, h_sha256 = hashlib.new(algorithm), hashlib.sha256()
+            for chunk in iter(lambda: f.read(1024 * 1024), b""):
+                h_old.update(chunk)
+                h_sha256.update(chunk)
+        if h_old.hexdigest() != expected:
+            raise ValueError(f"Retired JAR differs from pack; review manually: {old}")
+        changes.append(Change(old, "archive", h_sha256.hexdigest()))
+        if old in extras:
+            extras.remove(old)
+        new_manifest.pop(old, None)
+        print(f"Archiving verified retired JAR: {old}", flush=True)
+
+
+def add_review_config_changes(remote, targets, changes, preserved, new_manifest, scratch, sable, jade):
+    """Apply only selected Sable/Jade settings to the live configuration."""
+    from launch_fixes import edit_sable, edit_jade
+
+    options = []
+    if sable:
+        options.append(("config/sable-common.toml", edit_sable, False))
+    if jade:
+        options.append(("config/jade/server-plugin-overrides.json", edit_jade, True))
+    for name, edit, allow_create in options:
+        attrs = remote.file_attrs(name)
+        if attrs is None:
+            if any(c.name == name and c.action == "install" for c in changes):
+                # The verified pack already contains the updated Sable defaults.
+                continue
+            if not allow_create:
+                raise ValueError(f"Missing {name}; check the server configuration")
+            raw = None
+        else:
+            if attrs.st_size > 1024 * 1024:
+                raise ValueError(f"Unexpectedly large configuration: {name}")
+            with remote.sftp.open(remote.path(name), "rb") as f:
+                raw = f.read()
+        try:
+            output = edit(raw)
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
+            raise ValueError(f"Cannot safely merge {name}: {exc}") from exc
+        if raw == output:
+            print(f"Review setting already correct: {name}", flush=True)
+            continue
+        if any(c.name == name for c in changes):
+            raise ValueError(f"Conflicting planned change: {name}")
+        path = scratch / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(output)
+        digest = hashlib.sha256(output).hexdigest()
+        targets[name] = Target(path, digest, len(output))
+        before = hashlib.sha256(raw).hexdigest() if raw is not None else None
+        changes.append(Change(name, "replace" if raw is not None else "install", before))
+        if name in preserved:
+            preserved.remove(name)
+        # Keep server-only overrides outside the pack manifest unless already managed.
+        if name == "config/sable-common.toml" or name in new_manifest:
+            new_manifest[name] = digest
+        print(f"Applying selected review settings: {name}", flush=True)
+
+
 def build_retired_cleanup_plan(remote, targets, previous, historical):
     """Archive only retired non-mod files identical to the selected previous pack."""
     remote._directory_snapshot.clear()
@@ -615,6 +750,13 @@ def main():
     replace_configs = os.environ.get("REPLACE_MODIFIED_CONFIGS") == "true"
     compat_configs = os.environ.get("APPLY_COMPATIBILITY_FIXES") == "true"
     emc_balance = os.environ.get("APPLY_EMC_BALANCE") == "true"
+    launch_fixes = os.environ.get("APPLY_LAUNCH_FIXES") == "true"
+    sable_fix = os.environ.get("APPLY_SABLE_UDP_FIX") == "true"
+    jade_mitigation = os.environ.get("APPLY_JADE_STORAGE_MITIGATION") == "true"
+    if (sable_fix or jade_mitigation) and (cleanup_retired or sync_existing_configs or replace_configs or archive_extra or compat_configs or emc_balance):
+        raise ValueError("Review settings require preservation mode; uncheck other modification options")
+    if launch_fixes and (cleanup_retired or sync_existing_configs or replace_configs or archive_extra or compat_configs or emc_balance):
+        raise ValueError("Launch fixes require normal preservation mode; uncheck other modification options")
     if emc_balance and (cleanup_retired or sync_existing_configs or replace_configs or archive_extra):
         raise ValueError("EMC balance requires normal preservation mode; uncheck other archive/config modification options")
     if compat_configs and (cleanup_retired or sync_existing_configs or replace_configs or archive_extra):
@@ -650,6 +792,11 @@ def main():
                 elif baseline:
                     print("Existing deployment manifest found; previous_pack_commit ignored for normal sync.")
                 changes, preserved, extras, new_manifest = build_plan(remote, targets, previous, archive_extra, replace_configs, sync_existing_configs)
+                archive_legacy_pack_jars(remote, targets, changes, extras, new_manifest)
+                if launch_fixes:
+                    add_launch_fixes(remote, targets, changes, preserved, new_manifest, Path(scratch))
+                if sable_fix or jade_mitigation:
+                    add_review_config_changes(remote, targets, changes, preserved, new_manifest, Path(scratch), sable_fix, jade_mitigation)
                 if compat_configs:
                     add_compat_config_changes(remote, targets, changes, preserved, new_manifest, Path(scratch))
                     add_legacy_portals_archive(remote, targets, changes, extras, new_manifest)

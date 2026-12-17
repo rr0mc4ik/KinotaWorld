@@ -36,8 +36,8 @@
       "blacklist": false
     },
     "hardcoreLimbo": false,
-    "limboReturnDistanceMax": 200,
-    "limboReturnDistanceMin": 100,
+    "limboReturnDistanceMax": 32,
+    "limboReturnDistanceMin": 0,
     "decaySurroundings": false,
     "tryPlayerBedSpawn": false,
     "defaultToWorldSpawn": true,

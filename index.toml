@@ -4362,7 +4362,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/dimdoors-config.json5"
-hash = "ef6bd2f8aab350453c24dfec093d716e7ccd5c593b84b860c669d4f6eb1cac61"
+hash = "b7172e5c9dd74de617fd8df76a94906e7dfc80c04329f9da24e005d55bae56c0"
 
 [[files]]
 file = "config/dimdoors-config.json5.bak2"
@@ -4934,7 +4934,7 @@ hash = "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4"
 
 [[files]]
 file = "config/sable-common.toml"
-hash = "43d5cdfc1997a8aaabfc301e746b773319999d348661a1a7a04b37a70fda93c1"
+hash = "a949789f04ed38f2677f5ab78fbafbdf805a1b2a6f23bf1e47a3b7f62cfba44d"
 
 [[files]]
 file = "config/sable-server.toml"
@@ -5680,7 +5680,7 @@ metafile = true
 
 [[files]]
 file = "mods/cyberpunk2077-mod.pw.toml"
-hash = "bb4c9a55133a5da8cd005716971b6c312c95fdb58d7b287e03d343e86ebda5e2"
+hash = "666592d142a0af4d69f1a5adfd9660cd36afffb1638fd6b953433bde07e8483c"
 metafile = true
 
 [[files]]
@@ -5850,7 +5850,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-chromeware.pw.toml"
-hash = "483a94217a3f71f3d1daf321d0612b91ba12d9d1f5972d4c3eee0e666fb63301"
+hash = "04776f445fa089c2d94ac28b3be13d0278f8854cd1d1643805326da7949b25ba"
 metafile = true
 
 [[files]]
@@ -5936,11 +5936,6 @@ metafile = true
 [[files]]
 file = "mods/mekanism-tools.pw.toml"
 hash = "cac612a1f47e9567c23815a2051301a8c86146c834bb47589865ae0723f987fd"
-metafile = true
-
-[[files]]
-file = "mods/mekanism-upgrade-patch.pw.toml"
-hash = "a46b45b7e6c6ff40dbde405b599094d122f1b7eadc8d2b5c69e1c01f67fdf5ff"
 metafile = true
 
 [[files]]
@@ -6266,4 +6261,29 @@ metafile = true
 [[files]]
 file = "mods/xnet.pw.toml"
 hash = "d144dbeb55c722eaf9096d169345fa7ae22f1c209b2326902fa52d6ad9e283ea"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "cecccd9bbcf04169c27de1ce97bf55eeb26f53166be3dbd2280e53983c1c6ed1"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "88ad33bfdc3c27659e4f3d76d74394256e0353ac6ec5c584e37115c836163362"
+metafile = true
+
+[[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "ae53efd6a6b0150497a98a0d41334f64ab427f865947ad981371280295c8c70f"
+metafile = true
+
+[[files]]
+file = "mods/keybindprofiles.pw.toml"
+hash = "f2bcb1c580da7e7aedcc94ff4b1f2e3a14b1ed8f5d224f3a643927b34a2c5a8d"
+metafile = true
+
+[[files]]
+file = "mods/skinrestorer.pw.toml"
+hash = "5b8275c4a72d08c965b79019f408dca4ef3151845a6cf8f4d6a144b853dec408"
 metafile = true
