@@ -535,6 +535,8 @@ def archive_legacy_pack_jars(remote, targets, changes, extras, new_manifest):
          "sha512", "0731a6885082eca9459bf25251fa752dfd436cac84d995df314e6e1188933b739c03c734631daa9936f81d54b23d5a7565c477801dfef01b93e0def0ea41588c"),
     )
     legacy += (
+        ("mods/hexcc-neoforge-0.9.1.jar", "mods/hexcc-neoforge-1.0.1.jar",
+         "sha512", "c7070e476fb4a896f8303b430df1b756d4ec2c24d64251dc1d28cce2c157f3fb6921ea53b280c9716f5e9bbf3c7b36e0b7d7dff45f6c300e7130091e5c076a33"),
         ("mods/mekanismupgradepatch-1.0.0.jar", "mods/Mekanism-1.21.1-10.7.19.85.jar",
          "sha512", "72ba5aa4d04a7a901dc136ef9499cd534b3b179768b33dc9510264f527047c5f727ebb993d85c48abcbe6495c147623a699e95d4b1891844480864282f4c0041"),
     )
@@ -543,10 +545,12 @@ def archive_legacy_pack_jars(remote, targets, changes, extras, new_manifest):
             continue
         planned = next((c for c in changes if c.name == old), None)
         if planned is not None:
-            if old == "mods/mekanismupgradepatch-1.0.0.jar" and (
-                planned.action != "archive" or planned.before != "89dd4f5c2176e298bebd7f43ddf7c3033d982e2d823768ec8f696612ca83a317"
-            ):
-                raise ValueError(f"Retired Mekanism patch differs from pack; review manually: {old}")
+            verified = {
+                "mods/mekanismupgradepatch-1.0.0.jar": "89dd4f5c2176e298bebd7f43ddf7c3033d982e2d823768ec8f696612ca83a317",
+                "mods/hexcc-neoforge-0.9.1.jar": "01d2f1575eb78d12f5b91860ac212c3bd791226105f2e6af234e66f332b46a5b",
+            }
+            if old in verified and (planned.action != "archive" or planned.before != verified[old]):
+                raise ValueError(f"Retired JAR differs from pack; review manually: {old}")
             continue
         attrs = remote.file_attrs(old)
         if attrs is None:

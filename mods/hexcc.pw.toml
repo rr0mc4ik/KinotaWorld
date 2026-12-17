@@ -1,12 +1,12 @@
 name = "HexCC"
-filename = "hexcc-neoforge-0.9.1.jar"
+filename = "hexcc-neoforge-1.0.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha512"
-hash = "c7070e476fb4a896f8303b430df1b756d4ec2c24d64251dc1d28cce2c157f3fb6921ea53b280c9716f5e9bbf3c7b36e0b7d7dff45f6c300e7130091e5c076a33"
-url = "https://cdn.modrinth.com/data/NmvnqySg/versions/AdAEnr1R/hexcc-neoforge-0.9.1.jar"
+hash = "76d6476cbe8817c185f73b3323ce952aa37fba964f08a1f1be0a5c59c06a81c031a8794ea7b1182a536fc1f52e91a5e5b5aae4d0f3312c99b0a440fdcfe3f5d7"
+url = "https://cdn.modrinth.com/data/NmvnqySg/versions/UQjR125v/hexcc-neoforge-1.0.1.jar"
 
 [update.modrinth]
 mod-id = "NmvnqySg"
-version = "AdAEnr1R"
+version = "UQjR125v"

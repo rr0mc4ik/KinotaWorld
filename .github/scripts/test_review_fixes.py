@@ -66,6 +66,23 @@ class ReviewFixTests(unittest.TestCase):
         verified = "89dd4f5c2176e298bebd7f43ddf7c3033d982e2d823768ec8f696612ca83a317"
         archive_legacy_pack_jars(None, targets, [Change(old, "archive", verified)], [], {})
 
+    def test_retired_hexcc_checks_existing_archive(self):
+        old = "mods/hexcc-neoforge-0.9.1.jar"
+        targets = {"mods/hexcc-neoforge-1.0.1.jar": object()}
+        with self.assertRaises(ValueError):
+            archive_legacy_pack_jars(None, targets, [Change(old, "archive", "0" * 64)], [], {})
+        archive_legacy_pack_jars(None, targets, [Change(old, "archive", "01d2f1575eb78d12f5b91860ac212c3bd791226105f2e6af234e66f332b46a5b")], [], {})
+
+    def test_retired_hexcc_rejects_unknown_jar_without_manifest(self):
+        old = "mods/hexcc-neoforge-0.9.1.jar"
+        remote = SimpleNamespace(
+            path=lambda name: name,
+            file_attrs=lambda name: SimpleNamespace(st_size=3) if name == old else None,
+            sftp=SimpleNamespace(open=lambda name, mode: io.BytesIO(b"bad")),
+        )
+        with self.assertRaises(ValueError):
+            archive_legacy_pack_jars(remote, {"mods/hexcc-neoforge-1.0.1.jar": object()}, [], [old], {})
+
     def test_retired_mekanism_patch_rejects_unknown_jar(self):
         old = "mods/mekanismupgradepatch-1.0.0.jar"
         remote = SimpleNamespace(
