@@ -6287,3 +6287,23 @@ metafile = true
 file = "mods/skinrestorer.pw.toml"
 hash = "5b8275c4a72d08c965b79019f408dca4ef3151845a6cf8f4d6a144b853dec408"
 metafile = true
+
+[[files]]
+file = "mods/ars-emi-additions.pw.toml"
+hash = "18c058fbd6d9f0f853831750d6d05bab8dc93c65a490dba8453fa64685e8be43"
+metafile = true
+
+[[files]]
+file = "mods/create-emi.pw.toml"
+hash = "c7154cf54c9920150cf05e8ce639154ca6ab913aa4d066b41cf208d11456843d"
+metafile = true
+
+[[files]]
+file = "mods/extra-mod-integrations.pw.toml"
+hash = "85f76a78b2d873c5ebb386dbbf6b1a9a02f9df82174864c51d428117b7d128e1"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "892d3a6da066d1983e2549cdae1837f27f5959051a4b23f7af13f9e7f86a8408"
+metafile = true

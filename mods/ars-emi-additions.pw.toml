@@ -1,0 +1,12 @@
+name = "Ars EMI Additions"
+filename = "arsemi-1.21.1-1.0.0.jar"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "7a1e991f6fbe94d64d74573df1f411b7dbec0bf379f1c495cc5bf5b6d5b17df563ef01e43d9a208985ad3558b3e217657237b1f5728953fe46d01bd9ce11cab4"
+url = "https://edge.forgecdn.net/files/10137/159/arsemi-1.21.1-1.0.0.jar"
+
+[update.curseforge]
+project-id = 1861312
+file-id = 10137159
