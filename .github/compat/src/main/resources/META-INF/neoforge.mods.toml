@@ -1,0 +1,53 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+[[mods]]
+modId = "kinotaworld_stability"
+version = "1.0.0"
+displayName = "KinotaWorld Stability Fixes"
+description = "Version-pinned server compatibility fixes and targeted drop-event containment."
+displayTest = "IGNORE_ALL_VERSION"
+[[mixins]]
+config = "kinotaworld_stability.mixins.json"
+
+[[dependencies.kinotaworld_stability]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.kinotaworld_stability]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.267,21.2)"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.kinotaworld_stability]]
+modId = "dimdoors"
+type = "required"
+versionRange = "[6.2.2]"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.kinotaworld_stability]]
+modId = "worldedit"
+type = "required"
+versionRange = "[7.3.8+6939-7d32b45]"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.kinotaworld_stability]]
+modId = "jade"
+type = "required"
+versionRange = "[15.10.6+neoforge]"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.kinotaworld_stability]]
+modId = "thaumaturge"
+type = "required"
+versionRange = "[1.1.1]"
+ordering = "NONE"
+side = "SERVER"

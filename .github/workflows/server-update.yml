@@ -33,6 +33,10 @@ on:
         description: "Disable Sable UDP networking; TCP may add movement latency"
         type: boolean
         default: false
+      apply_remaining_fixes:
+        description: "Cap distances, adjust voice chat TCP limit, merge two known tag fixes (no portal changes)"
+        type: boolean
+        default: false
       apply_jade_storage_mitigation:
         description: "Hide Jade item/fluid previews and limit storage requests"
         type: boolean
@@ -114,6 +118,7 @@ jobs:
         run: |
           python -B .github/scripts/test_launch_fixes.py
           python -B .github/scripts/test_review_fixes.py
+          python -B .github/scripts/test_remaining_fixes.py
 
       - name: "Plan / deploy verified files over SFTP"
         env:
@@ -129,6 +134,7 @@ jobs:
           PREVIOUS_PACK_COMMIT: ${{ inputs.previous_pack_commit }}
           CLEANUP_RETIRED_CONFIGS: ${{ inputs.cleanup_retired_configs }}
           APPLY_COMPATIBILITY_FIXES: ${{ inputs.apply_compatibility_fixes }}
+          APPLY_REMAINING_FIXES: ${{ inputs.apply_remaining_fixes }}
           APPLY_SABLE_UDP_FIX: ${{ inputs.apply_sable_udp_fix }}
           APPLY_JADE_STORAGE_MITIGATION: ${{ inputs.apply_jade_storage_mitigation }}
           APPLY_LAUNCH_FIXES: ${{ inputs.apply_launch_fixes }}

@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "kinotaworld.stability.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "server": [
+    "DimDoorsReplyMixin",
+    "WorldEditDirectionMixin",
+    "JadeInventoryMixin",
+    "ThaumaturgeChampionMixin",
+    "BadTagEntriesMixin",
+    "RadarRecipeCategoryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

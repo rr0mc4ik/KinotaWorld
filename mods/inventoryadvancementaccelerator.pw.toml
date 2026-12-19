@@ -1,0 +1,12 @@
+name = "InventoryAdvancementAccelerator 1.0.3"
+filename = "invadvopt-1.21.1-1.0.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/YDkqWFAe/versions/H3cbjvFR/invadvopt-1.21.1-1.0.3.jar"
+hash-format = "sha512"
+hash = "9bf9d8e12ce27a7d23ee219428f9416eb9490b7af3a115e8bcd5f1fea1ec3e681cd84a1d554088b99d50ca15d7a056fcf99e8ee0f44830454246224b52b4905e"
+
+[update.modrinth]
+mod-id = "YDkqWFAe"
+version = "H3cbjvFR"

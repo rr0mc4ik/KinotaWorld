@@ -1,0 +1,8 @@
+name = "KinotaWorld Stability Fixes"
+filename = "kinotaworld-stability-1.0.0.jar"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/rr0mc4ik/KinotaWorld/main/.github/compat/kinotaworld-stability-1.0.0.jar"
+hash-format = "sha256"
+hash = "f4924052bec8702398b1e51493a26315f272294a87f51b08764260bec6d96efd"

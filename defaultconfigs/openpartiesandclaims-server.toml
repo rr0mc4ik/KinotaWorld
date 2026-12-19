@@ -1,0 +1,6 @@
+# New claims are allowed; chunk forceloading is disabled by default.
+[serverConfig.claims]
+maxPlayerClaims = 256
+maxPlayerClaimForceloads = 0
+forceloadBonusPerPartyMember = 0
+forceloadBonusForPartyOwner = 0

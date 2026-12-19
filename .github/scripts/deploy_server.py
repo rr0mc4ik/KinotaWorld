@@ -569,7 +569,7 @@ def archive_legacy_pack_jars(remote, targets, changes, extras, new_manifest):
         print(f"Archiving verified retired JAR: {old}", flush=True)
 
 
-def add_review_config_changes(remote, targets, changes, preserved, new_manifest, scratch, sable, jade):
+def add_review_config_changes(remote, targets, changes, preserved, new_manifest, scratch, sable, jade, remaining=False):
     """Apply only selected Sable/Jade settings to the live configuration."""
     from launch_fixes import edit_sable, edit_jade
 
@@ -578,6 +578,14 @@ def add_review_config_changes(remote, targets, changes, preserved, new_manifest,
         options.append(("config/sable-common.toml", edit_sable, False))
     if jade:
         options.append(("config/jade/server-plugin-overrides.json", edit_jade, True))
+    if remaining:
+        from remaining_fixes import SERVER, VOICECHAT, SMOKELEAF, CREATE, edit_server, edit_voicechat, edit_tag
+        options.extend([
+            (SERVER, edit_server, False),
+            (VOICECHAT, edit_voicechat, False),
+            (SMOKELEAF, lambda raw: edit_tag(raw, SMOKELEAF), False),
+            (CREATE, lambda raw: edit_tag(raw, CREATE), False),
+        ])
     for name, edit, allow_create in options:
         attrs = remote.file_attrs(name)
         if attrs is None:
@@ -611,7 +619,7 @@ def add_review_config_changes(remote, targets, changes, preserved, new_manifest,
         if name in preserved:
             preserved.remove(name)
         # Keep server-only overrides outside the pack manifest unless already managed.
-        if name == "config/sable-common.toml" or name in new_manifest:
+        if name == "config/sable-common.toml" or (name in new_manifest and name != "server.properties"):
             new_manifest[name] = digest
         print(f"Applying selected review settings: {name}", flush=True)
 
@@ -757,7 +765,8 @@ def main():
     launch_fixes = os.environ.get("APPLY_LAUNCH_FIXES") == "true"
     sable_fix = os.environ.get("APPLY_SABLE_UDP_FIX") == "true"
     jade_mitigation = os.environ.get("APPLY_JADE_STORAGE_MITIGATION") == "true"
-    if (sable_fix or jade_mitigation) and (cleanup_retired or sync_existing_configs or replace_configs or archive_extra or compat_configs or emc_balance):
+    remaining = os.environ.get("APPLY_REMAINING_FIXES") == "true"
+    if (sable_fix or jade_mitigation or remaining) and (cleanup_retired or sync_existing_configs or replace_configs or archive_extra or compat_configs or emc_balance):
         raise ValueError("Review settings require preservation mode; uncheck other modification options")
     if launch_fixes and (cleanup_retired or sync_existing_configs or replace_configs or archive_extra or compat_configs or emc_balance):
         raise ValueError("Launch fixes require normal preservation mode; uncheck other modification options")
@@ -799,8 +808,8 @@ def main():
                 archive_legacy_pack_jars(remote, targets, changes, extras, new_manifest)
                 if launch_fixes:
                     add_launch_fixes(remote, targets, changes, preserved, new_manifest, Path(scratch))
-                if sable_fix or jade_mitigation:
-                    add_review_config_changes(remote, targets, changes, preserved, new_manifest, Path(scratch), sable_fix, jade_mitigation)
+                if sable_fix or jade_mitigation or remaining:
+                    add_review_config_changes(remote, targets, changes, preserved, new_manifest, Path(scratch), sable_fix, jade_mitigation, remaining)
                 if compat_configs:
                     add_compat_config_changes(remote, targets, changes, preserved, new_manifest, Path(scratch))
                     add_legacy_portals_archive(remote, targets, changes, extras, new_manifest)

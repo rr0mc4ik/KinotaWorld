@@ -5074,7 +5074,7 @@ hash = "a275712db70c61ec3635c62e42c87c4da2234e4ff57d065892d38687b2be91bc"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
-hash = "aa5a4d65460b8d1ec0d7fa1fa353b6f9785704dd2200c875906bfa36c2f34850"
+hash = "02e19b441600222be312f4d5c0b1e63bc2d7c6a4c93b80ecdd52bc8a65e9001f"
 
 [[files]]
 file = "config/wizards/effects.json"
@@ -6307,3 +6307,27 @@ metafile = true
 file = "mods/jei.pw.toml"
 hash = "892d3a6da066d1983e2549cdae1837f27f5959051a4b23f7af13f9e7f86a8408"
 metafile = true
+
+[[files]]
+file = "mods/dimworldborder.pw.toml"
+hash = "5a9f08deb3bc9e36577752aa60a13667d8cc98c3637c660d33585beca2f24625"
+metafile = true
+
+[[files]]
+file = "mods/inventoryadvancementaccelerator.pw.toml"
+hash = "e3146bad13999ccbc4b5b6323757306a8dd8ce86bb9081913d70100076b8f248"
+metafile = true
+
+[[files]]
+file = "mods/open-parties-and-claims.pw.toml"
+hash = "9ed574d9957a6c7a235c0cd42184a9a9483b4fa772dccb03afbe985cfd4e41ab"
+metafile = true
+
+[[files]]
+file = "mods/kinotaworld-stability.pw.toml"
+hash = "eb5f6eeb15e05df27b77f9ec4cc3a64675ff7bc68456ad86b56251d509c09b64"
+metafile = true
+
+[[files]]
+file = "defaultconfigs/openpartiesandclaims-server.toml"
+hash = "31880503c31c0eff28bb570b4d0a58bd48ed03b5b28be5b9e5682db2fdbf252b"
